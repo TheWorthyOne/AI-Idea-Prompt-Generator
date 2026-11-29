@@ -551,28 +551,31 @@ mod tests {
     use std::collections::HashSet;
 
     #[test]
-    fn shared_catalog_contains_ninety_curated_ideas_across_fifteen_categories() {
-        assert_eq!(IDEA_CATALOG.len(), 90);
+    fn shared_catalog_contains_curated_ideas_across_sixteen_categories() {
+        assert_eq!(IDEA_CATALOG.len(), 180);
         let categories: HashSet<&str> = IDEA_CATALOG.iter().map(|p| p.category.as_str()).collect();
-        assert_eq!(categories.len(), 15);
+        assert_eq!(categories.len(), 16);
     }
 
     #[test]
     fn generates_distinct_ideas_within_same_category_when_excluding_seen() {
-        let mut seen: Vec<String> = Vec::new();
-        for _ in 0..6 {
-            let idea = generate_local_idea_with_filters(LocalGenFilter {
-                category: "Fintech",
-                exclude_names: &seen,
-                ..Default::default()
-            })
-            .expect("Fintech ideas exist");
+        for (category, count) in [("Business", 15), ("Fintech", 11)] {
+            let mut seen: Vec<String> = Vec::new();
+            for _ in 0..count {
+                let idea = generate_local_idea_with_filters(LocalGenFilter {
+                    category,
+                    exclude_names: &seen,
+                    ..Default::default()
+                })
+                .expect("Category ideas exist");
 
-            let name = idea.name.expect("name populated");
-            assert!(!seen.contains(&name), "Did not expect duplicate {name}");
-            seen.push(name);
+                assert_eq!(idea.category.as_deref(), Some(category));
+                let name = idea.name.expect("name populated");
+                assert!(!seen.contains(&name), "Did not expect duplicate {name}");
+                seen.push(name);
+            }
+            assert_eq!(seen.len(), count);
         }
-        assert_eq!(seen.len(), 6);
     }
 
     #[test]
