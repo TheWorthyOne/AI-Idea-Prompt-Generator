@@ -3,7 +3,7 @@ import { invoke } from '@tauri-apps/api/core';
 import { Check, Eye, EyeOff, KeyRound, X } from 'lucide-react';
 import { isTauriRuntime } from '../hooks/useStore';
 import { AI_MODELS, AiModelId } from '../types';
-import { testApiKeyInBrowser } from '../utils/localIdeas';
+import { CATALOG_COUNT, testApiKeyInBrowser } from '../utils/localIdeas';
 
 interface SettingsProps {
   apiKey: string;
@@ -140,7 +140,7 @@ export function Settings({
           <h2 id="settings-title">AI generation settings</h2>
           <p className="settings-description">
             Add an Anthropic key to synthesize bespoke ideas on the fly. Leave it blank to use the
-            built-in 90-idea catalog offline.
+            built-in catalog of {CATALOG_COUNT} concepts offline.
           </p>
         </div>
 

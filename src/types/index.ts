@@ -48,6 +48,7 @@ export interface CatalogIdeaProfile {
 
 export const CATEGORIES = [
   'All Categories',
+  'Business',
   'Fintech',
   'Healthcare',
   'E-commerce',

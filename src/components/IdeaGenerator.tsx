@@ -14,6 +14,7 @@ import {
 } from '../types';
 import { getIdeaDisplayName } from '../utils/formatIdea';
 import {
+  CATALOG_COUNT,
   generateAiIdeaInBrowser,
   generateLocalIdeaInBrowser,
 } from '../utils/localIdeas';
@@ -220,7 +221,7 @@ export function IdeaGenerator({
         <p className="privacy-note">
           {hasApiKey
             ? 'Using your Anthropic key · Clear key in Settings anytime for offline catalog mode.'
-            : 'Offline mode · Pulling from 90 curated, non-repeating product concepts.'}
+            : `Offline mode · Pulling from ${CATALOG_COUNT} curated product concepts.`}
         </p>
       </div>
     </section>

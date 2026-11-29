@@ -1812,5 +1812,1805 @@
       "Shareable URL scenario links"
     ],
     "suggested_stack": "React + TypeScript + Vite + URL state serialization"
+  },
+  {
+    "slug": "business-routequote",
+    "category": "Business",
+    "name": "RouteQuote",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "residential cleaning owners who quote jobs while crews are on the road",
+    "challenge": "price one-time and recurring visits without forgetting travel time, deep-clean extras, or crew capacity",
+    "outcome": "a quote the customer can approve that already fits an actual crew slot",
+    "monetization": "$29/month per cleaning business, plus $9/month for each additional crew.",
+    "features": [
+      "Room and add-on pricing worksheet",
+      "Travel-zone surcharge rules",
+      "Recurring visit discount calculator",
+      "Crew availability preview inside each quote",
+      "Customer quote approval link",
+      "Side-by-side estimate and actual job time"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "business-bidmirror",
+    "category": "Business",
+    "name": "BidMirror",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "small print shops comparing supplier bids for the same production run",
+    "challenge": "compare quotes that use different unit sizes and bury setup, shipping, and rush fees",
+    "outcome": "an apples-to-apples cost sheet with every exception visible before choosing a supplier",
+    "monetization": "$49 one-time desktop license with reusable supplier mapping templates.",
+    "features": [
+      "CSV quote column mapper",
+      "Unit and pack size normalization",
+      "One-time fee allocation across the run",
+      "Turnaround and minimum order flags",
+      "Quote source references on each row",
+      "Printable supplier comparison"
+    ],
+    "suggested_stack": "Tauri + React + TypeScript + SQLite"
+  },
+  {
+    "slug": "business-shift-brief",
+    "category": "Business",
+    "name": "Shift Brief",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "managers handing over shifts at laundromats and self-service car washes",
+    "challenge": "pass on out-of-service equipment, pending refunds, and cash drawer exceptions without relying on group texts",
+    "outcome": "a time-stamped handoff the next attendant can acknowledge in under a minute",
+    "monetization": "$12/month per location after a free trial.",
+    "features": [
+      "Three-section shift handoff template",
+      "Photo attachments for equipment issues",
+      "Unresolved items carried into the next shift",
+      "Incoming attendant acknowledgment button",
+      "Machine number filter",
+      "Weekly exceptions export for the owner"
+    ],
+    "suggested_stack": "Expo + TypeScript + SQLite + Netlify Server for sync"
+  },
+  {
+    "slug": "business-sample-loop",
+    "category": "Business",
+    "name": "Sample Loop",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "tile and flooring distributors who lend physical samples to trade customers",
+    "challenge": "track who has each sample, when it is due back, and which checkout led to an order",
+    "outcome": "fewer missing display samples and a clear follow-up list for the sales desk",
+    "monetization": "$45/month per showroom with unlimited checkouts.",
+    "features": [
+      "Printable QR labels for sample boards",
+      "One-screen checkout and return log",
+      "Due date and overdue reminder rules",
+      "Replacement and damage notes",
+      "Project and customer lookup",
+      "Sample-to-order conversion report"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL + QR codes"
+  },
+  {
+    "slug": "business-brief-to-bench",
+    "category": "Business",
+    "name": "Brief to Bench",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "custom furniture workshops with a showroom team and separate production floor",
+    "challenge": "turn customer approvals into shop-ready work packets without losing finish choices or the latest drawing revision",
+    "outcome": "a single approved specification that follows each piece from quote to delivery",
+    "monetization": "$89/month per workshop with a higher tier for multiple production locations.",
+    "features": [
+      "Versioned dimension drawings and finish swatches",
+      "Customer sign-off portal",
+      "Revision lock after production release",
+      "Printed work packet with a revision QR code",
+      "Shop floor exception and rework queue",
+      "Delivery sign-off and care sheet"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "business-deal-recap",
+    "category": "Business",
+    "name": "Deal Recap",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "solo business development consultants juggling several client pipelines",
+    "challenge": "turn manually captured discovery notes into usable follow-up without copying full conversations between tools",
+    "outcome": "a draft recap that separates buying criteria, open questions, and the agreed next step",
+    "monetization": "Free for three reusable templates; $25 one-time for unlimited templates and exports.",
+    "features": [
+      "Explicitly selected text capture",
+      "Structured criteria and objection fields",
+      "Owner and due date for each next step",
+      "Client-specific snippet templates",
+      "Copy-ready email and CRM note variants",
+      "Local-only draft storage"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions + browser local storage"
+  },
+  {
+    "slug": "business-capacity-counter",
+    "category": "Business",
+    "name": "Capacity Counter",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "founders of small video production agencies booking fixed-fee work",
+    "challenge": "commit to a delivery date without double-booking editors or forgetting client review time",
+    "outcome": "a realistic earliest delivery date before the proposal goes out",
+    "monetization": "Free basic calculator; $15/month to save staffing plans and share schedules.",
+    "features": [
+      "Role and weekly capacity worksheet",
+      "Project phase duration presets",
+      "Client review buffer rules",
+      "Week-by-week bottleneck display",
+      "Side-by-side date scenarios",
+      "Shareable proposed delivery summary"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + Netlify Server"
+  },
+  {
+    "slug": "business-warranty-return-desk",
+    "category": "Business",
+    "name": "Warranty Return Desk",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "independent appliance repair businesses sending failed parts back to suppliers",
+    "challenge": "recover warranty credits before suppliers reject parts with incomplete evidence or expired return windows",
+    "outcome": "a ready-to-send evidence packet and an open balance for each claim",
+    "monetization": "$39/month per repair shop with a multi-branch tier.",
+    "features": [
+      "Part serial and supplier invoice register",
+      "Warranty evidence checklist by supplier",
+      "Photo and diagnostic note attachments",
+      "Return authorization deadline reminders",
+      "Claim packet PDF export",
+      "Credit memo matching and aging report"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "business-load-in-ledger",
+    "category": "Business",
+    "name": "Load-In Ledger",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "regional event rental businesses delivering tents, tables, and staging to several venues on the same day",
+    "challenge": "reconcile promised inventory with actual truck loads and recover items left at venues",
+    "outcome": "an item-level chain of custody from warehouse pick to venue teardown",
+    "monetization": "$119/month per warehouse plus an optional on-site onboarding fee.",
+    "features": [
+      "Reservation availability by date range",
+      "Truck-specific pick lists",
+      "Mobile barcode scan at loading and return",
+      "Venue handoff count with photos",
+      "Partial return and damage queue",
+      "Unresolved inventory reconciliation report"
+    ],
+    "suggested_stack": "React PWA + Barcode Detection + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "business-reorder-rail",
+    "category": "Business",
+    "name": "Reorder Rail",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "salon managers who count color, gloves, and retail stock at closing time",
+    "challenge": "turn shelf counts into correct supplier orders when cases and single units use different item codes",
+    "outcome": "a supplier-ready reorder list with fewer emergency purchases and overstocked shades",
+    "monetization": "$9/month per salon after a free single-supplier tier.",
+    "features": [
+      "Shelf-ordered count checklist",
+      "Per-item minimum and target stock",
+      "Case-to-unit conversion",
+      "Supplier-specific SKU mapping",
+      "Draft order email by supplier",
+      "Received quantity check against the draft"
+    ],
+    "suggested_stack": "Expo + TypeScript + SQLite + optional Netlify Database sync"
+  },
+  {
+    "slug": "business-approval-folder",
+    "category": "Business",
+    "name": "Approval Folder",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "packaging coordinators at small consumer goods manufacturers",
+    "challenge": "assemble artwork, dielines, and signed proofs into the right vendor bundle without sending an obsolete file",
+    "outcome": "a dated release archive that shows exactly which versions went to print",
+    "monetization": "$59 one-time per workstation with an optional team template pack.",
+    "features": [
+      "Expected-file checklist by packaging format",
+      "Version and naming checks before export",
+      "Side-by-side attachment metadata",
+      "Signed proof association",
+      "ZIP export with checksum manifest",
+      "Searchable local release history"
+    ],
+    "suggested_stack": "Tauri + Rust + React + SQLite"
+  },
+  {
+    "slug": "business-trade-window",
+    "category": "Business",
+    "name": "Trade Window",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "wholesale florists reserving limited stems for recurring retail customers",
+    "challenge": "handle overlapping holds and late substitutions when incoming stock differs from the purchase order",
+    "outcome": "reliable allocations and buyer-approved substitutions before morning pickup",
+    "monetization": "$69/month per wholesale counter, including a catalog for trade buyers.",
+    "features": [
+      "Incoming stem quantities by delivery date",
+      "Time-limited buyer holds",
+      "Protected allocations for standing orders",
+      "Substitution proposal and approval link",
+      "Morning pickup list",
+      "Unclaimed stock release queue"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "business-site-passbook",
+    "category": "Business",
+    "name": "Site Passbook",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "commercial janitorial operators coordinating subcontractors across many customer sites",
+    "challenge": "give crews current arrival instructions and contract-specific checklists without forwarding old PDF binders",
+    "outcome": "each crew sees only its assigned site's instructions, and supervisors can track missed sign-offs",
+    "monetization": "$79/month for up to 15 active sites with per-site pricing beyond that.",
+    "features": [
+      "Site playbook with revision history",
+      "Time-limited access for assigned crews",
+      "Offline shift checklist",
+      "Photo-backed exception reporting",
+      "Supervisor sign-off queue",
+      "Customer-facing service summary"
+    ],
+    "suggested_stack": "Expo + TypeScript + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "business-first-ten-buyers",
+    "category": "Business",
+    "name": "First Ten Buyers",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "first-time founders testing a paid service before investing in software",
+    "challenge": "separate polite interview feedback from evidence that someone has a budget and will book a pilot",
+    "outcome": "a decision log showing the strongest buyer segment and which assumption to test next",
+    "monetization": "Free for one concept; $12 one-time for extra experiments and exportable research worksheets.",
+    "features": [
+      "Buyer hypothesis card",
+      "Interview evidence and verbatim quote log",
+      "Budget and purchasing authority tags",
+      "Pilot offer test tracker",
+      "Evidence summary by segment",
+      "Continue, revise, or stop decision worksheet"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "business-permit-packet",
+    "category": "Business",
+    "name": "Permit Packet",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small sign installation companies coordinating permit documents across neighboring municipalities",
+    "challenge": "keep site photos, customer signatures, installer drawings, and official links together before a submission",
+    "outcome": "a submission-ready packet using a checklist the coordinator has verified for that job",
+    "monetization": "$35/month per installer with unlimited job packets.",
+    "features": [
+      "User-maintained jurisdiction checklists",
+      "Official source links and last-verified dates",
+      "Photo and drawing collection requests",
+      "Missing signature reminders",
+      "Combined submission packet download",
+      "Submission and resubmission timeline"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "fintech-payout-thread",
+    "category": "Fintech",
+    "name": "Payout Thread",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "bookkeepers reconciling marketplace deposits for independent merchants",
+    "challenge": "explain the gap between sales totals and bank deposits when payouts include fees, refunds, and reserves",
+    "outcome": "each deposit has a traceable breakdown and a short list of exceptions for review",
+    "monetization": "$19/month per merchant entity with bundle pricing for bookkeeping practices.",
+    "features": [
+      "Marketplace payout and bank CSV imports",
+      "Deposit matching by date and net value",
+      "Fee, refund, and reserve breakdown",
+      "Unmatched row review queue",
+      "Source file and row references",
+      "Journal-ready monthly export"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "fintech-tender-float",
+    "category": "Fintech",
+    "name": "Tender Float",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "small manufacturers pricing their first large wholesale order",
+    "challenge": "see whether material deposits, payroll, and delayed buyer payment create a cash gap even on a profitable order",
+    "outcome": "a weekly cash exposure chart and the assumptions driving it",
+    "monetization": "Free single scenario; $15 for a comparison report and editable spreadsheet export.",
+    "features": [
+      "Purchase and production milestone inputs",
+      "Supplier deposit and buyer term fields",
+      "Week-by-week cash balance chart",
+      "Late payment scenario comparison",
+      "Peak cash exposure indicator",
+      "Assumption and cash flow export"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + a charting library"
+  },
+  {
+    "slug": "fintech-receipt-pair",
+    "category": "Fintech",
+    "name": "Receipt Pair",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "nonprofit treasurers preparing documentation for reimbursing volunteer expenses",
+    "challenge": "pair receipt files with expense rows and identify duplicate submissions before approval",
+    "outcome": "one labeled evidence bundle for a batch of reimbursements",
+    "monetization": "$39 one-time license with a discount for registered nonprofits.",
+    "features": [
+      "Drag-and-drop receipts and expense CSV import",
+      "Manual date and amount matching",
+      "Duplicate file fingerprint warnings",
+      "Split receipt allocation notes",
+      "Missing evidence report",
+      "Ordered PDF or ZIP export"
+    ],
+    "suggested_stack": "Tauri + React + Rust + SQLite"
+  },
+  {
+    "slug": "fintech-draw-calendar",
+    "category": "Fintech",
+    "name": "Draw Calendar",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "small construction firms assembling draw requests for renovation projects",
+    "challenge": "collect sign-offs, proof of work, and receipts in time for a project's funding milestones",
+    "outcome": "a clear view of which requests are draft, submitted, approved, or paid",
+    "monetization": "$79/month for five active projects with higher tiers for larger portfolios.",
+    "features": [
+      "Draw schedule and evidence checklist",
+      "Mobile photo capture tied to budget lines",
+      "Invoice and retainage entry fields",
+      "Review access for project owners",
+      "Dated draw packet export",
+      "Disbursement and pending balance timeline"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "fintech-show-settle",
+    "category": "Fintech",
+    "name": "Show Settle",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "tour managers settling nightly merchandise and ticket shares with local venues",
+    "challenge": "apply different guarantees, percentage splits, and deductions without reworking a spreadsheet after each show",
+    "outcome": "a shareable settlement sheet both sides can review before the crew leaves",
+    "monetization": "$18/month per tour or a $6 one-off settlement export.",
+    "features": [
+      "Guarantee and percentage deal templates",
+      "Merchandise counts and venue fee input",
+      "Expense notes with receipt photos",
+      "Settlement totals with line-item formulas",
+      "Read-only venue review link",
+      "Unpaid or disputed settlement tracker"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "healthcare-room-ready",
+    "category": "Healthcare",
+    "name": "Room Ready",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "office managers at independent dental clinics coordinating room turnover",
+    "challenge": "tell which rooms are ready and which are waiting for a restock or equipment check",
+    "outcome": "a live room board that does not store patient names or appointment details",
+    "monetization": "$19/month per practice including the shared room board.",
+    "features": [
+      "Room status board",
+      "Configurable turnover checklist",
+      "Restock request with room number",
+      "Unavailable equipment flag",
+      "Staff initials and check timestamps",
+      "Daily turnaround summary"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "healthcare-loaner-link",
+    "category": "Healthcare",
+    "name": "Loaner Link",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "community organizations loaning wheelchairs and walkers to partner programs",
+    "challenge": "keep equipment from disappearing between program sites or being reassigned before inspection",
+    "outcome": "a reliable view of where each loaner is and when it can be lent again",
+    "monetization": "$29/month per lending organization with a discounted volunteer tier.",
+    "features": [
+      "Asset QR labels",
+      "Partner site checkout and return flow",
+      "Due date alerts to site coordinators",
+      "Condition notes and photos",
+      "Inspection hold flag",
+      "Available stock by location"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "healthcare-print-prep",
+    "category": "Healthcare",
+    "name": "Print Prep",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "community health outreach teams publishing translated versions of approved brochures",
+    "challenge": "keep translations and print proofs aligned when the source text or clinic contact information changes",
+    "outcome": "a checklist showing which files are current and which require another human review",
+    "monetization": "$69 one-time license per organization with paid shared template packs.",
+    "features": [
+      "Source and translation file pairing",
+      "Outdated translation indicators",
+      "Contact block comparison",
+      "Reviewer sign-off checklist",
+      "Print package export by language",
+      "Local audit log for published versions"
+    ],
+    "suggested_stack": "Tauri + React + TypeScript + SQLite"
+  },
+  {
+    "slug": "healthcare-desk-huddle",
+    "category": "Healthcare",
+    "name": "Desk Huddle",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "front-desk supervisors at multi-site community clinics training reception staff",
+    "challenge": "keep nonclinical operating procedures consistent across sites without burying updates in email",
+    "outcome": "each location has an approved handbook and a clear record of which updates staff have reviewed",
+    "monetization": "$79/month per clinic group plus a per-location fee.",
+    "features": [
+      "Versioned operating procedures by location",
+      "Reusable onboarding checklists",
+      "Staff read and acknowledgment tracking",
+      "Searchable escalation directories",
+      "Print view for downtime procedures",
+      "Manager report of outstanding acknowledgments"
+    ],
+    "suggested_stack": "React + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "healthcare-access-window",
+    "category": "Healthcare",
+    "name": "Access Window",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "community clinic operations teams coordinating interpreters and accessible rooms",
+    "challenge": "spot coverage gaps before publishing an internal schedule without sharing patient information",
+    "outcome": "an availability board the scheduling desk can consult before offering a time slot",
+    "monetization": "$39/month per clinic with group pricing across multiple sites.",
+    "features": [
+      "Recurring interpreter availability blocks",
+      "Accessible room and equipment calendar",
+      "Coverage gap alerts",
+      "Language and resource filters",
+      "Role-based schedule editing",
+      "Printable weekly coverage grid"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ecommerce-pack-trial",
+    "category": "E-commerce",
+    "name": "Pack Trial",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "small ceramics and homewares brands experimenting with shipping packaging",
+    "challenge": "choose a box and insert combination without losing track of pack time, materials cost, and damage reports",
+    "outcome": "a side-by-side comparison of real pilot shipments before committing to a large packaging order",
+    "monetization": "Free for one trial; $15/month for saved trials and supplier-ready reports.",
+    "features": [
+      "Packaging recipe and material cost sheet",
+      "Pilot order assignment",
+      "Packing time logger",
+      "Damage and return outcome entry",
+      "Cost and damage comparison by recipe",
+      "Shareable trial report"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ecommerce-variant-shelf",
+    "category": "E-commerce",
+    "name": "Variant Shelf",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "independent merchants checking product pages before a seasonal launch",
+    "challenge": "spot missing images, inconsistent size labels, and unavailable variants before promoting a collection",
+    "outcome": "a page-specific merchandising checklist the merchant can resolve before launch",
+    "monetization": "Free manual checklist; $29 one-time for collection exports and reusable checks.",
+    "features": [
+      "User-triggered scan of the open product page",
+      "Variant list and image presence checks",
+      "Configurable size label rules",
+      "Broken storefront link checklist",
+      "Page-specific exception notes",
+      "Collection review CSV export"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions + React side panel"
+  },
+  {
+    "slug": "ecommerce-craft-minimum",
+    "category": "E-commerce",
+    "name": "Craft Minimum",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "independent makers opening wholesale accounts with local gift stores",
+    "challenge": "collect orders that meet pack sizes and opening minimums without stitching together spreadsheet attachments",
+    "outcome": "a wholesale order form that produces pack-ready quantities and clear lead times",
+    "monetization": "$24/month per maker with a free trial for one retailer account.",
+    "features": [
+      "Invite-only retailer catalog",
+      "Opening and reorder minimum rules",
+      "Case pack validation",
+      "Lead time by product family",
+      "Order confirmation PDF",
+      "Production totals grouped by SKU"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Identity"
+  },
+  {
+    "slug": "ecommerce-pickup-pockets",
+    "category": "E-commerce",
+    "name": "Pickup Pockets",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "online merchants distributing preorders at conventions and weekend markets",
+    "challenge": "hand out the right prepaid orders even when staff share a booth and connectivity is unreliable",
+    "outcome": "fast booth pickups with an audit trail for uncollected, partial, and already picked-up orders",
+    "monetization": "$29 per event or $69/month for merchants running frequent events.",
+    "features": [
+      "Prepaid order CSV import",
+      "Pickup QR code delivery",
+      "Assigned pickup station and time window",
+      "Offline lookup and handoff capture",
+      "Duplicate pickup warning on device sync",
+      "End-of-event reconciliation export"
+    ],
+    "suggested_stack": "React PWA + IndexedDB + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ecommerce-box-instructions",
+    "category": "E-commerce",
+    "name": "Box Instructions",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small subscription box companies handing fulfillment to a third-party warehouse",
+    "challenge": "communicate monthly packaging instructions and acceptable substitutions without sending conflicting spreadsheets",
+    "outcome": "one approved pack spec per box variant with sign-off on a sample build",
+    "monetization": "$39/month per subscription brand with unlimited warehouse reviewers.",
+    "features": [
+      "Monthly box recipe builder",
+      "Variant-specific packing order",
+      "Approved substitute list",
+      "Reference photos by packing step",
+      "Warehouse sample approval links",
+      "Dated print sheet for the packing line"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "education-kit-calendar",
+    "category": "Education",
+    "name": "Kit Calendar",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "after-school STEM program operators sharing workshop kits across instructors",
+    "challenge": "schedule kits without promising the same equipment twice or missing consumables before a class",
+    "outcome": "every instructor starts with a reserved and verified kit",
+    "monetization": "$35/month per program with site-based pricing for larger organizations.",
+    "features": [
+      "Kit reservations by lesson and location",
+      "Conflict warnings across classes",
+      "Consumables count checklist",
+      "Checkout and return scan",
+      "Missing part and repair log",
+      "Weekly replenishment sheet"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "education-course-debrief",
+    "category": "Education",
+    "name": "Course Debrief",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "independent instructors selling recurring live cohort courses",
+    "challenge": "identify which sessions fall short without digging through raw surveys after every cohort",
+    "outcome": "a short list of lesson changes backed by attendance and feedback patterns",
+    "monetization": "Free for one cohort; $12/month for comparisons and exports.",
+    "features": [
+      "Attendance and survey CSV imports",
+      "Anonymous feedback grouped by session",
+      "Session rating and attendance comparison",
+      "Lesson change shortlist",
+      "Before-and-after cohort view",
+      "Markdown debrief export"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "education-handout-check",
+    "category": "Education",
+    "name": "Handout Check",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "instructional designers reviewing browser-based training handouts for paying clients",
+    "challenge": "catch missing image descriptions, unclear link labels, and inconsistent headings before client review",
+    "outcome": "a practical list of accessibility and readability fixes with locations on the page",
+    "monetization": "Free single-page checks; $39 one-time for branded reports and saved checklists.",
+    "features": [
+      "User-triggered document scan",
+      "Heading order and link label checks",
+      "Missing image description flags",
+      "Focusable issue markers",
+      "Manual reviewer notes",
+      "Printable issue report"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions + axe-core"
+  },
+  {
+    "slug": "education-coach-logbook",
+    "category": "Education",
+    "name": "Coach Logbook",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "trade schools coordinating apprenticeships across local employers",
+    "challenge": "collect supervisor-reviewed evidence of job skills without relying on paper logs carried between sites",
+    "outcome": "an agreed record of demonstrated skills and the placements available to fill remaining gaps",
+    "monetization": "Annual school subscription priced by active apprentice seat.",
+    "features": [
+      "Program-specific skill matrix",
+      "Apprentice mobile evidence log",
+      "Employer supervisor review queue",
+      "Placement and rotation calendar",
+      "Missing skill reminders",
+      "End-of-term progress packet"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "education-makeup-desk",
+    "category": "Education",
+    "name": "Makeup Desk",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "independent music schools managing missed group and private lessons",
+    "challenge": "enforce makeup credit rules and fill open teaching slots without lengthy email exchanges",
+    "outcome": "families can claim an eligible slot while the owner can see outstanding credits",
+    "monetization": "$29/month per location with a free trial for ten active students.",
+    "features": [
+      "Lesson credit ledger",
+      "Credit expiry and lesson type rules",
+      "Teacher vacancy calendar",
+      "Family self-service booking links",
+      "Claim confirmation and reminders",
+      "Outstanding credit report"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "saas-preview-permissions",
+    "category": "SaaS",
+    "name": "Preview Permissions",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "small SaaS product teams designing permissions before their first enterprise rollout",
+    "challenge": "agree which roles can see and change each screen without losing track of exceptions in a sprawling spec",
+    "outcome": "an approved access matrix that becomes an explicit QA checklist",
+    "monetization": "Free local matrix; $19/month for team review history and branded exports.",
+    "features": [
+      "Role and action matrix editor",
+      "Inheritance and exception markers",
+      "Preview by role",
+      "Comments on individual matrix cells",
+      "Approval snapshot",
+      "Scenario-based QA checklist export"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "saas-trial-waypoint",
+    "category": "SaaS",
+    "name": "Trial Waypoint",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "customer success teams that run guided trials for mid-market buyers",
+    "challenge": "agree on what a trial must prove and keep customer reviewers accountable to the same milestones",
+    "outcome": "a customer-visible evaluation record with evidence for each agreed success criterion",
+    "monetization": "$39/month per customer success team plus active trial capacity tiers.",
+    "features": [
+      "Reusable evaluation plan templates",
+      "Buyer and vendor owner fields",
+      "Evidence attachment per milestone",
+      "Sponsor review links",
+      "Stalled milestone reminders",
+      "End-of-trial decision summary"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "saas-bulk-input-check",
+    "category": "SaaS",
+    "name": "Bulk Input Check",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "implementation consultants preparing customer imports for vertical SaaS products",
+    "challenge": "identify malformed rows and missing relationships in spreadsheet exports before loading them into a customer instance",
+    "outcome": "a corrected import file and a clear report of rows that still need customer input",
+    "monetization": "$69 one-time per consultant plus optional shared rule packs.",
+    "features": [
+      "Saved import schemas by destination",
+      "Required field and format checks",
+      "Relationship validation across input files",
+      "Keyboard-driven row correction",
+      "Redacted exception report",
+      "Local validated CSV export"
+    ],
+    "suggested_stack": "Tauri + Rust + React + SQLite"
+  },
+  {
+    "slug": "saas-integration-notice",
+    "category": "SaaS",
+    "name": "Integration Notice",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "platform teams with customers building against their public APIs and webhooks",
+    "challenge": "reach only the owners of affected integrations when a webhook field or API version is retired",
+    "outcome": "a migration tracker that shows who received the notice and who still needs to verify the change",
+    "monetization": "$99/month per API program with pricing by active integration count.",
+    "features": [
+      "Integration ownership registry",
+      "Version and event subscriptions",
+      "Change notice editor",
+      "Affected account preview before publishing",
+      "Customer acknowledgment and migration checklist",
+      "Retirement readiness report"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + transactional email"
+  },
+  {
+    "slug": "saas-billing-handoff",
+    "category": "SaaS",
+    "name": "Billing Handoff",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "founder-led software businesses with custom contracts and a part-time billing operator",
+    "challenge": "carry negotiated start dates, billing contacts, and exceptions from signed deals into billing setup",
+    "outcome": "a second pair of eyes verifies the first invoice against the approved commercial terms",
+    "monetization": "$29/month for up to 50 active contract handoffs.",
+    "features": [
+      "Standard contract handoff form",
+      "Nonstandard billing term flags",
+      "Review assignment and due dates",
+      "First invoice verification checklist",
+      "Exception change history",
+      "Billing setup CSV export"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "entertainment-caption-cue",
+    "category": "Entertainment",
+    "name": "Caption Cue",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "small film festivals preparing captioned screeners from submissions in different formats",
+    "challenge": "spot caption timing gaps and overflow before handing files to projection staff",
+    "outcome": "a screening checklist with timecodes and corrected sidecar files",
+    "monetization": "$49 one-time per festival workstation; paid onboarding for touring programs.",
+    "features": [
+      "SRT and WebVTT imports",
+      "Local video preview with timecode navigation",
+      "Overlap and line length checks",
+      "Global timing offset",
+      "Marker export for handoff to translators",
+      "Clean caption file export"
+    ],
+    "suggested_stack": "Tauri + React + TypeScript + native media playback"
+  },
+  {
+    "slug": "entertainment-prop-pass",
+    "category": "Entertainment",
+    "name": "Prop Pass",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "community theaters renting out props between productions",
+    "challenge": "check availability against rehearsal dates and prevent rented pieces from disappearing into unmarked storage",
+    "outcome": "a rentable inventory with pickup instructions and a photographed condition record",
+    "monetization": "$25/month per theater with a public catalog for renters.",
+    "features": [
+      "Public prop catalog with private storage notes",
+      "Rental request calendar",
+      "Production hold blocks",
+      "QR check-in and checkout",
+      "Pickup and return condition photos",
+      "Late return reminder list"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "entertainment-break-even-bill",
+    "category": "Entertainment",
+    "name": "Break-Even Bill",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "independent promoters considering a one-night comedy or storytelling event",
+    "challenge": "estimate how many seats must sell when venue rent, talent guarantees, and ticket fees vary",
+    "outcome": "a ticket price and attendance target with a clear downside case",
+    "monetization": "Free basic calculator; $9 for saved event scenarios and a partner-shareable PDF.",
+    "features": [
+      "Fixed and per-ticket cost entry",
+      "Multiple ticket tier model",
+      "Artist guarantee and revenue share fields",
+      "Break-even attendance chart",
+      "Low and high turnout scenarios",
+      "Print-ready event budget"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + SVG charts"
+  },
+  {
+    "slug": "entertainment-screening-route",
+    "category": "Entertainment",
+    "name": "Screening Route",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "documentary distributors booking community screenings with colleges and libraries",
+    "challenge": "coordinate license terms, screening files, accessibility requests, and reports across dozens of hosts",
+    "outcome": "each host gets a dated checklist and the distributor can see which screenings still need attention",
+    "monetization": "$79/month per distributor plus an optional fee for branded host portals.",
+    "features": [
+      "Screening request and date negotiation",
+      "Host-specific license term checklist",
+      "Time-limited media delivery links",
+      "Caption and discussion guide picker",
+      "Post-event attendance submission",
+      "Title-level revenue and reach report"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "entertainment-voice-take",
+    "category": "Entertainment",
+    "name": "Voice Take",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small audio production studios directing remote voice actors",
+    "challenge": "keep pickup requests attached to the right takes and script revisions",
+    "outcome": "actors receive a focused re-record list and producers know when each line is approved",
+    "monetization": "$39/month per studio with storage-based pricing above the base plan.",
+    "features": [
+      "Script segments with stable line identifiers",
+      "Take uploads by performer and line",
+      "Timestamped pronunciation or pacing notes",
+      "Pickup queue grouped by recording session",
+      "Approved take shortlist",
+      "Named audio bundle export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "social-credit-slate",
+    "category": "Social Media",
+    "name": "Credit Slate",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "freelance photographers giving brands permission to repost commissioned images",
+    "challenge": "send exact credit wording and usage boundaries without retyping them for every social team",
+    "outcome": "a shareable attribution card the client can copy into a scheduled post",
+    "monetization": "Free for five cards; $10/month for branded templates and project folders.",
+    "features": [
+      "Photographer attribution template",
+      "Required tags and partner handles",
+      "Usage window and approved channels fields",
+      "Social caption preview",
+      "Copyable credit block",
+      "Printable project credit sheet"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + URL state serialization"
+  },
+  {
+    "slug": "social-partner-proof",
+    "category": "Social Media",
+    "name": "Partner Proof",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "independent newsletter and social creators who owe sponsors proof of campaign delivery",
+    "challenge": "collect post links, screenshots, and agreed metrics into a report without rebuilding a deck for every sponsor",
+    "outcome": "a sponsor-ready recap that distinguishes promised deliverables from observed results",
+    "monetization": "$22/month per creator with a higher tier for managers representing several accounts.",
+    "features": [
+      "Sponsor deliverable checklist",
+      "Post links and screenshot attachments",
+      "Platform-specific metric input",
+      "Publish date verification notes",
+      "Sponsor review link",
+      "Branded recap export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "social-caption-tailor",
+    "category": "Social Media",
+    "name": "Caption Tailor",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "solo social media managers adapting approved announcements for several channels",
+    "challenge": "trim copy to fit each channel without dropping required credits, disclaimers, or campaign links",
+    "outcome": "ready-to-paste variants with the client's required text intact",
+    "monetization": "Free for one client rule set; $24 one-time for unlimited local rule sets.",
+    "features": [
+      "Editable channel length presets",
+      "Locked credit and disclosure text blocks",
+      "Per-channel draft comparison",
+      "Allowed link and handle checklist",
+      "One-click copy per variant",
+      "Local template import and export"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions + browser local storage"
+  },
+  {
+    "slug": "social-steward-queue",
+    "category": "Social Media",
+    "name": "Steward Queue",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "paid community managers coordinating moderators for professional membership groups",
+    "challenge": "triage member reports consistently across shifts without exposing case details beyond the moderation team",
+    "outcome": "a private case record with clear follow-up and an accountable decision history",
+    "monetization": "$59/month per community with additional reviewer seats on higher plans.",
+    "features": [
+      "Private member report form",
+      "Restricted moderator case queue",
+      "Policy references attached to decisions",
+      "Shift handoff and reviewer assignment",
+      "Reporter follow-up templates",
+      "Aggregate report trends without case details"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "social-creator-office-hours",
+    "category": "Social Media",
+    "name": "Creator Office Hours",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "paid community hosts running recurring Q&A sessions for members",
+    "challenge": "collect useful questions before each session without rewarding only members who are online at the right time",
+    "outcome": "a balanced agenda with a searchable recap members can use later",
+    "monetization": "$19/month per community with an archive embed on the higher tier.",
+    "features": [
+      "Question submission by session",
+      "Topic voting and duplicate grouping",
+      "Host-pinned slots for overlooked topics",
+      "Option to hide the submitter's name from other members",
+      "Time-stamped answer links",
+      "Searchable published answer archive"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "productivity-dependency-slip",
+    "category": "Productivity",
+    "name": "Dependency Slip",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "fractional operations managers coordinating deliverables across clients and outside vendors",
+    "challenge": "see exactly which deadline moves when someone misses a promised handoff",
+    "outcome": "a short list of downstream tasks that need a new date or owner",
+    "monetization": "Free for one schedule; $15/month for saved schedule versions and client workspaces.",
+    "features": [
+      "Deliverable and handoff date entry",
+      "Lightweight predecessor links",
+      "Working day and buffer rules",
+      "Delay propagation preview",
+      "Before-and-after schedule comparison",
+      "Copyable client status summary"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "productivity-redline-notes",
+    "category": "Productivity",
+    "name": "Redline Notes",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "proposal writers reviewing annotated PDF drafts from several client stakeholders",
+    "challenge": "combine comments from separate copies and spot contradictory edits before revising a proposal",
+    "outcome": "a single local decision queue that preserves who requested each change and on which page",
+    "monetization": "$35 one-time desktop license with a free two-document trial.",
+    "features": [
+      "Local import of PDF review copies",
+      "Comment grouping by page and location",
+      "Reviewer and draft version labels",
+      "Manual merge and conflict flags",
+      "Accept, decline, or clarify decision log",
+      "Copyable revision checklist"
+    ],
+    "suggested_stack": "Tauri + React + TypeScript + PDF.js + SQLite"
+  },
+  {
+    "slug": "productivity-closure-note",
+    "category": "Productivity",
+    "name": "Closure Note",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "professional service teams closing small projects that never get a formal retrospective",
+    "challenge": "record what shipped, what remains open, and what the next team should know before the chat gets archived",
+    "outcome": "a handoff with named owners and links that remains useful months later",
+    "monetization": "$18/month per five-person team, with more seats on the next tier.",
+    "features": [
+      "Project closeout template",
+      "Owner and due date per loose end",
+      "Deliverable and decision links",
+      "Client and internal summary views",
+      "Search by client and project type",
+      "Follow-up reminder digest"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "productivity-block-receipt",
+    "category": "Productivity",
+    "name": "Block Receipt",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "consultants who bill time against a weekly cap but find full timesheet apps too heavy",
+    "challenge": "reconstruct billable sessions and remember exclusions before invoicing",
+    "outcome": "a weekly summary of time blocks with supporting notes and the remaining cap",
+    "monetization": "Free for one client; $19 one-time for multiple clients and CSV exports.",
+    "features": [
+      "Quick start and stop by client",
+      "Editable time blocks with rationale",
+      "Billable and nonbillable toggle",
+      "Weekly cap progress",
+      "Missing note checklist",
+      "CSV and plain text weekly export"
+    ],
+    "suggested_stack": "Expo + TypeScript + SQLite"
+  },
+  {
+    "slug": "productivity-research-request-desk",
+    "category": "Productivity",
+    "name": "Research Request Desk",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "small market research teams taking internal requests from sales, marketing, and product groups",
+    "challenge": "prioritize questions that inform real decisions and avoid repeating work someone already completed",
+    "outcome": "a queue with an agreed decision deadline and a searchable record of prior findings",
+    "monetization": "$59/month per research team with free requester access.",
+    "features": [
+      "Intake form for the decision, audience, and deadline",
+      "Searchable findings before submission",
+      "Time budget and priority assignment",
+      "Requester review and clarification thread",
+      "Evidence links with reusable summary",
+      "Monthly report on backlog and reused findings"
+    ],
+    "suggested_stack": "React + Netlify Server + Netlify Identity + PostgreSQL full-text search"
+  },
+  {
+    "slug": "gaming-demo-branch",
+    "category": "Gaming",
+    "name": "Demo Branch",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "indie game studios packaging demos for festivals, press, and publisher pitches",
+    "challenge": "ship the intended feature flags and save files to each audience without accidentally including internal assets",
+    "outcome": "a repeatable package checklist and a manifest the producer can verify before sending",
+    "monetization": "$39 one-time per developer with reusable studio presets.",
+    "features": [
+      "Audience-specific file allowlists",
+      "Required license acknowledgment checks",
+      "Demo folder and file size validation",
+      "Required save and settings presets",
+      "Versioned manifest with checksums",
+      "ZIP package export"
+    ],
+    "suggested_stack": "Tauri + Rust + React + local file APIs"
+  },
+  {
+    "slug": "gaming-table-slot",
+    "category": "Gaming",
+    "name": "Table Slot",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "board game cafes balancing table bookings, walk-ins, and hosted events",
+    "challenge": "offer the right table size and play window without packing out the room during league nights",
+    "outcome": "fewer booking conflicts and a clear walk-in availability view for staff",
+    "monetization": "$35/month per venue with guest booking links included.",
+    "features": [
+      "Table sizes and combinable table layout",
+      "Booking buffers by event type",
+      "Capacity protected for walk-ins",
+      "Guest reservation links",
+      "Live host stand view",
+      "No-show and utilization report"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "gaming-localization-glass",
+    "category": "Gaming",
+    "name": "Localization Glass",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "independent game producers reviewing translated menu strings in tight UI layouts",
+    "challenge": "find line breaks, missing placeholders, and clipped labels before making another game build",
+    "outcome": "a localized preview showing which strings a translator or designer should revisit",
+    "monetization": "Free single-language preview; $18 for reusable screen layouts and issue exports.",
+    "features": [
+      "String table CSV import",
+      "Configurable label width and font preview",
+      "Missing placeholder warnings",
+      "Right-to-left preview toggle",
+      "Per-row review notes",
+      "Filtered issue list export"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + Canvas text measurement"
+  },
+  {
+    "slug": "gaming-league-board",
+    "category": "Gaming",
+    "name": "League Board",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "regional tabletop stores running recurring paid miniature gaming leagues",
+    "challenge": "handle uneven attendance, rescheduled rounds, and disputes about entered results",
+    "outcome": "a season schedule and standings players can trust without asking the store clerk to update a sheet",
+    "monetization": "$35/month per store with a per-season option for occasional organizers.",
+    "features": [
+      "Season enrollment and attendance caps",
+      "Pairing rules and bye tracking",
+      "Match reschedule requests",
+      "Two-player result confirmation",
+      "Organizer dispute queue",
+      "Embeddable standings page"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "gaming-kit-swap",
+    "category": "Gaming",
+    "name": "Kit Swap",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "publishers coordinating replacement components for physical board games",
+    "challenge": "match customer requests to the correct print run and avoid dispatching incompatible pieces",
+    "outcome": "a fulfillment queue tied to actual spare stock and exact print variants",
+    "monetization": "$29/month for independent publishers with a volume tier for distributors.",
+    "features": [
+      "Component catalog by print run",
+      "Customer request form with validation photos",
+      "Spare stock ledger",
+      "Substitute compatibility notes",
+      "Packing list and dispatch status",
+      "Frequently missing component report"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "travel-guest-window",
+    "category": "Travel",
+    "name": "Guest Window",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "small inns coordinating unattended check-ins with housekeeping and front desk staff",
+    "challenge": "handle early arrivals and late room turns without promising a check-in time nobody can deliver",
+    "outcome": "guest arrival windows reflect actual room readiness and staff capacity",
+    "monetization": "$39/month per property with a higher tier for grouped properties.",
+    "features": [
+      "Guest arrival time request link",
+      "Housekeeping readiness board",
+      "Check-in exception queue",
+      "Guest message templates by status",
+      "Shift-specific arrival view",
+      "Late arrival and early request report"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "travel-itinerary-margin",
+    "category": "Travel",
+    "name": "Itinerary Margin",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "independent tour designers pricing their first multi-day group departure",
+    "challenge": "price an itinerary when some costs are fixed, others are per traveler, and group size changes before departure",
+    "outcome": "a seat price and minimum departure size that account for the real supplier costs",
+    "monetization": "Free for one departure model; $12 for scenario and budget exports.",
+    "features": [
+      "Day-by-day supplier cost entry",
+      "Fixed and per-seat cost categories",
+      "Free guide seat allowance",
+      "Break-even group size chart",
+      "Sold-out and minimum viability scenarios",
+      "Supplier cost spreadsheet export"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "travel-meet-point-kit",
+    "category": "Travel",
+    "name": "Meet Point Kit",
+    "scope": "Tool / Extension",
+    "platform": "Mobile",
+    "audience": "city walking tour guides sending arrival instructions to visitors unfamiliar with the area",
+    "challenge": "describe the exact side of a station or plaza where a tour starts without sending a long chain of messages",
+    "outcome": "a compact directions card visitors can save before they lose connectivity",
+    "monetization": "$19 one-time for custom branding and multiple reusable meeting points.",
+    "features": [
+      "Map pin and landmark photo",
+      "Entrance and exit selector",
+      "Accessible route text field",
+      "Late arrival instructions",
+      "Shareable image and print export",
+      "Local library of meeting cards"
+    ],
+    "suggested_stack": "Expo + TypeScript + SQLite + native sharing"
+  },
+  {
+    "slug": "travel-departure-swap",
+    "category": "Travel",
+    "name": "Departure Swap",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "outdoor tour operators moving guests between departures after weather cancellations",
+    "challenge": "find viable replacement slots while honoring group size, age rules, and refunds already requested",
+    "outcome": "each guest confirms one alternative, and staff can reconcile every affected booking",
+    "monetization": "$89/month per operator with seasonal pricing for part-year businesses.",
+    "features": [
+      "Affected reservation import",
+      "Replacement slot capacity and eligibility rules",
+      "Guest rebooking links with holds",
+      "Partial group and refund flags",
+      "Updated guide manifest",
+      "Cancellation reconciliation export"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + transactional email"
+  },
+  {
+    "slug": "travel-restock-stop",
+    "category": "Travel",
+    "name": "Restock Stop",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "campervan rental operators preparing vehicles between bookings",
+    "challenge": "assign clearance, cleaning, and missing amenity tasks before the next renter arrives",
+    "outcome": "a board that distinguishes vehicles ready to rent from ones waiting on a specific task",
+    "monetization": "$29/month for up to ten vans, with fleet-size pricing above that.",
+    "features": [
+      "Vehicle-specific reset checklist",
+      "Next pickup deadline and priority view",
+      "Missing amenity and damage records",
+      "Restock bin count",
+      "Staff assignment and completion timestamps",
+      "Printable renter handoff summary"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "food-prep-forecast",
+    "category": "Food & Beverage",
+    "name": "Prep Forecast",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "farmers market food vendors deciding how many servings to prepare for each site",
+    "challenge": "remember past sellouts and leftovers when events, weather, and selling hours differ",
+    "outcome": "a prep range backed by comparable market days and the cost of getting it wrong",
+    "monetization": "Free for one market; $14/month for multiple locations and seasonal exports.",
+    "features": [
+      "Market day sales and leftovers log",
+      "Sellout time and hours open fields",
+      "User-entered weather and event tags",
+      "Similar market day comparisons",
+      "Low, typical, and high prep estimates",
+      "Ingredient prep list for a selected scenario"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "food-bake-window",
+    "category": "Food & Beverage",
+    "name": "Bake Window",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "microbakeries selling preorder loaves through neighborhood pickup windows",
+    "challenge": "stop accepting orders before a batch exceeds proofing space, oven capacity, or pickup coverage",
+    "outcome": "a capped preorder page that translates directly into an achievable bake schedule",
+    "monetization": "$24/month per bakery with no fee on orders recorded through the app.",
+    "features": [
+      "Capacity per bake and pickup window",
+      "Mixed-product oven allocation",
+      "Shareable weekly preorder page",
+      "Waitlist for canceled orders",
+      "Production counts by bake stage",
+      "Pickup roster with collected markers"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "food-label-revision",
+    "category": "Food & Beverage",
+    "name": "Label Revision",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "small packaged food producers reconciling supplier substitutions with printed ingredient labels",
+    "challenge": "find which approved label drafts reference a changed ingredient before ordering another print run",
+    "outcome": "a review list that points a qualified human to affected copy and source documents",
+    "monetization": "$59 one-time per production desk with optional training.",
+    "features": [
+      "Versioned ingredient and label text imports",
+      "Recipe-to-label cross-reference",
+      "Side-by-side wording differences",
+      "Supplier document reference fields",
+      "Manual approval and change note",
+      "Impacted label report for the print coordinator"
+    ],
+    "suggested_stack": "Tauri + TypeScript + React + SQLite"
+  },
+  {
+    "slug": "food-kitchen-turn",
+    "category": "Food & Beverage",
+    "name": "Kitchen Turn",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "shared commercial kitchen managers renting benches, ovens, and storage to food entrepreneurs",
+    "challenge": "schedule overlapping renters without double-booking equipment or losing track of storage and cleanup handoffs",
+    "outcome": "reservations reflect the equipment actually available and the condition of each space",
+    "monetization": "$89/month per kitchen plus an optional setup package for floor plans and equipment.",
+    "features": [
+      "Bench and equipment resource calendar",
+      "Storage slot assignments",
+      "Turnover buffers by reservation type",
+      "Renter check-in and cleanup checklist",
+      "Maintenance outage blocks",
+      "Monthly usage and rent export"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "food-pour-board",
+    "category": "Food & Beverage",
+    "name": "Pour Board",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "independent coffee roasters rotating wholesale offerings for cafe partners",
+    "challenge": "tell each cafe what is still available, when a lot ends, and which replacement they approved",
+    "outcome": "fewer unavailable wholesale orders and a confirmed transition to the next lot",
+    "monetization": "$39/month per roaster including a private page for each cafe partner.",
+    "features": [
+      "Shared lot inventory and roast calendar",
+      "Cafe allocations and standing orders",
+      "Low-lot notices tied to planned orders",
+      "Replacement sample tracking",
+      "Cafe approval for lot substitutions",
+      "Wholesale orders by roast date"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "realestate-turn-spec",
+    "category": "Real Estate",
+    "name": "Turn Spec",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "small property managers coordinating several make-ready vendors between tenants",
+    "challenge": "sequence painting, flooring, cleaning, and final checks when a late job can delay the entire turnover",
+    "outcome": "a shared schedule that identifies the next vendor and the true ready date for each unit",
+    "monetization": "$39/month for up to 30 managed units with a larger portfolio tier.",
+    "features": [
+      "Unit turnover templates by property",
+      "Task sequence with vendor handoffs",
+      "Mobile proof of completion",
+      "Issue reopen and reassign controls",
+      "Ready-to-show date projection",
+      "Vacancy days and turnover export"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "realestate-lease-loom",
+    "category": "Real Estate",
+    "name": "Lease Loom",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "shop owners comparing commercial leases for two possible locations",
+    "challenge": "compare occupancy costs when rent increases, shared expenses, and free-rent periods are structured differently",
+    "outcome": "a year-by-year cost comparison with assumptions ready for the owner's broker or adviser to review",
+    "monetization": "Free basic comparison; $19 for a downloadable scenario report and spreadsheet.",
+    "features": [
+      "Base rent and scheduled increase rows",
+      "Free rent and tenant improvement allowance fields",
+      "User-entered shared expense assumptions",
+      "Monthly and annual cost comparison",
+      "Low and high operating cost scenarios",
+      "Exportable assumptions list for outside review"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "realestate-key-rack",
+    "category": "Real Estate",
+    "name": "Key Rack",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "regional property managers issuing physical keys to maintenance staff and vendors",
+    "challenge": "find overdue keys and verify their return without putting access codes in a shared spreadsheet",
+    "outcome": "a restricted custody record for every labeled key and an escalation queue for missing returns",
+    "monetization": "$69/month per office with fees based on active buildings.",
+    "features": [
+      "Opaque inventory tags without addresses",
+      "Role-restricted key checkout",
+      "Expected return windows",
+      "Supervisor exception and overdue queue",
+      "Two-person reconciliation option",
+      "Access-controlled custody report"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "realestate-floorplan-proof",
+    "category": "Real Estate",
+    "name": "Floorplan Proof",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "real estate photography studios delivering listing plans and image packages",
+    "challenge": "catch mislabeled rooms, wrong-unit assets, and out-of-date floor plans before sending a package to an agent",
+    "outcome": "a verified export with assets grouped under the correct unit and listing version",
+    "monetization": "$49 one-time per editor plus an optional studio preset pack.",
+    "features": [
+      "Local folder import and preview",
+      "Room label and unit identifier checks",
+      "Plan-to-photo assignment board",
+      "Missing and duplicate file flags",
+      "Client-specific naming presets",
+      "Delivery ZIP with readable asset manifest"
+    ],
+    "suggested_stack": "Tauri + Rust + React + local file APIs"
+  },
+  {
+    "slug": "realestate-board-quote-book",
+    "category": "Real Estate",
+    "name": "Board Quote Book",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small condominium associations soliciting proposals for common-area maintenance",
+    "challenge": "compare bids when every contractor includes different work, exclusions, and warranty terms",
+    "outcome": "a readable board packet showing missing details and how the final selection was made",
+    "monetization": "$19/month per association or a $25 one-project pass.",
+    "features": [
+      "Standard scope checklist by project",
+      "Bid line comparison against that scope",
+      "Clarification question tracker",
+      "Warranty and exclusion highlights",
+      "Board review and selection note",
+      "Shareable decision packet"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "transport-dock-window",
+    "category": "Transportation",
+    "name": "Dock Window",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "small warehouses assigning delivery slots to multiple carriers without a yard management system",
+    "challenge": "prevent simultaneous arrivals from exceeding dock or unloading crew capacity",
+    "outcome": "carriers can request realistic windows and receivers can prepare for the actual day's load",
+    "monetization": "$49/month per warehouse, with free carrier booking links.",
+    "features": [
+      "Dock capacity calendar",
+      "Slot lengths by load and unload type",
+      "Carrier booking request link",
+      "On-site arrival and departure timestamps",
+      "Late and reschedule queue",
+      "Wait time report by carrier and shift"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "transport-charge-shift",
+    "category": "Transportation",
+    "name": "Charge Shift",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "local delivery firms trialing two or three electric vans on a shared charger",
+    "challenge": "see whether each van can get enough charging time before its next scheduled route",
+    "outcome": "a charging plan that flags vehicles likely to miss their dispatcher-set readiness target",
+    "monetization": "Free single-depot planner; $15 for reusable scenarios and printable schedules.",
+    "features": [
+      "Arrival and departure blocks by van",
+      "Starting and target charge input",
+      "Editable charger power assumptions",
+      "Shared charger time allocation",
+      "Departure readiness warnings",
+      "Printable next-shift charging plan"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "transport-proof-tidy",
+    "category": "Transportation",
+    "name": "Proof Tidy",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "regional courier billing clerks matching driver delivery slips to invoice line items",
+    "challenge": "rename and match batches of proof files without opening every scan one at a time",
+    "outcome": "a reconciled batch and a short list of missing proofs before invoices are sent",
+    "monetization": "$49 one-time per billing workstation.",
+    "features": [
+      "Manifest CSV and scan folder import",
+      "Split view for matching scans to stops",
+      "Bulk rename preview",
+      "Duplicate and missing stop indicators",
+      "Exception notes by delivery reference",
+      "Invoice evidence bundle export"
+    ],
+    "suggested_stack": "Tauri + React + TypeScript + local file APIs"
+  },
+  {
+    "slug": "transport-return-pallet",
+    "category": "Transportation",
+    "name": "Return Pallet",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "regional produce distributors recovering reusable crates and pallets along delivery routes",
+    "challenge": "track returnable containers by customer and stop when drivers, customers, and warehouse receivers count differently",
+    "outcome": "an agreed outstanding balance by location with enough evidence to resolve disputes",
+    "monetization": "$99/month per depot with pricing by active delivery routes.",
+    "features": [
+      "Container types and account balances",
+      "Driver delivery and pickup count capture",
+      "Customer acknowledgment link",
+      "Warehouse return reconciliation",
+      "Lost or damaged container workflow",
+      "Aged balance statement by account"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + offline sync"
+  },
+  {
+    "slug": "transport-spare-route",
+    "category": "Transportation",
+    "name": "Spare Route",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "private shuttle operators planning backup coverage for contracted commuter routes",
+    "challenge": "find an available driver and properly sized vehicle when a scheduled assignment is withdrawn",
+    "outcome": "dispatchers see which segments lack viable backup before the next service day",
+    "monetization": "$49/month for small operators, with tiers by active route count.",
+    "features": [
+      "Route requirements and vehicle capacities",
+      "Dispatcher-entered driver availability",
+      "Primary and backup assignment board",
+      "Overlapping coverage conflict checks",
+      "Manual reassignment confirmation",
+      "Daily uncovered routes digest"
+    ],
+    "suggested_stack": "React + TypeScript + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "environment-reroute-stock",
+    "category": "Environment",
+    "name": "Reroute Stock",
+    "scope": "Full Product",
+    "platform": "Web and Mobile",
+    "audience": "commercial strip-out contractors finding buyers for reusable fixtures before demolition starts",
+    "challenge": "reserve reusable items around narrow removal windows without promising material that cannot be recovered intact",
+    "outcome": "a dated recovery plan with buyer commitments and documented quantities diverted from disposal",
+    "monetization": "$79 per project for contractors with an annual tier for repeat use.",
+    "features": [
+      "Photo inventory by room or floor",
+      "Removal window and condition notes",
+      "Buyer reservation requests",
+      "Pickup confirmation and quantity adjustments",
+      "Fallback donation contact list",
+      "Recovery totals for the project report"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "environment-sort-sample",
+    "category": "Environment",
+    "name": "Sort Sample",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "facilities teams recording periodic waste stream samples for an office or arena",
+    "challenge": "capture consistent category weights without rewriting paper tally sheets into a spreadsheet",
+    "outcome": "comparable sample reports that highlight where signage or bin placement needs improvement",
+    "monetization": "Free for one site; $19/month for site comparisons and report templates.",
+    "features": [
+      "Configurable waste category list",
+      "Weight entry with container tare",
+      "Sample location and collection timestamp",
+      "Optional signage and bin placement photos",
+      "Contamination share by sample",
+      "Export for site review meetings"
+    ],
+    "suggested_stack": "Expo + TypeScript + SQLite + optional Netlify Server sync"
+  },
+  {
+    "slug": "environment-meter-bridge",
+    "category": "Environment",
+    "name": "Meter Bridge",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "energy consultants combining meter exports for multi-tenant commercial buildings",
+    "challenge": "align interval files with different units, timestamps, and gaps before starting an energy review",
+    "outcome": "a normalized dataset plus an explicit record of missing intervals and assumptions",
+    "monetization": "$79 one-time per consultant with optional shared mapping presets.",
+    "features": [
+      "Saved mappings per utility export format",
+      "Unit and time zone normalization",
+      "Missing and duplicate interval markers",
+      "Day-level chart for spot checks",
+      "User-approved gap handling rules",
+      "Normalized CSV and quality report export"
+    ],
+    "suggested_stack": "Tauri + Rust + React + SQLite"
+  },
+  {
+    "slug": "environment-dark-hours",
+    "category": "Environment",
+    "name": "Dark Hours",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "lighting retrofit installers surveying exterior fixtures at commercial properties",
+    "challenge": "record which lights stay on after closing and compare proposed timers or shielding without losing fixture details",
+    "outcome": "a site-specific retrofit proposal with photo evidence and transparent energy assumptions",
+    "monetization": "$39/month per installer with reusable proposal templates and a site cap on the starter plan.",
+    "features": [
+      "Mobile fixture inventory by property zone",
+      "Wattage, orientation, and control notes",
+      "After-hours observation photos",
+      "Existing versus proposed operating schedule",
+      "Estimated energy comparison with editable assumptions",
+      "Client-ready retrofit scope export"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "environment-shade-sheet",
+    "category": "Environment",
+    "name": "Shade Sheet",
+    "scope": "Solo SaaS",
+    "platform": "Web and Mobile",
+    "audience": "landscape contractors documenting establishment visits for newly planted street trees",
+    "challenge": "keep watering visits, damaged supports, and replacement decisions traceable across crews and seasons",
+    "outcome": "an auditable visit history the contractor can share with a city or property client",
+    "monetization": "$49/month per contractor with tiers based on active sites.",
+    "features": [
+      "Tree registry with street or site positions",
+      "Recurring visit schedule by planting batch",
+      "Mobile visit checklist",
+      "Damage and follow-up photo capture",
+      "Replacement request review queue",
+      "Client-ready seasonal maintenance report"
+    ],
+    "suggested_stack": "React PWA + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "ai-redaction-rehearsal",
+    "category": "AI & Machine Learning",
+    "name": "Redaction Rehearsal",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "product researchers preparing sample notes for use in AI experiments",
+    "challenge": "review likely personal identifiers before sending a working sample to another tool",
+    "outcome": "an explicitly approved redacted copy with the original kept on the user's machine",
+    "monetization": "$39 one-time desktop license with optional reusable team patterns.",
+    "features": [
+      "Local Markdown and plain text imports",
+      "Candidate masking rules for contact details",
+      "On-device name detection suggestions",
+      "Manual original versus masked review",
+      "Consistent placeholder labels within an export",
+      "Redacted copy export without originals"
+    ],
+    "suggested_stack": "Tauri + React + Rust + optional local named-entity recognition"
+  },
+  {
+    "slug": "ai-triage-scorecard",
+    "category": "AI & Machine Learning",
+    "name": "Triage Scorecard",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "small customer support teams evaluating ticket categorization before allowing automatic routing",
+    "challenge": "identify which labels a classifier gets wrong before handing real queues over to it",
+    "outcome": "an evidence-backed choice of which categories can be suggested and which still need manual review",
+    "monetization": "Free local evaluation; $18 for saved comparisons and a rollout report export.",
+    "features": [
+      "Redacted or synthetic labeled ticket import",
+      "Predictions import from a test run",
+      "Per-category confusion matrix",
+      "Confidence threshold preview",
+      "Sample errors with reviewer notes",
+      "Rollout recommendation worksheet"
+    ],
+    "suggested_stack": "React + TypeScript + Vite + IndexedDB"
+  },
+  {
+    "slug": "ai-catalog-draft-desk",
+    "category": "AI & Machine Learning",
+    "name": "Catalog Draft Desk",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "wholesale distributors rewriting incomplete supplier descriptions for their product catalogs",
+    "challenge": "draft consistent listings without inventing dimensions, materials, or compatibility details",
+    "outcome": "review-ready copy with each factual claim traceable to an approved supplier field",
+    "monetization": "$39/month per catalog team with a metered allowance for draft generation.",
+    "features": [
+      "Supplier product attribute import",
+      "Field allowlist by product family",
+      "Draft copy with source field references",
+      "Unsupported attribute warning",
+      "Human approval queue",
+      "Approved listing CSV export"
+    ],
+    "suggested_stack": "React + Netlify Server + Netlify AI Gateway + PostgreSQL"
+  },
+  {
+    "slug": "ai-answer-audit-trail",
+    "category": "AI & Machine Learning",
+    "name": "Answer Audit Trail",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "knowledge operations teams piloting internal search assistants over company handbooks",
+    "challenge": "tell whether a poor answer came from stale content, weak retrieval, or an unsupported claim",
+    "outcome": "reviewers can assign each problem to the right owner and verify the fix against a repeatable test",
+    "monetization": "$89/month per workspace plus reviewer seats for larger teams.",
+    "features": [
+      "Private evaluation question sets",
+      "Versioned answer and retrieval trace imports",
+      "Source snippets shown next to each claim",
+      "Failure reason and responsible owner fields",
+      "Retest comparisons after fixes",
+      "Aggregate evaluation trend view"
+    ],
+    "suggested_stack": "React + Netlify Server + Netlify Identity + PostgreSQL"
+  },
+  {
+    "slug": "ai-caption-review-line",
+    "category": "AI & Machine Learning",
+    "name": "Caption Review Line",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "video accessibility teams reviewing draft transcripts for paid training libraries",
+    "challenge": "prioritize uncertain proper names and technical terms without asking every reviewer to rewatch every recording",
+    "outcome": "review effort goes to the most consequential ambiguities before final captions are published",
+    "monetization": "$49/month per team with an additional usage tier for audio processing.",
+    "features": [
+      "Transcript and timestamp imports",
+      "Glossary check for known technical terms",
+      "Low-confidence segment review queue",
+      "Audio playback around marked phrases",
+      "Reviewer approval and second-pass flags",
+      "Approved WebVTT and SRT exports"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
   }
 ]
