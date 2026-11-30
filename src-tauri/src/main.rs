@@ -362,6 +362,8 @@ async fn generate_idea_with_anthropic(
 
 Avoid generic "AI wrapper for everything" clichés—anchor the concept in a concrete workflow, sharp target user, and clear wedge feature.
 
+For science, biotechnology, and pharmaceutical ideas, focus on software for research data, education, documentation, or operations. Do not propose tools for biological engineering, drug design or manufacture, or clinical decisions.
+
 Return ONLY valid JSON matching this exact structure:
 {{
   "name": "Short memorable product name (1-3 words)",
@@ -551,15 +553,20 @@ mod tests {
     use std::collections::HashSet;
 
     #[test]
-    fn shared_catalog_contains_curated_ideas_across_sixteen_categories() {
-        assert_eq!(IDEA_CATALOG.len(), 180);
+    fn shared_catalog_contains_curated_ideas_across_eighteen_categories() {
+        assert_eq!(IDEA_CATALOG.len(), 200);
         let categories: HashSet<&str> = IDEA_CATALOG.iter().map(|p| p.category.as_str()).collect();
-        assert_eq!(categories.len(), 16);
+        assert_eq!(categories.len(), 18);
     }
 
     #[test]
     fn generates_distinct_ideas_within_same_category_when_excluding_seen() {
-        for (category, count) in [("Business", 15), ("Fintech", 11)] {
+        for (category, count) in [
+            ("Business", 15),
+            ("Fintech", 11),
+            ("Science & Biotechnology", 10),
+            ("Pharmaceuticals", 10),
+        ] {
             let mut seen: Vec<String> = Vec::new();
             for _ in 0..count {
                 let idea = generate_local_idea_with_filters(LocalGenFilter {

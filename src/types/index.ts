@@ -51,6 +51,8 @@ export const CATEGORIES = [
   'Business',
   'Fintech',
   'Healthcare',
+  'Science & Biotechnology',
+  'Pharmaceuticals',
   'E-commerce',
   'Education',
   'SaaS',
