@@ -171,6 +171,8 @@ export async function generateAiIdeaInBrowser(
 
 Avoid generic "AI wrapper for everything" clichés—anchor the concept in a concrete workflow, sharp target user, and clear wedge feature.
 
+For science, biotechnology, and pharmaceutical ideas, focus on software for research data, education, documentation, or operations. Do not propose tools for biological engineering, drug design or manufacture, or clinical decisions.
+
 Return ONLY valid JSON matching this exact structure:
 {
   "name": "Short memorable product name (1-3 words)",

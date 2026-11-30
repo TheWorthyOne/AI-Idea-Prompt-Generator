@@ -3612,5 +3612,405 @@
       "Approved WebVTT and SRT exports"
     ],
     "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "science-figure-footnotes",
+    "category": "Science & Biotechnology",
+    "name": "Figure Footnotes",
+    "scope": "Weekend MVP",
+    "platform": "Desktop",
+    "audience": "researchers preparing plots for collaborative manuscripts",
+    "challenge": "trace each plot back to the data and script versions that produced it",
+    "outcome": "a portable source checklist coauthors can review before submission",
+    "monetization": "Free for one manuscript; one-time license for unlimited projects.",
+    "features": [
+      "Figure file import and thumbnail gallery",
+      "Data and script version references per panel",
+      "Missing source checklist",
+      "Caption revision history",
+      "Coauthor comments imported from a review file",
+      "Markdown provenance manifest export"
+    ],
+    "suggested_stack": "Tauri + React + SQLite"
+  },
+  {
+    "slug": "science-field-notebook-map",
+    "category": "Science & Biotechnology",
+    "name": "Field Notebook Map",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "citizen-science groups documenting common urban plants",
+    "challenge": "combine volunteers' photos and notes into a consistent seasonal survey",
+    "outcome": "a shareable neighborhood map that omits precise locations from public exports",
+    "monetization": "Free individual notebooks; annual plans for clubs running recurring surveys.",
+    "features": [
+      "Offline photo and observation capture",
+      "Volunteer survey checklist",
+      "Approximate location grid for shared observations",
+      "Review queue for duplicate sightings",
+      "Seasonal comparison by neighborhood",
+      "CSV export with coarse location fields"
+    ],
+    "suggested_stack": "React Native + Expo + SQLite + MapLibre"
+  },
+  {
+    "slug": "science-paper-comparison-desk",
+    "category": "Science & Biotechnology",
+    "name": "Paper Comparison Desk",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "graduate students reading open-access environmental science papers",
+    "challenge": "keep each finding tied to the paper, study population, and limitations it came from",
+    "outcome": "a source-linked evidence table instead of scattered highlights",
+    "monetization": "Free personal capture; paid course licenses for shared templates.",
+    "features": [
+      "Manual excerpt capture with source link",
+      "DOI and publication title fields",
+      "Side-by-side study comparison",
+      "Limitations and uncertainty notes",
+      "Tags for conflicting results",
+      "Citation-linked Markdown export"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions API + IndexedDB"
+  },
+  {
+    "slug": "science-core-booking-board",
+    "category": "Science & Biotechnology",
+    "name": "Core Booking Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "university facilities coordinating shared microscopy equipment",
+    "challenge": "fill instrument time without double-bookings or manual back-and-forth over cancellations",
+    "outcome": "one schedule with open slots, waitlists, and maintenance windows",
+    "monetization": "Monthly subscription per facility with a small-team tier.",
+    "features": [
+      "Calendar with instrument and room filters",
+      "Staff-maintained booking eligibility list",
+      "Waitlist notifications for released slots",
+      "Maintenance blackout windows",
+      "Check-in and cancellation history",
+      "Utilization report by instrument"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "biotech-plant-image-review",
+    "category": "Science & Biotechnology",
+    "name": "Plant Image Review",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "plant science classrooms and research teams organizing existing microscopy images",
+    "challenge": "collect consistent labels on reference images without reconciling hand-edited spreadsheets",
+    "outcome": "an agreed image annotation set with disagreements preserved for review",
+    "monetization": "Free classroom projects; monthly fee for larger shared libraries.",
+    "features": [
+      "Reference image gallery with scale metadata",
+      "Point and region annotations",
+      "Project-specific labeling glossary",
+      "Independent reviewer passes",
+      "Disagreement review board",
+      "Versioned annotation export"
+    ],
+    "suggested_stack": "React + Canvas API + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "biotech-culture-crate",
+    "category": "Science & Biotechnology",
+    "name": "Culture Crate",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small yogurt and cultured dairy brands coordinating finished-goods inventory",
+    "challenge": "match packaged batches to cold-room stock and outbound orders",
+    "outcome": "a clear record of where finished cases are stored and which orders received them",
+    "monetization": "Monthly subscription per packing site.",
+    "features": [
+      "Finished-goods lot import",
+      "Case barcode label printing",
+      "Cold-room shelf assignments",
+      "Order-to-lot shipment matching",
+      "Damaged stock reconciliation",
+      "Traceability report for a selected lot"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + browser barcode scanning"
+  },
+  {
+    "slug": "science-museum-catalog-bridge",
+    "category": "Science & Biotechnology",
+    "name": "Museum Catalog Bridge",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "natural history collections digitizing legacy mineral specimen records",
+    "challenge": "reconcile historic drawer labels with modern catalog records before public release",
+    "outcome": "a reviewed collection export that keeps the original label wording alongside corrections",
+    "monetization": "Institutional subscription with optional onboarding for legacy catalog imports.",
+    "features": [
+      "Side-by-side label image and transcription review",
+      "Accession number conflict queue",
+      "Original and normalized vocabulary fields",
+      "Location visibility controls for public records",
+      "Curator approval for release batches",
+      "Public catalog CSV export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "science-observatory-shiftbook",
+    "category": "Science & Biotechnology",
+    "name": "Observatory Shiftbook",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "volunteer observatories sharing telescopes across rotating teams",
+    "challenge": "hand off observation notes and equipment issues between nights",
+    "outcome": "an auditable observing log and a short briefing for the next volunteer",
+    "monetization": "Annual site license with discounted plans for astronomy clubs.",
+    "features": [
+      "Nightly observing log template",
+      "Target and weather notes",
+      "Equipment issue tags by telescope",
+      "Next-shift handoff checklist",
+      "Searchable observation archive",
+      "Monthly observing summary export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "science-watershed-data-desk",
+    "category": "Science & Biotechnology",
+    "name": "Watershed Data Desk",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "watershed educators comparing public stream monitoring records",
+    "challenge": "line up readings from different stations without hiding missing weeks or inconsistent units",
+    "outcome": "readable comparison charts with the source and coverage visible alongside the data",
+    "monetization": "Free charting; paid classroom workbooks and reusable lesson sets.",
+    "features": [
+      "CSV drag-and-drop import",
+      "Date and unit column mapping",
+      "Missing reading flags",
+      "Side-by-side station charts",
+      "Source and attribution fields",
+      "Printable lesson chart export"
+    ],
+    "suggested_stack": "React + TypeScript + Observable Plot + IndexedDB"
+  },
+  {
+    "slug": "biotech-reference-slide-library",
+    "category": "Science & Biotechnology",
+    "name": "Reference Slide Library",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "biology departments teaching microscopy with existing image collections",
+    "challenge": "reuse teaching images across courses without losing source credits or answer keys",
+    "outcome": "a reviewed collection of reference slides instructors can turn into interactive lessons",
+    "monetization": "Annual department license based on the number of active courses.",
+    "features": [
+      "Zoomable viewer for prepared reference images",
+      "Attribution and reuse notes",
+      "Instructor-curated slide collections",
+      "Image hotspot quizzes",
+      "Separate instructor and student views",
+      "Course activity summary"
+    ],
+    "suggested_stack": "React + OpenSeadragon + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "pharma-expiry-walk",
+    "category": "Pharmaceuticals",
+    "name": "Expiry Walk",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "pharmacy inventory technicians conducting routine shelf checks",
+    "challenge": "record short-dated stock without repeatedly copying package details into a spreadsheet",
+    "outcome": "a dated inventory review list for staff follow-up",
+    "monetization": "One-time license for one location; paid team plans for multiple stores.",
+    "features": [
+      "Barcode capture with manual entry fallback",
+      "Lot and printed expiration entry",
+      "Shelf-by-shelf checklists",
+      "Configurable upcoming expiration view",
+      "Manual follow-up status per item",
+      "Inventory-only CSV export"
+    ],
+    "suggested_stack": "React Native + Expo Camera + SQLite"
+  },
+  {
+    "slug": "pharma-leaflet-release-desk",
+    "category": "Pharmaceuticals",
+    "name": "Leaflet Release Desk",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "publication teams distributing approved pharmaceutical information leaflets",
+    "challenge": "replace obsolete leaflet files without mixing up language versions or approval records",
+    "outcome": "a single register of approved files with clear links from current versions to their predecessors",
+    "monetization": "Monthly subscription by publication team and document volume.",
+    "features": [
+      "Approved PDF upload and version history",
+      "Language and product metadata",
+      "Reviewer assignment and recorded sign-off",
+      "Superseded file warnings",
+      "Shareable links to the current approved copy",
+      "Release activity export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "pharma-public-trial-records",
+    "category": "Pharmaceuticals",
+    "name": "Trial Records Desk",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "pharmaceutical research librarians reconciling public trial registrations and publications",
+    "challenge": "connect public registry records to matching papers without confusing similarly named studies",
+    "outcome": "a researcher-reviewed bibliography keyed by trial identifier",
+    "monetization": "One-time desktop license with institutional volume pricing.",
+    "features": [
+      "Public registry and citation CSV import",
+      "Registration ID matching suggestions",
+      "Manual review for conflicting records",
+      "Links to original public sources",
+      "Record update notes",
+      "Reviewed bibliography export"
+    ],
+    "suggested_stack": "Tauri + React + SQLite"
+  },
+  {
+    "slug": "pharma-supply-notice-board",
+    "category": "Pharmaceuticals",
+    "name": "Supply Notice Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "pharmacy purchasing teams tracking supplier availability notices",
+    "challenge": "turn duplicate emails and spreadsheet updates into an orderly procurement follow-up list",
+    "outcome": "a date-stamped status board with the original notice attached to every entry",
+    "monetization": "Monthly workspace fee with a multi-location purchasing tier.",
+    "features": [
+      "Manual supplier notice intake",
+      "Matching by product and package identifier",
+      "Source and received date on each notice",
+      "Status history with stale notice flags",
+      "Purchasing follow-up assignments",
+      "Weekly supply bulletin export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "pharma-package-proof-review",
+    "category": "Pharmaceuticals",
+    "name": "Package Proof Review",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "pharmaceutical packaging teams coordinating internal artwork proof reviews",
+    "challenge": "collect reviewer feedback on the same proof instead of chasing comments across email attachments",
+    "outcome": "a single sign-off trail tied to exact artwork revisions",
+    "monetization": "Annual team plan based on active packaging projects.",
+    "features": [
+      "Private upload of supplied PDF proofs",
+      "Side-by-side revision viewer",
+      "Page-anchored review comments",
+      "Reviewer assignment by project",
+      "Required sign-off checklist",
+      "Revision history and decision export"
+    ],
+    "suggested_stack": "React + PDF.js + Netlify Server + PostgreSQL + Netlify Blobs"
+  },
+  {
+    "slug": "pharma-returns-reconciler",
+    "category": "Pharmaceuticals",
+    "name": "Returns Reconciler",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "pharmacy purchasing teams reconciling stock returns with supplier credit memos",
+    "challenge": "find partial or missing credits without comparing every shipment and memo by hand",
+    "outcome": "an exception queue with supporting paperwork ready for supplier follow-up",
+    "monetization": "Monthly subscription based on the number of locations.",
+    "features": [
+      "Return shipment CSV import",
+      "Supplier credit memo intake",
+      "Matching by return reference and package identifier",
+      "Partial credit and duplicate flags",
+      "Manual exception resolution history",
+      "Open balance report by supplier"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "pharma-shift-handoff-board",
+    "category": "Pharmaceuticals",
+    "name": "Shift Handoff Board",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "community pharmacy managers handing off non-clinical tasks between teams",
+    "challenge": "track open restocking, maintenance, and supplier follow-ups without mixing them into patient records",
+    "outcome": "a short operations briefing with a named owner for each open task",
+    "monetization": "Free single-location starter; paid templates and rollups for multi-site operators.",
+    "features": [
+      "Restocking and maintenance task templates",
+      "Task owner and due date fields",
+      "Open-issue list for the incoming shift",
+      "Handoff acknowledgment",
+      "Recurring equipment check reminders",
+      "Weekly completion summary"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "pharma-safety-training-inbox",
+    "category": "Pharmaceuticals",
+    "name": "Safety Training Inbox",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "drug safety trainers teaching new staff how to document incoming reports",
+    "challenge": "give trainees practice using fictional cases without placing test records in live reporting systems",
+    "outcome": "an isolated training workspace that tracks documentation practice and instructor feedback",
+    "monetization": "Annual training license based on active learner seats.",
+    "features": [
+      "Instructor-authored fictional case library",
+      "Simulated intake inbox",
+      "Structured documentation practice form",
+      "Instructor checklist for missing fields",
+      "Private learner feedback and retries",
+      "Cohort completion report"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "pharma-public-document-bookmarks",
+    "category": "Pharmaceuticals",
+    "name": "Label Sourcebook",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "pharmaceutical information teams maintaining references to public product documents",
+    "challenge": "keep internal bookmarks attached to the exact public document revision they cite",
+    "outcome": "a citation collection with original sources, revision dates, and manual review reminders",
+    "monetization": "Free individual bookmarks; paid shared reference collections.",
+    "features": [
+      "One-click public source bookmark capture",
+      "Document title and revision date fields",
+      "Product and market tags",
+      "Duplicate URL detection",
+      "Manual recheck reminders",
+      "Citation list export with access dates"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions API + IndexedDB"
+  },
+  {
+    "slug": "pharma-lot-notice-match",
+    "category": "Pharmaceuticals",
+    "name": "Lot Notice Match",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "pharmacy stock coordinators reviewing public recall notices against on-hand inventory",
+    "challenge": "find possible inventory matches without retyping every lot and package identifier",
+    "outcome": "a review queue of possible matches linked to the original notice for staff verification",
+    "monetization": "Monthly subscription per inventory site.",
+    "features": [
+      "Inventory import with lot and package identifiers",
+      "Public notice intake with source link",
+      "Exact matches separated from uncertain matches",
+      "Manual confirmation and dismissal reasons",
+      "Shelf location view for confirmed stock",
+      "Review history export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
   }
 ]

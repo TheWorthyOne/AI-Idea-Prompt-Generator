@@ -9,8 +9,8 @@ A powerful cross-platform desktop application that generates detailed startup an
 
 ### 🎯 AI-Powered Idea Generation
 - Generate innovative startup and application ideas using Claude AI
-- Generate from 180 curated product ideas offline, without an API key
-- Filter by 16 categories, including Business for ideas in sales, purchasing, field services, and operations
+- Generate from 200 curated product ideas offline, without an API key
+- Filter by 18 categories, including Business, Science & Biotechnology, and Pharmaceuticals
 - Each idea includes:
   - Detailed concept description
   - Platform recommendation (Web, Mobile, Desktop, or Multi-platform)
@@ -153,7 +153,7 @@ The built application will be available in `src-tauri/target/release/bundle/`:
 
 ### Generating Ideas
 
-1. Choose **Business** in the domain dropdown for ideas in sales, purchasing, field services, and operations, or choose **All Categories** for variety.
+1. Choose a domain such as **Business** for operations ideas, **Science & Biotechnology** for research and lab software, or **Pharmaceuticals** for pharmacy and documentation workflows. Choose **All Categories** for variety.
 2. Click **Generate fresh idea** to draw from the offline catalog. If you have configured an API key, the button generates a custom idea with Claude instead.
 3. Review the generated idea and use its prompt options to get a build prompt, product spec, or UI prompt.
 
