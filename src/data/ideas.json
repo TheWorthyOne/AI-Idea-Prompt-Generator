@@ -4012,5 +4012,1656 @@
       "Review history export"
     ],
     "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "business-name-tent",
+    "category": "Business",
+    "name": "Name Tent Maker",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "workshop hosts running small in-person sessions",
+    "challenge": "make legible name tents without laying out a document",
+    "outcome": "a single folded name tent ready to print",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Name and organization inputs",
+      "Print-ready folded layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "business-sale-sign",
+    "category": "Business",
+    "name": "Sale Sign Studio",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "market stall owners making signs on short notice",
+    "challenge": "turn a product name and price into a readable sign",
+    "outcome": "a clean price sign sized for home printing",
+    "monetization": "Free basic sign maker.",
+    "features": [
+      "Product and price fields",
+      "Print-friendly sign preview"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "business-whos-on-break",
+    "category": "Business",
+    "name": "Break Board",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "small shops coordinating breaks on a single shift",
+    "challenge": "see which coworker is on break without a group chat",
+    "outcome": "a shared-at-a-glance status board on one device",
+    "monetization": "Free single-screen utility.",
+    "features": [
+      "Editable staff list",
+      "On-break toggle for each person"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "business-order-exceptions",
+    "category": "Business",
+    "name": "Order Exceptions Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small distributors chasing purchase orders with missing details",
+    "challenge": "assign each order issue to one owner before it delays dispatch",
+    "outcome": "a short queue of exceptions with a clear next step",
+    "monetization": "Monthly pricing per dispatch team.",
+    "features": [
+      "Exception intake with order reference",
+      "Owner and next-action assignment",
+      "Aging view grouped by status"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "business-vendor-contact-card",
+    "category": "Business",
+    "name": "Vendor Contact Clip",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "office managers bookmarking supplier support pages",
+    "challenge": "keep the useful contact path alongside the page where it was found",
+    "outcome": "portable vendor reference cards",
+    "monetization": "Free capture tool with a paid bulk export feature.",
+    "features": [
+      "Toolbar form for page title and URL",
+      "Contact and hours fields",
+      "CSV export of saved cards"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions API"
+  },
+  {
+    "slug": "business-training-coverage",
+    "category": "Business",
+    "name": "Cross-Training Grid",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "multi-location service businesses planning staff coverage",
+    "challenge": "see where only one person knows an essential procedure",
+    "outcome": "a coverage map that shows who can teach each task and where to schedule practice",
+    "monetization": "Annual pricing per location.",
+    "features": [
+      "Task ownership matrix by location",
+      "Mentor and learner pairing",
+      "Practice sign-off history",
+      "Role-based coverage report"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "fintech-percent-fee-split",
+    "category": "Fintech",
+    "name": "Fee Breakdown",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "freelancers checking a flat fee plus a percentage deduction",
+    "challenge": "see what remains after a fee without doing mental math",
+    "outcome": "a plain breakdown of gross amount, fee, and net amount",
+    "monetization": "Free calculator.",
+    "features": [
+      "Amount and fee inputs",
+      "Itemized net calculation"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "fintech-hourly-equivalent",
+    "category": "Fintech",
+    "name": "Rate Side by Side",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "freelancers comparing two fixed-price offers",
+    "challenge": "compare offers with different estimated hours on the same scale",
+    "outcome": "two effective hourly rates side by side",
+    "monetization": "Free comparison tool.",
+    "features": [
+      "Price and hours inputs for two offers",
+      "Side-by-side hourly totals"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "fintech-sinking-fund",
+    "category": "Fintech",
+    "name": "Savings Steps",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people setting aside money for a planned purchase",
+    "challenge": "split the remaining amount into equal contributions",
+    "outcome": "a simple contribution amount based on the number of periods they enter",
+    "monetization": "Free savings calculator.",
+    "features": [
+      "Goal, saved amount, and period inputs",
+      "Remaining amount and per-period calculation"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "fintech-statement-columns",
+    "category": "Fintech",
+    "name": "Column Bridge",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "bookkeepers importing statement exports into accounting worksheets",
+    "challenge": "put fields from inconsistent CSV files in the expected order",
+    "outcome": "a normalized CSV with a preview of changes",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Local CSV file picker",
+      "Drag-to-map column preview",
+      "Reusable mappings and clean CSV export"
+    ],
+    "suggested_stack": "Tauri + TypeScript + CSV parser"
+  },
+  {
+    "slug": "fintech-cash-drawer-close",
+    "category": "Fintech",
+    "name": "Till Close Notes",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "community venues reconciling staffed cash drawers",
+    "challenge": "record till counts and explain discrepancies before handing off",
+    "outcome": "a timestamped closing record for review",
+    "monetization": "Monthly subscription per venue.",
+    "features": [
+      "Denomination count form",
+      "Expected-versus-counted summary with notes",
+      "Closing review and export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "fintech-installment-match",
+    "category": "Fintech",
+    "name": "Installment Matchboard",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small training providers that accept payments in installments",
+    "challenge": "match partial payments to the correct enrollment without reconstructing spreadsheets",
+    "outcome": "a ledger that shows posted amounts and open balances",
+    "monetization": "Monthly pricing per program administrator.",
+    "features": [
+      "Enrollment and installment schedule import",
+      "Manual partial-payment matching",
+      "Open balance and exception reports"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "healthcare-waiting-room-card",
+    "category": "Healthcare",
+    "name": "Waiting Room Card",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "clinic receptionists creating a sign for visitors",
+    "challenge": "print a temporary message without editing a design template",
+    "outcome": "a large, readable sign ready to display at the front desk",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Headline and short-message inputs",
+      "Large-type print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "healthcare-visit-bag",
+    "category": "Healthcare",
+    "name": "Visit Bag Checklist",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people packing for a scheduled clinic appointment",
+    "challenge": "remember everyday items and documents they want to bring",
+    "outcome": "a short personal packing checklist with no medical records",
+    "monetization": "Free checklist.",
+    "features": [
+      "Editable packing items",
+      "Check-off view"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "healthcare-desk-contact-sheet",
+    "category": "Healthcare",
+    "name": "Desk Contact Sheet",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "front-desk teams sharing service contact numbers on paper",
+    "challenge": "fit the most-used extensions on a readable page",
+    "outcome": "a print-ready directory that contains no patient information",
+    "monetization": "Free print tool.",
+    "features": [
+      "Department and extension fields",
+      "Printable contact grid"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "healthcare-language-materials",
+    "category": "Healthcare",
+    "name": "Language Rack",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "clinic administrators organizing nonclinical welcome materials",
+    "challenge": "find the current directions and check-in instructions in the right language",
+    "outcome": "a searchable shelf of approved visitor handouts",
+    "monetization": "Annual pricing per clinic.",
+    "features": [
+      "Handout upload with language and location tags",
+      "Staff approval for revisions",
+      "Print list by clinic and language"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "healthcare-signage-inspection",
+    "category": "Healthcare",
+    "name": "Sign Walk",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "facilities teams inspecting wayfinding in outpatient buildings",
+    "challenge": "follow up on missing or confusing signs without losing the room location",
+    "outcome": "a mapped queue of signage fixes and rechecks",
+    "monetization": "Subscription per building.",
+    "features": [
+      "Room and corridor inspection list",
+      "Photo and location notes",
+      "Assignment and recheck tracking"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "healthcare-guest-language-link",
+    "category": "Healthcare",
+    "name": "Find My Language",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "healthcare networks coordinating translated visitor signage",
+    "challenge": "give visitors a consistent way to find nonclinical directions at different facilities",
+    "outcome": "a multilingual guest directory with facility-specific access links",
+    "monetization": "Annual subscription per facility.",
+    "features": [
+      "Location-based directory editor",
+      "Translator review and publishing",
+      "QR-linked language selector",
+      "Print fallback sheets for entrances"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "science-axis-label-check",
+    "category": "Science & Biotechnology",
+    "name": "Axis Label Card",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "students preparing a graph for a science class",
+    "challenge": "check that both axes have descriptive labels and units",
+    "outcome": "a quick reference card to keep beside the draft graph",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Axis label and unit fields",
+      "Missing-field highlights"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "science-measurement-dots",
+    "category": "Science & Biotechnology",
+    "name": "Measurement Dot Plot",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "teachers introducing data visualization",
+    "challenge": "show how repeated measurements cluster without opening a spreadsheet",
+    "outcome": "a simple dot plot with one point per entered value",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Number list input",
+      "Dot plot with a labeled scale"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript + SVG"
+  },
+  {
+    "slug": "science-reference-scale-printer",
+    "category": "Science & Biotechnology",
+    "name": "Scale Bar Printout",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "students taking photos of classroom specimens",
+    "challenge": "put a visual reference beside a photographed object",
+    "outcome": "a printable metric scale that can be checked against a ruler",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Millimeter or centimeter markings",
+      "Actual-size print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "science-exhibit-label-review",
+    "category": "Science & Biotechnology",
+    "name": "Exhibit Label Review",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "science museum educators preparing public displays",
+    "challenge": "collect feedback on reading level and clarity before a sign goes to print",
+    "outcome": "one review sheet per exhibit label",
+    "monetization": "Annual group subscription.",
+    "features": [
+      "Draft label intake",
+      "Reviewer checklist and notes",
+      "Approved text export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "science-open-data-inventory",
+    "category": "Science & Biotechnology",
+    "name": "Open Dataset Shelf",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "university librarians helping students find public scientific datasets",
+    "challenge": "identify which source, license, and documentation go with each dataset",
+    "outcome": "a browsable index pointing back to original repositories",
+    "monetization": "Institutional subscription for shared curation.",
+    "features": [
+      "Dataset records with source and license fields",
+      "Topic and format filters",
+      "Review reminders for broken links"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "pharma-blank-shelf-tags",
+    "category": "Pharmaceuticals",
+    "name": "Shelf Tag Typesetter",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "pharmacy stockroom staff creating labels for shelves and bins",
+    "challenge": "print consistent location codes without a special label editor",
+    "outcome": "a tidy sheet of location stickers that contains no medication information",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Shelf-code inputs",
+      "Printable label sheet"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "pharma-abbreviation-flashcards",
+    "category": "Pharmaceuticals",
+    "name": "Stockroom Terms",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "new pharmacy support staff learning inventory vocabulary",
+    "challenge": "practice terms such as SKU and lot number at their own pace",
+    "outcome": "small flip cards for stockroom vocabulary, not dosing or clinical decisions",
+    "monetization": "Free study tool.",
+    "features": [
+      "Preset inventory vocabulary cards",
+      "Tap-to-reveal definitions"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "pharma-stock-count-sheet",
+    "category": "Pharmaceuticals",
+    "name": "Blank Count Sheet",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "pharmacy teams preparing for a manual stock count",
+    "challenge": "print a blank form with the needed columns",
+    "outcome": "a paper worksheet for recording item counts by shelf",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Shelf header and row-count controls",
+      "Print layout with item and count columns"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "pharma-package-photo-index",
+    "category": "Pharmaceuticals",
+    "name": "Packaging Photo Shelf",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "pharmacy procurement staff managing internal product photos",
+    "challenge": "find a reference photo with the right package format without digging through shared folders",
+    "outcome": "a tagged image index for staff review, not product authentication",
+    "monetization": "Monthly subscription per procurement team.",
+    "features": [
+      "Image upload with supplier and package tags",
+      "Side-by-side photo comparison",
+      "Archived version history"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "pharma-translation-delivery",
+    "category": "Pharmaceuticals",
+    "name": "Translation Packet Tracker",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "pharmaceutical communications coordinators handling approved nonclinical materials",
+    "challenge": "see which regional versions are ready for handoff and which need review",
+    "outcome": "a delivery board with clear language and revision status",
+    "monetization": "Annual workspace license.",
+    "features": [
+      "Language and revision matrix",
+      "Reviewer assignment and status",
+      "Handoff manifest export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ecomm-price-per-unit",
+    "category": "E-commerce",
+    "name": "Unit Price Pair",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "shoppers comparing two pack sizes",
+    "challenge": "compare prices when package counts differ",
+    "outcome": "an at-a-glance cost per item for each pack",
+    "monetization": "Free calculator.",
+    "features": [
+      "Price and count inputs for two packs",
+      "Cost per item comparison"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "ecomm-product-photo-frame",
+    "category": "E-commerce",
+    "name": "Listing Frame",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "small sellers preparing a photo for a product listing",
+    "challenge": "turn a single photo into a square image with a plain border",
+    "outcome": "a square image download without uploading the original to a server",
+    "monetization": "Free image utility.",
+    "features": [
+      "Local photo picker",
+      "Square PNG download"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript + Canvas"
+  },
+  {
+    "slug": "ecomm-packing-slip-note",
+    "category": "E-commerce",
+    "name": "Parcel Thank-You",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "makers adding a note to outgoing parcels",
+    "challenge": "format the same short thank-you message several times per sheet",
+    "outcome": "printable thank-you inserts without a design account",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Shop name and message fields",
+      "Repeating print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "ecomm-sku-case-check",
+    "category": "E-commerce",
+    "name": "SKU Case Check",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "catalog editors preparing spreadsheets for import",
+    "challenge": "spot product codes that differ only by letter case or stray spaces",
+    "outcome": "a short list of rows to review before upload",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Local CSV file picker",
+      "Case and whitespace comparison",
+      "Flagged rows export"
+    ],
+    "suggested_stack": "Tauri + TypeScript + CSV parser"
+  },
+  {
+    "slug": "ecomm-reshoot-queue",
+    "category": "E-commerce",
+    "name": "Reshoot Queue",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small product photography teams handling image corrections",
+    "challenge": "tie each requested reshoot to the exact image and product variant",
+    "outcome": "an actionable shot list with approved replacements",
+    "monetization": "Monthly subscription per studio.",
+    "features": [
+      "Image and variant reference cards",
+      "Correction notes drawn over previews",
+      "Replacement approval queue"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ecomm-packing-variation",
+    "category": "E-commerce",
+    "name": "Gift Wrap Queue",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "online gift shops handling handwritten messages and wrapping at dispatch",
+    "challenge": "stop custom wrapping and message details from getting mixed between orders",
+    "outcome": "a packing queue with each parcel customization shown on its own job card",
+    "monetization": "Monthly subscription per packing station.",
+    "features": [
+      "Order import with gift fields",
+      "Station queue split by wrap type",
+      "Packed verification and exception notes"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "education-letter-scramble",
+    "category": "Education",
+    "name": "Spelling Shuffle",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "students practicing a short spelling list",
+    "challenge": "get a new letter scramble without making worksheets",
+    "outcome": "a quick practice round with checkable answers",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Word list input",
+      "Letter shuffle and answer check"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "education-fraction-strip",
+    "category": "Education",
+    "name": "Fraction Strips",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "children learning what equivalent fractions look like",
+    "challenge": "compare fractions visually rather than only as numbers",
+    "outcome": "stacked bars showing equal-sized fractions",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Numerator and denominator selectors",
+      "Aligned fraction bars"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript + SVG"
+  },
+  {
+    "slug": "education-class-picker",
+    "category": "Education",
+    "name": "Fair Name Draw",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "teachers choosing volunteers in small classes",
+    "challenge": "draw a name without choosing the same student twice in one round",
+    "outcome": "a fair draw list that resets when everyone has had a turn",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Paste-in list of names",
+      "Random draw without repeats until reset"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "education-assignment-example-bank",
+    "category": "Education",
+    "name": "Example Drawer",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "teaching teams maintaining their own model assignments",
+    "challenge": "find examples tied to the right topic and year level",
+    "outcome": "a small searchable collection of teacher-authored samples",
+    "monetization": "Annual department subscription.",
+    "features": [
+      "Example upload with topic and level tags",
+      "Reviewer approval",
+      "Filtered printable collection"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "education-caption-timer",
+    "category": "Education",
+    "name": "Reading Pace Ruler",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "learners practicing close reading in a browser",
+    "challenge": "focus on one line of text without losing their place",
+    "outcome": "a keyboard-movable visual ruler on the page",
+    "monetization": "Free extension with paid appearance presets.",
+    "features": [
+      "Toggleable reading band",
+      "Keyboard up and down controls",
+      "Adjustable band width and contrast"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions API"
+  },
+  {
+    "slug": "education-club-equipment",
+    "category": "Education",
+    "name": "Club Checkout",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "school activity coordinators lending shared equipment to clubs",
+    "challenge": "see what equipment is available and who needs to return it",
+    "outcome": "a school-wide equipment checkout ledger without grading or attendance records",
+    "monetization": "Annual license per school.",
+    "features": [
+      "Inventory register by club",
+      "Checkout and return desk",
+      "Due-date views",
+      "Damage and repair history"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "saas-sample-data-banner",
+    "category": "SaaS",
+    "name": "Sample Badge Maker",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "software teams creating training screenshots",
+    "challenge": "mark a screenshot clearly as sample material",
+    "outcome": "a local-only screenshot with a visible sample badge",
+    "monetization": "Free screenshot utility.",
+    "features": [
+      "Image upload and fixed sample badge preview",
+      "PNG download"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript + Canvas"
+  },
+  {
+    "slug": "saas-duration-tally",
+    "category": "SaaS",
+    "name": "Minutes to Uptime",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "software teams summarizing service interruptions",
+    "challenge": "convert a number of downtime minutes into an uptime percentage for a chosen window",
+    "outcome": "a small calculation they can copy into an internal note",
+    "monetization": "Free calculator.",
+    "features": [
+      "Window length and downtime inputs",
+      "Rounded uptime result"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "saas-empty-state-sampler",
+    "category": "SaaS",
+    "name": "Empty State Preview",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "app designers drafting their first-run screens",
+    "challenge": "see whether a heading, message, and button label fit together",
+    "outcome": "a preview card to review without running the app",
+    "monetization": "Free design utility.",
+    "features": [
+      "Heading, message, and button inputs",
+      "Live preview card"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "saas-doc-owner",
+    "category": "SaaS",
+    "name": "Doc Owner Roster",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "software teams maintaining a public help center",
+    "challenge": "know who owns an article when a feature changes",
+    "outcome": "a directory of article owners and upcoming review dates",
+    "monetization": "Monthly pricing per documentation team.",
+    "features": [
+      "Article and owner directory",
+      "Review due-date queue",
+      "Handoff notes for reassigned articles"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "saas-customer-import-preflight",
+    "category": "SaaS",
+    "name": "Import Recipe Shelf",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "implementation specialists repeatedly importing customer spreadsheets",
+    "challenge": "document the steps for known source formats without sharing customer rows",
+    "outcome": "a catalog of reusable, reviewable field-mapping recipes",
+    "monetization": "Monthly workspace subscription.",
+    "features": [
+      "Field-mapping template editor",
+      "Import instructions with fabricated sample rows",
+      "Versioned recipe exports"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "entertainment-act-break-wheel",
+    "category": "Entertainment",
+    "name": "Intermission Wheel",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "movie-night hosts planning a short break",
+    "challenge": "pick one of several prepared intermission activities",
+    "outcome": "one random suggestion everyone can see",
+    "monetization": "Free event utility.",
+    "features": [
+      "Editable activity list",
+      "Random pick button"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "entertainment-double-feature",
+    "category": "Entertainment",
+    "name": "Double Feature Clock",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people scheduling two films at home",
+    "challenge": "find the finish time including an intermission",
+    "outcome": "a simple two-film timeline",
+    "monetization": "Free schedule calculator.",
+    "features": [
+      "Start time, runtimes, and break inputs",
+      "Calculated start and finish times"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "entertainment-show-cue-cards",
+    "category": "Entertainment",
+    "name": "Show Cue Cards",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "volunteer event hosts preparing short introductions",
+    "challenge": "turn an ordered list of talking points into large cards",
+    "outcome": "readable cue cards that are easy to print",
+    "monetization": "Free printable utility.",
+    "features": [
+      "One-line-per-card text input",
+      "Large-type print view"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "entertainment-venue-plot",
+    "category": "Entertainment",
+    "name": "Seat Sightline Notes",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small theater operators recording seats with limited visibility",
+    "challenge": "keep seat-specific notes available when preparing event listings",
+    "outcome": "a seating reference map with descriptions that staff review before sharing",
+    "monetization": "Annual pricing per venue.",
+    "features": [
+      "Seat grid editor",
+      "Visibility notes per seat",
+      "Export of approved notices by section"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "entertainment-costume-lending",
+    "category": "Entertainment",
+    "name": "Costume Rail",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "community theater groups lending costumes to cast members",
+    "challenge": "track fittings and where costumes need to go after a show",
+    "outcome": "a rack view connecting garments, roles, and returns",
+    "monetization": "Seasonal subscription per troupe.",
+    "features": [
+      "Costume and role inventory",
+      "Fitting status and alteration notes",
+      "Return and cleaning checklist"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "entertainment-festival-captions",
+    "category": "Entertainment",
+    "name": "Festival Access Program",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "small festival organizers publishing screening accessibility details",
+    "challenge": "avoid conflicting captions and access notes across program pages",
+    "outcome": "a reviewed source for the public screening accessibility guide",
+    "monetization": "Event-based pricing.",
+    "features": [
+      "Screening and venue directory",
+      "Subtitle and access metadata review",
+      "Public program with filters",
+      "Printable accessible schedule"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "social-alt-text-preview",
+    "category": "Social Media",
+    "name": "Alt Text Previewer",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "creators practicing writing image descriptions",
+    "challenge": "read an image description on its own before posting",
+    "outcome": "an uncluttered text-only preview alongside the draft",
+    "monetization": "Free writing utility.",
+    "features": [
+      "Alt text draft field",
+      "Toggle between draft and text-only preview"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "social-word-line-preview",
+    "category": "Social Media",
+    "name": "Post Line Breaks",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "creators composing short text posts",
+    "challenge": "see the effect of blank lines before pasting into a publisher",
+    "outcome": "a plain-text draft laid out in a narrow preview",
+    "monetization": "Free composition tool.",
+    "features": [
+      "Text field that preserves line breaks",
+      "Narrow preview"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "social-profile-link-grid",
+    "category": "Social Media",
+    "name": "Link Grid Sketch",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "artists planning the order of links on a profile",
+    "challenge": "decide which links should get the most attention",
+    "outcome": "a preview of the link order without publishing it",
+    "monetization": "Free layout tool.",
+    "features": [
+      "Link-title entry",
+      "Move-up and move-down controls in preview"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "social-community-topic-calendar",
+    "category": "Social Media",
+    "name": "Community Theme Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "volunteers running a small online community",
+    "challenge": "rotate recurring discussion themes without repeating the same prompt each week",
+    "outcome": "a shared calendar of upcoming themes and hosts",
+    "monetization": "Monthly pricing per community.",
+    "features": [
+      "Recurring theme editor",
+      "Host assignment calendar",
+      "Archive of past themes"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "social-dead-link-review",
+    "category": "Social Media",
+    "name": "Profile Link Review",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "creators auditing their own public profile links",
+    "challenge": "record which destination pages they have reviewed without opening a spreadsheet",
+    "outcome": "a local review list with links and last-check dates",
+    "monetization": "One-time paid extension.",
+    "features": [
+      "Capture a reviewed page URL",
+      "Mark status and check date",
+      "Filter review list by status"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions API"
+  },
+  {
+    "slug": "productivity-task-dice",
+    "category": "Productivity",
+    "name": "Task Dice",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people choosing among equally small chores",
+    "challenge": "pick one task when everything feels equally urgent",
+    "outcome": "one randomly selected task to start now",
+    "monetization": "Free utility.",
+    "features": [
+      "One-task-per-line input",
+      "Pick one task button"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "productivity-desk-reset",
+    "category": "Productivity",
+    "name": "Desk Reset Timer",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "students and remote workers leaving a desk for the day",
+    "challenge": "set aside a few minutes to tidy up before stopping",
+    "outcome": "a short countdown with a clear finish state",
+    "monetization": "Free utility.",
+    "features": [
+      "Minute selector",
+      "Start, pause, and reset countdown"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "productivity-page-count",
+    "category": "Productivity",
+    "name": "Pages Per Day",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "readers with a book and a deadline",
+    "challenge": "turn remaining pages into a manageable daily target",
+    "outcome": "a daily page count rounded up to the next whole page",
+    "monetization": "Free calculator.",
+    "features": [
+      "Remaining pages and days inputs",
+      "Daily pages result"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "productivity-pdf-page-plan",
+    "category": "Productivity",
+    "name": "Print Page Planner",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "people assembling a handout from a long PDF",
+    "challenge": "write down the right pages to print without repeatedly entering page ranges",
+    "outcome": "a compact page-range string ready to paste into a print dialog",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Local PDF page thumbnails",
+      "Click-to-select pages",
+      "Copyable collapsed page ranges"
+    ],
+    "suggested_stack": "Tauri + TypeScript + PDF.js"
+  },
+  {
+    "slug": "productivity-workshop-parking",
+    "category": "Productivity",
+    "name": "Parking Lot Notes",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "facilitators collecting off-topic questions during workshops",
+    "challenge": "keep side issues visible without interrupting the discussion",
+    "outcome": "an action list that shows what happened to each topic after the session",
+    "monetization": "Monthly pricing per facilitator.",
+    "features": [
+      "Fast topic capture by session",
+      "Assign, defer, or close actions",
+      "Follow-up summary export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "productivity-window-layout-card",
+    "category": "Productivity",
+    "name": "Workspace Map",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "presenters setting up the same collection of windows before workshops",
+    "challenge": "remember which content belongs on each screen",
+    "outcome": "a reference card for window titles and positions without changing system settings",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Editable display diagram",
+      "Draggable window labels",
+      "Printable setup card"
+    ],
+    "suggested_stack": "Tauri + TypeScript + SVG"
+  },
+  {
+    "slug": "gaming-stopwatch-splits",
+    "category": "Gaming",
+    "name": "Speedrun Split Sheet",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "friends timing casual challenge runs",
+    "challenge": "see how long each segment took using one clock",
+    "outcome": "a stopwatch and a list of segment times",
+    "monetization": "Free timing utility.",
+    "features": [
+      "Start and stop controls",
+      "Split button with elapsed times"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "gaming-dungeon-room-picker",
+    "category": "Gaming",
+    "name": "Dungeon Room Draw",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "tabletop hosts improvising a short adventure",
+    "challenge": "get a quick room atmosphere without reading a long table",
+    "outcome": "a randomized combination of lighting and background sound",
+    "monetization": "Free tabletop utility.",
+    "features": [
+      "Roll button for lighting and sound",
+      "Single-line result card"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "gaming-round-robin",
+    "category": "Gaming",
+    "name": "Pass the Turn",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "board-game groups learning a new game",
+    "challenge": "remember whose turn it is after interruptions",
+    "outcome": "a full-screen current-player display",
+    "monetization": "Free game-night utility.",
+    "features": [
+      "Player name input",
+      "Next-turn button with current-player highlight"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "gaming-card-pack-proof",
+    "category": "Gaming",
+    "name": "Card Sheet Proof",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "tabletop designers laying out early prototype decks",
+    "challenge": "preview printable cards without hand-building a page layout",
+    "outcome": "a tiled proof sheet ready for playtesting",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Local import of card images",
+      "Grid and margin preview",
+      "Printable proof sheet"
+    ],
+    "suggested_stack": "Tauri + TypeScript + CSS print layouts"
+  },
+  {
+    "slug": "gaming-controller-card",
+    "category": "Gaming",
+    "name": "Controller Cheat Sheet",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "players sharing custom control schemes with friends",
+    "challenge": "explain remapped controls without sending several settings screenshots",
+    "outcome": "a separate control reference that does not change game settings",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Controller diagram templates",
+      "Editable button labels",
+      "PNG export"
+    ],
+    "suggested_stack": "Tauri + TypeScript + SVG"
+  },
+  {
+    "slug": "gaming-quest-copy-review",
+    "category": "Gaming",
+    "name": "Quest Handoff Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "small game teams reviewing dialogue and quest objectives",
+    "challenge": "spot when two lines disagree about the next in-game step",
+    "outcome": "a review queue organized by quest and scene",
+    "monetization": "Monthly subscription per game team.",
+    "features": [
+      "Quest step and dialogue import",
+      "Linked review notes by scene",
+      "Resolved issue export"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "travel-time-across-zones",
+    "category": "Travel",
+    "name": "Two Clocks",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "travelers scheduling a call with someone back home",
+    "challenge": "compare one chosen time in two time zones",
+    "outcome": "two clearly labeled local times for the same moment",
+    "monetization": "Free time converter.",
+    "features": [
+      "Local date and time plus destination time zone inputs",
+      "Side-by-side results"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript + Intl.DateTimeFormat"
+  },
+  {
+    "slug": "travel-luggage-weight-split",
+    "category": "Travel",
+    "name": "Bag Weight Check",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "travelers packing more than one bag",
+    "challenge": "compare weighed bags to a limit they enter",
+    "outcome": "a quick over-or-under amount for each bag",
+    "monetization": "Free calculator.",
+    "features": [
+      "Weight and limit fields",
+      "Per-bag over-or-under result"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "travel-hotel-door-card",
+    "category": "Travel",
+    "name": "Hotel Address Card",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "travelers keeping their lodging address handy on paper",
+    "challenge": "carry an address without looking up a booking email",
+    "outcome": "a readable pocket-sized address card",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Lodging name and address inputs",
+      "Pocket-size print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "travel-fee-reference",
+    "category": "Travel",
+    "name": "Booking Inclusions Clip",
+    "scope": "Tool / Extension",
+    "platform": "Browser Extension",
+    "audience": "travelers comparing what is included in hotel listings",
+    "challenge": "save manually selected inclusions before closing a tab",
+    "outcome": "reference cards labeled with their source pages",
+    "monetization": "Free extension with paid printable exports.",
+    "features": [
+      "Save selected text with page title and link",
+      "Add a short inclusion note",
+      "Side-by-side card view"
+    ],
+    "suggested_stack": "TypeScript + WebExtensions API"
+  },
+  {
+    "slug": "travel-group-arrivals",
+    "category": "Travel",
+    "name": "Arrival Rollup",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "retreat organizers coordinating participants arriving at different times",
+    "challenge": "spot overlapping arrival windows without a long email thread",
+    "outcome": "a timetable that highlights possible shared pickups",
+    "monetization": "Event-based pricing.",
+    "features": [
+      "Participant arrival form",
+      "Arrivals grouped by location and time",
+      "Organizer export for shuttle planning"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "food-recipe-servings",
+    "category": "Food & Beverage",
+    "name": "Servings Slider",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "home cooks resizing a single recipe",
+    "challenge": "adjust quantities when the number of servings changes",
+    "outcome": "scaled ingredient amounts beside the originals",
+    "monetization": "Free calculator.",
+    "features": [
+      "Original and target serving inputs",
+      "Ingredient rows with scaled amounts"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "food-freezer-label",
+    "category": "Food & Beverage",
+    "name": "Freezer Date Labels",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "home cooks marking leftovers before freezing them",
+    "challenge": "make readable labels with the contents and packed date",
+    "outcome": "a printable batch of labels without storage-life advice",
+    "monetization": "Free print utility.",
+    "features": [
+      "Food name and packed date fields",
+      "Repeated label print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "food-coffee-ratio",
+    "category": "Food & Beverage",
+    "name": "Coffee Ratio Card",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "home coffee drinkers using a ratio they already like",
+    "challenge": "convert a chosen water weight to grams of coffee",
+    "outcome": "one coffee amount to put on the scale",
+    "monetization": "Free calculator.",
+    "features": [
+      "Water weight and ratio inputs",
+      "Calculated coffee weight"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "food-dish-decision",
+    "category": "Food & Beverage",
+    "name": "Dinner Draw",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "households rotating familiar dinners",
+    "challenge": "pick a meal from their own list and avoid recent repeats",
+    "outcome": "one dinner suggestion from meals they already know",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Editable meal list with tags",
+      "Random pick excluding recent choices",
+      "Copyable meal and ingredient card"
+    ],
+    "suggested_stack": "Tauri + TypeScript + local settings"
+  },
+  {
+    "slug": "food-market-batch-labels",
+    "category": "Food & Beverage",
+    "name": "Market Batch Cards",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "farm stand owners splitting a delivery into several display bins",
+    "challenge": "keep farm and delivery references attached to each printed bin card",
+    "outcome": "a set of traceable display cards matching the delivery record",
+    "monetization": "Seasonal workspace subscription.",
+    "features": [
+      "Receiving log with farm and crate references",
+      "Batch-to-bin assignment",
+      "Printable bin card runs"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "food-klatch-rotation",
+    "category": "Food & Beverage",
+    "name": "Tasting Flights Desk",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "cafés offering rotating coffee tasting flights",
+    "challenge": "put the right origin and flavor notes on the right flight card",
+    "outcome": "a printable flight menu that changes with the opening lineup",
+    "monetization": "Monthly pricing per café.",
+    "features": [
+      "Coffee and tasting note library",
+      "Flight order editor",
+      "Print export for menu cards"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "estate-room-shape",
+    "category": "Real Estate",
+    "name": "Room Area Card",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "renters sketching furniture layouts",
+    "challenge": "estimate area for a rectangular room from two measurements",
+    "outcome": "a labeled area result in their chosen unit",
+    "monetization": "Free calculator.",
+    "features": [
+      "Length, width, and unit inputs",
+      "Area result"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "estate-box-room-labels",
+    "category": "Real Estate",
+    "name": "Move Box Labels",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people labeling moving boxes",
+    "challenge": "show which room each box should go to without handwriting every copy",
+    "outcome": "a set of matching room and box-number labels",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Room and box number fields",
+      "Large-type printable labels"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "estate-window-measure-sheet",
+    "category": "Real Estate",
+    "name": "Window Notes Sheet",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "residents comparing curtain measurements across rooms",
+    "challenge": "line up their own width and height notes in one place",
+    "outcome": "a clean paper worksheet with a row per window",
+    "monetization": "Free worksheet maker.",
+    "features": [
+      "Room and window rows",
+      "Printable measurement table"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "estate-access-photo-check",
+    "category": "Real Estate",
+    "name": "Entrance Photo Notes",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "property managers preparing directions for maintenance visits",
+    "challenge": "attach a recognizable photo and directions to each non-sensitive building entrance",
+    "outcome": "a handoff sheet that keeps entrance instructions clear",
+    "monetization": "Monthly subscription per property portfolio.",
+    "features": [
+      "Entrance photos organized by property",
+      "Staff preview before publishing",
+      "Printable directions without entry codes"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "estate-viewing-bundle",
+    "category": "Real Estate",
+    "name": "Viewing Packet Hub",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "leasing teams scheduling several showings for one building",
+    "challenge": "keep building maps, viewing instructions, and contact details together",
+    "outcome": "a shareable packet of approved showing materials",
+    "monetization": "Monthly pricing per leasing team.",
+    "features": [
+      "Reusable building packet editor",
+      "Staff approval for updates",
+      "Expiring read-only packet links"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "transport-travel-pacing",
+    "category": "Transportation",
+    "name": "Arrival Window Math",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people setting aside time for a familiar trip",
+    "challenge": "add travel duration and a buffer to a departure time",
+    "outcome": "a planned arrival time based only on their inputs",
+    "monetization": "Free time calculator.",
+    "features": [
+      "Departure, duration, and buffer inputs",
+      "Calculated arrival time"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "transport-bike-shop-card",
+    "category": "Transportation",
+    "name": "Bike Shop Note",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "cyclists dropping off a bike for service",
+    "challenge": "give the shop a concise written description of concerns",
+    "outcome": "a printable note with the bike model and owner observations",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Bike model and notes fields",
+      "One-page print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "transport-school-pickup-card",
+    "category": "Transportation",
+    "name": "Pickup Name Placard",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "schools and families preparing car-window pickup signs",
+    "challenge": "display large text without opening a document editor",
+    "outcome": "a reusable high-contrast placard with a chosen name or pickup number",
+    "monetization": "Free printable utility.",
+    "features": [
+      "Name or pickup number input",
+      "Landscape print layout"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "transport-stop-change-log",
+    "category": "Transportation",
+    "name": "Temporary Stop Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "community shuttle coordinators documenting temporary stop changes",
+    "challenge": "keep guest-facing stop notices consistent during local closures",
+    "outcome": "a reviewed list of temporary locations and expiration dates",
+    "monetization": "Monthly pricing per shuttle program.",
+    "features": [
+      "Temporary stop form with map reference",
+      "Review and publish workflow",
+      "Printable notices with end dates"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "transport-cargo-dimensions",
+    "category": "Transportation",
+    "name": "Cargo Fit Sheet",
+    "scope": "Tool / Extension",
+    "platform": "Desktop",
+    "audience": "audiovisual crews checking hard cases against a measured vehicle opening",
+    "challenge": "see which cases exceed the opening dimensions before loading",
+    "outcome": "a fit worksheet for rectangular cases based on user-entered measurements",
+    "monetization": "One-time desktop license.",
+    "features": [
+      "Opening and case size fields",
+      "Allowed orientation comparison",
+      "Printable fit checklist"
+    ],
+    "suggested_stack": "Tauri + TypeScript"
+  },
+  {
+    "slug": "env-shower-volume",
+    "category": "Environment",
+    "name": "Water Run Estimate",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "households curious about how much water a fixture uses",
+    "challenge": "multiply a measured flow rate by a selected run time",
+    "outcome": "a water-volume estimate based on their own readings",
+    "monetization": "Free calculator.",
+    "features": [
+      "Flow rate and run time inputs",
+      "Estimated total volume"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "env-tree-tag-printer",
+    "category": "Environment",
+    "name": "Tree Walk Tags",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "nature club volunteers planning a labeled tree walk",
+    "challenge": "turn tree names and stop numbers into signs",
+    "outcome": "printable tags that keep walk stops in order",
+    "monetization": "Free printable utility.",
+    "features": [
+      "One-tree-per-row input",
+      "Numbered printable tag sheet"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "env-refill-counter",
+    "category": "Environment",
+    "name": "Refill Clicker",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "volunteers counting station uses at a small event",
+    "challenge": "keep a live tally without a clipboard",
+    "outcome": "a large refill count that one person can increment",
+    "monetization": "Free counting utility.",
+    "features": [
+      "Increment and undo controls",
+      "Full-screen tally"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "env-litter-survey",
+    "category": "Environment",
+    "name": "Cleanup Mix Sheet",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "community cleanup organizers categorizing collected litter",
+    "challenge": "compare litter counts by park area using the same categories each time",
+    "outcome": "a consistent record for planning the next cleanup",
+    "monetization": "Seasonal subscription per organizer.",
+    "features": [
+      "Area and item type tally form",
+      "Session report by area",
+      "CSV export for local partners"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "env-seed-library",
+    "category": "Environment",
+    "name": "Seed Drawer Directory",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "community garden seed libraries tracking donated packets",
+    "challenge": "show visitors which seed varieties are available to borrow",
+    "outcome": "an inventory organized by crop and season",
+    "monetization": "Low-cost annual library subscription.",
+    "features": [
+      "Packet intake with variety and season fields",
+      "Availability filter and checkout tally",
+      "Printable drawer list"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "env-tree-watering-roster",
+    "category": "Environment",
+    "name": "Street Tree Rota",
+    "scope": "Full Product",
+    "platform": "Web",
+    "audience": "neighborhood groups coordinating watering for newly planted street trees",
+    "challenge": "assign visits and spot areas without volunteers",
+    "outcome": "a shared route roster with visible coverage gaps",
+    "monetization": "Annual pricing per stewardship program.",
+    "features": [
+      "Tree locations grouped into routes",
+      "Volunteer signup by watering slot",
+      "Missed-visit follow-up",
+      "Neighborhood coverage dashboard"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ai-character-budget",
+    "category": "AI & Machine Learning",
+    "name": "Prompt Length Check",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "people drafting text for tools with length limits",
+    "challenge": "see whether text exceeds a character budget they choose",
+    "outcome": "a live character count and remaining space",
+    "monetization": "Free text utility.",
+    "features": [
+      "Prompt text and limit fields",
+      "Live count and over-limit indicator"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "ai-result-pair",
+    "category": "AI & Machine Learning",
+    "name": "Response Side by Side",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "students comparing two AI-generated answers",
+    "challenge": "read pasted answers in matching columns at the same time",
+    "outcome": "a comparison workspace without model calls or stored history",
+    "monetization": "Free comparison utility.",
+    "features": [
+      "Two answer text areas",
+      "Matching side-by-side preview"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript"
+  },
+  {
+    "slug": "ai-label-tally",
+    "category": "AI & Machine Learning",
+    "name": "Label Balance Tally",
+    "scope": "Weekend MVP",
+    "platform": "Web",
+    "audience": "students preparing a small labeled practice dataset",
+    "challenge": "see whether any class has far fewer examples than the others",
+    "outcome": "a simple bar chart from manually entered counts",
+    "monetization": "Free classroom utility.",
+    "features": [
+      "Label and count fields",
+      "Bar chart with count percentages"
+    ],
+    "suggested_stack": "HTML + CSS + JavaScript + SVG"
+  },
+  {
+    "slug": "ai-golden-image-board",
+    "category": "AI & Machine Learning",
+    "name": "Vision Example Board",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "teams reviewing a model that categorizes images of household objects",
+    "challenge": "compare predictions with reviewed labels without exposing production images",
+    "outcome": "a curated board of public-domain object examples and mistakes",
+    "monetization": "Monthly subscription per evaluation workspace.",
+    "features": [
+      "Image and expected label collection",
+      "Import predicted labels",
+      "Disagreement gallery grouped by class"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
+  },
+  {
+    "slug": "ai-rubric-blind",
+    "category": "AI & Machine Learning",
+    "name": "Blind Rubric Panel",
+    "scope": "Solo SaaS",
+    "platform": "Web",
+    "audience": "teams reviewing AI-written product descriptions",
+    "challenge": "score two drafts before seeing which system wrote each one",
+    "outcome": "a blind review panel with exportable rubric scores",
+    "monetization": "Monthly pricing per review team.",
+    "features": [
+      "Draft pairing with hidden source labels",
+      "Reviewer rubric form",
+      "Score export with sources revealed after submission"
+    ],
+    "suggested_stack": "React + Netlify Server + PostgreSQL"
   }
 ]

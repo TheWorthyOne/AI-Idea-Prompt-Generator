@@ -554,19 +554,31 @@ mod tests {
 
     #[test]
     fn shared_catalog_contains_curated_ideas_across_eighteen_categories() {
-        assert_eq!(IDEA_CATALOG.len(), 200);
+        assert_eq!(IDEA_CATALOG.len(), 300);
         let categories: HashSet<&str> = IDEA_CATALOG.iter().map(|p| p.category.as_str()).collect();
         assert_eq!(categories.len(), 18);
+
+        for category in categories {
+            let simple_count = IDEA_CATALOG
+                .iter()
+                .filter(|profile| {
+                    profile.category == category
+                        && profile.scope == "Weekend MVP"
+                        && profile.features.len() == 2
+                })
+                .count();
+            assert!(simple_count >= 3, "Expected simple projects in {category}");
+        }
     }
 
     #[test]
     fn generates_distinct_ideas_within_same_category_when_excluding_seen() {
-        for (category, count) in [
-            ("Business", 15),
-            ("Fintech", 11),
-            ("Science & Biotechnology", 10),
-            ("Pharmaceuticals", 10),
-        ] {
+        let categories: HashSet<&str> = IDEA_CATALOG.iter().map(|p| p.category.as_str()).collect();
+        for category in categories {
+            let count = IDEA_CATALOG
+                .iter()
+                .filter(|profile| profile.category == category)
+                .count();
             let mut seen: Vec<String> = Vec::new();
             for _ in 0..count {
                 let idea = generate_local_idea_with_filters(LocalGenFilter {
