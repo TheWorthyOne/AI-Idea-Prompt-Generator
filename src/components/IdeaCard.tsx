@@ -6,13 +6,14 @@ import {
   Lightbulb,
   PenLine,
   Star,
+  Store,
   Target,
   Terminal,
   Trash2,
   Users,
 } from 'lucide-react';
 import { isTauriRuntime } from '../hooks/useStore';
-import { Idea } from '../types';
+import { BRICK_AND_MORTAR_CATEGORY, Idea } from '../types';
 import { formatIdeaForClipboard, getIdeaDisplayName } from '../utils/formatIdea';
 
 interface IdeaCardProps {
@@ -49,6 +50,9 @@ export function IdeaCard({
   };
 
   const title = getIdeaDisplayName(idea);
+  const isBrickAndMortar = idea.category === BRICK_AND_MORTAR_CATEGORY;
+  const promptLabel = isBrickAndMortar ? 'Launch Plan' : 'Build Prompt';
+  const PromptIcon = isBrickAndMortar ? Store : Terminal;
 
   return (
     <article className={`idea-card${idea.starred ? ' is-starred' : ''}`}>
@@ -74,10 +78,10 @@ export function IdeaCard({
             type="button"
             onClick={() => onOpenPromptModal(idea)}
             className="prompt-trigger-button"
-            title="Open Build Prompt Studio"
+            title={`Open ${promptLabel}`}
           >
-            <Terminal aria-hidden="true" />
-            <span>Build Prompt</span>
+            <PromptIcon aria-hidden="true" />
+            <span>{promptLabel}</span>
           </button>
 
           <button
@@ -142,7 +146,7 @@ export function IdeaCard({
         <div className="idea-detail">
           <div className="idea-section-label">
             <Target aria-hidden="true" />
-            <span>First features</span>
+            <span>{isBrickAndMortar ? 'First steps' : 'First features'}</span>
           </div>
           <ul>
             {idea.key_features.map((feature, index) => (
@@ -156,6 +160,12 @@ export function IdeaCard({
         <div>
           <span className="idea-bottom-label">Business model</span>
           <p>{idea.monetization}</p>
+          {idea.skills_to_learn && (
+            <>
+              <span className="idea-bottom-label idea-skills-label">Skills to learn</span>
+              <p>{idea.skills_to_learn}</p>
+            </>
+          )}
         </div>
         <blockquote>{idea.value_proposition}</blockquote>
       </div>
