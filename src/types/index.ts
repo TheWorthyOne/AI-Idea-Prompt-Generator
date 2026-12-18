@@ -12,6 +12,7 @@ export interface Idea {
   monetization: string;
   value_proposition: string;
   suggested_stack?: string;
+  skills_to_learn?: string;
   starred?: boolean;
   notes?: string;
   source?: 'local' | 'ai';
@@ -29,6 +30,7 @@ export interface IdeaResponse {
   monetization: string;
   value_proposition: string;
   suggested_stack?: string;
+  skills_to_learn?: string;
   source?: 'local' | 'ai';
 }
 
@@ -69,6 +71,8 @@ export const CATEGORIES = [
 ] as const;
 
 export type Category = typeof CATEGORIES[number];
+
+export const BRICK_AND_MORTAR_CATEGORY = 'Brick-and-Mortar';
 
 export const SCOPES = [
   'Any Scope',

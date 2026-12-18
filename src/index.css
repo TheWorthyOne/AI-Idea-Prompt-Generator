@@ -255,6 +255,70 @@ select:focus-visible {
   padding-top: 22px;
 }
 
+.generator-modes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #eeefe6;
+}
+
+.generator-modes button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 5px 7px;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.generator-modes button[aria-pressed='true'] {
+  color: var(--ink);
+  background: #fff;
+  border-color: #ccd3bf;
+}
+
+.generator-modes button:hover:not(:disabled) {
+  color: var(--ink);
+  border-color: #9da58e;
+}
+
+.generator-modes button:focus-visible {
+  outline: 2px solid #718b3b;
+  outline-offset: 1px;
+}
+
+.generator-modes button svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+
+.business-mode-intro {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.business-mode-intro strong {
+  color: var(--ink);
+}
+
+.idea-skills-label {
+  margin-top: 12px;
+}
+
 .field-label,
 .settings-fields > label {
   display: block;
