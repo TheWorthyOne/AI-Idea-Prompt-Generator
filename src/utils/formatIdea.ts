@@ -1,4 +1,4 @@
-import { Idea, PromptMode } from '../types';
+import { BRICK_AND_MORTAR_CATEGORY, Idea, PromptMode } from '../types';
 
 export function getIdeaDisplayName(idea: Idea): string {
   if (idea.name && idea.name.trim()) {
@@ -30,6 +30,10 @@ function inferStack(idea: Idea): string {
 
 export function formatIdeaForClipboard(idea: Idea): string {
   const title = getIdeaDisplayName(idea);
+  const isBrickAndMortar = idea.category === BRICK_AND_MORTAR_CATEGORY;
+  const setupSection = isBrickAndMortar
+    ? `## Skills to Learn\n${idea.skills_to_learn ?? ''}`
+    : `## Suggested Stack\n${inferStack(idea)}`;
   const metaParts = [idea.category, idea.scope, idea.platform].filter(Boolean).join(' · ');
   const notesSection =
     idea.notes && idea.notes.trim()
@@ -45,7 +49,7 @@ ${idea.concept}
 ## Target Audience
 ${idea.target_audience}
 
-## Core Features
+## ${isBrickAndMortar ? 'First Steps' : 'Core Features'}
 ${idea.key_features.map((feature, index) => `${index + 1}. ${feature}`).join('\n')}
 
 ## Monetization Strategy
@@ -54,9 +58,29 @@ ${idea.monetization}
 ## Value Proposition
 ${idea.value_proposition}
 
-## Suggested Stack
-${inferStack(idea)}
+${setupSection}
 ${notesSection}`;
+}
+
+export function buildLaunchPrompt(idea: Idea): string {
+  return `Help me plan a small, physical business: **${getIdeaDisplayName(idea)}**. Assume I’m a beginner and want to test demand before committing to a lease.
+
+## Business brief
+- **Concept:** ${idea.concept}
+- **Customers:** ${idea.target_audience}
+- **Why they’d choose it:** ${idea.value_proposition}
+- **How it earns money:** ${idea.monetization}
+- **Skills to learn:** ${idea.skills_to_learn ?? ''}
+
+## Suggested first steps
+${idea.key_features.map((step) => `- ${step}`).join('\n')}${idea.notes?.trim() ? `\n\n## My notes\n${idea.notes.trim()}` : ''}
+
+## What I’d like in the plan
+1. A low-cost, in-person test to find out whether the first customers will pay. Explain how to tell whether it worked.
+2. A list of startup and monthly cost categories, plus a simple break-even calculation with clearly labeled assumptions.
+3. A checklist of location, supplier, equipment, and insurance questions to answer before making commitments.
+4. Any local permit, zoning, or safety questions to verify before opening. Ask for my location before suggesting specific requirements.
+5. A short learning plan for the day-to-day skills and a first-month checklist.`;
 }
 
 export function buildCodingPrompt(idea: Idea, mode: PromptMode): string {
@@ -152,6 +176,10 @@ Exported: ${new Date().toLocaleString()} · Total ideas: ${ideas.length}
     .map((idea) => {
       const star = idea.starred ? '★ ' : '';
       const title = getIdeaDisplayName(idea);
+      const isBrickAndMortar = idea.category === BRICK_AND_MORTAR_CATEGORY;
+      const setup = isBrickAndMortar
+        ? `**Skills to Learn:** ${idea.skills_to_learn ?? ''}`
+        : `**Suggested Stack:** ${inferStack(idea)}`;
       const meta = [idea.category, idea.scope, idea.platform].filter(Boolean).join(' · ');
       const notes =
         idea.notes && idea.notes.trim()
@@ -166,9 +194,9 @@ ${idea.concept}
 - **Target Audience:** ${idea.target_audience}
 - **Value Proposition:** ${idea.value_proposition}
 - **Business Model:** ${idea.monetization}
-- **Suggested Stack:** ${inferStack(idea)}
+- ${setup}
 
-**First Features:**
+**${isBrickAndMortar ? 'First Steps' : 'First Features'}:**
 ${idea.key_features.map((f) => `- ${f}`).join('\n')}
 ${notes}`;
     })

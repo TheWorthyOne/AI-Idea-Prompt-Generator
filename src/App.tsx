@@ -6,7 +6,8 @@ import { PromptModal } from './components/PromptModal';
 import { Settings } from './components/Settings';
 import { useApiKey } from './hooks/useApiKey';
 import { useStore } from './hooks/useStore';
-import { AiModelId, Idea, IdeaResponse } from './types';
+import { AiModelId, CATEGORIES, Idea, IdeaResponse } from './types';
+import { BRICK_AND_MORTAR_COUNT } from './utils/brickAndMortarIdeas';
 import { CATALOG_COUNT } from './utils/localIdeas';
 
 const MAX_UNSTARRED_IDEAS = 60;
@@ -105,15 +106,15 @@ function App() {
             </p>
             <h1 id="page-title">Find the next thing worth building.</h1>
             <p className="intro-description">
-              Explore grounded software concepts across 15 domains—then turn any spark directly into
-              a ready-to-run coding agent build prompt.
+              Explore software projects and brick-and-mortar small businesses. Turn an idea into a
+              coding prompt or a plan for your first customers.
             </p>
             <div className="workspace-facts" aria-label="Workspace details">
               <span>
-                <strong>{CATALOG_COUNT}</strong> built-in concepts
+                <strong>{(CATALOG_COUNT + BRICK_AND_MORTAR_COUNT).toLocaleString()}</strong> built-in ideas
               </span>
               <span>
-                <strong>15</strong> domains
+                <strong>{CATEGORIES.length - 1}</strong> software domains
               </span>
               <span>
                 <strong>{ideas.length}</strong> in your notebook

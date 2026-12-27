@@ -51,6 +51,7 @@ export function IdeaHistory({
         idea.monetization,
         idea.value_proposition,
         idea.suggested_stack ?? '',
+        idea.skills_to_learn ?? '',
         idea.notes ?? '',
         ...idea.key_features,
       ]
@@ -145,7 +146,7 @@ export function IdeaHistory({
               type="search"
               value={searchQuery}
               onChange={(event) => setSearchQuery(event.target.value)}
-              placeholder="Search concepts, audiences, stacks, or notes..."
+              placeholder="Search ideas, audiences, skills, or notes..."
               aria-label="Search saved ideas"
             />
             {searchQuery && (
@@ -197,8 +198,7 @@ export function IdeaHistory({
           <div>
             <h3>A blank page, full of possibility.</h3>
             <p>
-              Generate an idea above—then star your favorites, jot down twists, or open the{' '}
-              <strong>Build Prompt Studio</strong> to start coding it.
+              Generate an idea above, then star your favorites, jot down notes, or open a build prompt or launch plan.
             </p>
           </div>
         </div>

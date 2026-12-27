@@ -1,8 +1,9 @@
 import { useState } from 'react';
 import { invoke } from '@tauri-apps/api/core';
-import { AlertCircle, ArrowUpRight, Sparkles } from 'lucide-react';
+import { AlertCircle, ArrowUpRight, Laptop, Sparkles, Store } from 'lucide-react';
 import { isTauriRuntime } from '../hooks/useStore';
 import {
+  BRICK_AND_MORTAR_CATEGORY,
   CATEGORIES,
   Category,
   Idea,
@@ -13,6 +14,12 @@ import {
   ScopeFilter,
 } from '../types';
 import { getIdeaDisplayName } from '../utils/formatIdea';
+import {
+  BRICK_AND_MORTAR_COUNT,
+  BUSINESS_TYPES,
+  BusinessType,
+  generateBrickAndMortarIdea,
+} from '../utils/brickAndMortarIdeas';
 import {
   CATALOG_COUNT,
   generateAiIdeaInBrowser,
@@ -34,6 +41,9 @@ export function IdeaGenerator({
   onIdeaGenerated,
   onOpenSettings,
 }: IdeaGeneratorProps) {
+  const [isBrickAndMortar, setIsBrickAndMortar] = useState(false);
+  const [businessType, setBusinessType] = useState<BusinessType>('All Business Types');
+  const [businessFocus, setBusinessFocus] = useState('');
   const [selectedCategory, setSelectedCategory] = useState<Category>('All Categories');
   const [selectedScope, setSelectedScope] = useState<ScopeFilter>('Any Scope');
   const [selectedPlatform, setSelectedPlatform] = useState<PlatformFilter>('Any Platform');
@@ -42,6 +52,11 @@ export function IdeaGenerator({
   const [error, setError] = useState<string | null>(null);
 
   const hasApiKey = Boolean(apiKey.trim());
+
+  const handleModeChange = (brickAndMortar: boolean) => {
+    setIsBrickAndMortar(brickAndMortar);
+    setError(null);
+  };
 
   const handleGenerate = async () => {
     setIsGenerating(true);
@@ -56,6 +71,11 @@ export function IdeaGenerator({
     );
 
     try {
+      if (isBrickAndMortar) {
+        onIdeaGenerated(generateBrickAndMortarIdea(businessType, businessFocus, excludeNames), BRICK_AND_MORTAR_CATEGORY);
+        return;
+      }
+
       let idea: IdeaResponse;
       if (isTauriRuntime()) {
         idea = await invoke<IdeaResponse>('generate_idea', {
@@ -108,77 +128,100 @@ export function IdeaGenerator({
       </div>
 
       <div className="generator-fields">
-        <label className="field-label" htmlFor="idea-category">
-          Domain or industry
-        </label>
-        <select
-          id="idea-category"
-          className="category-select"
-          value={selectedCategory}
-          onChange={(event) => setSelectedCategory(event.target.value as Category)}
-        >
-          {CATEGORIES.map((category) => (
-            <option key={category} value={category}>
-              {category}
-            </option>
-          ))}
-        </select>
-
-        <div className="generator-filter-row">
-          <div>
-            <label className="field-label" htmlFor="idea-scope">
-              Build scope
-            </label>
-            <select
-              id="idea-scope"
-              className="category-select compact-select"
-              value={selectedScope}
-              onChange={(event) => setSelectedScope(event.target.value as ScopeFilter)}
-            >
-              {SCOPES.map((scope) => (
-                <option key={scope} value={scope}>
-                  {scope}
-                </option>
-              ))}
-            </select>
-          </div>
-
-          <div>
-            <label className="field-label" htmlFor="idea-platform">
-              Platform
-            </label>
-            <select
-              id="idea-platform"
-              className="category-select compact-select"
-              value={selectedPlatform}
-              onChange={(event) => setSelectedPlatform(event.target.value as PlatformFilter)}
-            >
-              {PLATFORM_FILTERS.map((platform) => (
-                <option key={platform} value={platform}>
-                  {platform}
-                </option>
-              ))}
-            </select>
-          </div>
+        <div className="generator-modes" role="group" aria-label="Idea type">
+          <button type="button" aria-pressed={!isBrickAndMortar} disabled={isGenerating} onClick={() => handleModeChange(false)}>
+            <Laptop aria-hidden="true" />
+            <span>Software</span>
+          </button>
+          <button type="button" aria-pressed={isBrickAndMortar} disabled={isGenerating} onClick={() => handleModeChange(true)}>
+            <Store aria-hidden="true" />
+            <span>Brick & mortar</span>
+          </button>
         </div>
+
+        {isBrickAndMortar ? (
+          <>
+            <p className="business-mode-intro">
+              <strong>{BRICK_AND_MORTAR_COUNT} local business ideas</strong> you can start with everyday skills or learn as you go. Check local permits before opening.
+            </p>
+            <label className="field-label" htmlFor="business-type">
+              Business type
+            </label>
+            <select
+              id="business-type"
+              className="category-select"
+              value={businessType}
+              onChange={(event) => setBusinessType(event.target.value as BusinessType)}
+            >
+              {BUSINESS_TYPES.map((type) => (
+                <option key={type} value={type}>{type}</option>
+              ))}
+            </select>
+          </>
+        ) : (
+          <>
+            <label className="field-label" htmlFor="idea-category">
+              Domain or industry
+            </label>
+            <select
+              id="idea-category"
+              className="category-select"
+              value={selectedCategory}
+              onChange={(event) => setSelectedCategory(event.target.value as Category)}
+            >
+              {CATEGORIES.map((category) => (
+                <option key={category} value={category}>{category}</option>
+              ))}
+            </select>
+
+            <div className="generator-filter-row">
+              <div>
+                <label className="field-label" htmlFor="idea-scope">Build scope</label>
+                <select
+                  id="idea-scope"
+                  className="category-select compact-select"
+                  value={selectedScope}
+                  onChange={(event) => setSelectedScope(event.target.value as ScopeFilter)}
+                >
+                  {SCOPES.map((scope) => (
+                    <option key={scope} value={scope}>{scope}</option>
+                  ))}
+                </select>
+              </div>
+              <div>
+                <label className="field-label" htmlFor="idea-platform">Platform</label>
+                <select
+                  id="idea-platform"
+                  className="category-select compact-select"
+                  value={selectedPlatform}
+                  onChange={(event) => setSelectedPlatform(event.target.value as PlatformFilter)}
+                >
+                  {PLATFORM_FILTERS.map((platform) => (
+                    <option key={platform} value={platform}>{platform}</option>
+                  ))}
+                </select>
+              </div>
+            </div>
+          </>
+        )}
 
         <div className="focus-field-group">
           <label className="field-label" htmlFor="idea-focus">
-            Focus or audience twist <span className="optional-label">Optional</span>
+            {isBrickAndMortar ? 'What interests you?' : 'Focus or audience twist'} <span className="optional-label">Optional</span>
           </label>
           <input
             id="idea-focus"
             type="text"
             className="focus-input"
-            value={focusTwist}
-            onChange={(event) => setFocusTwist(event.target.value)}
+            value={isBrickAndMortar ? businessFocus : focusTwist}
+            onChange={(event) => (isBrickAndMortar ? setBusinessFocus : setFocusTwist)(event.target.value)}
             onKeyDown={(event) => {
               if (event.key === 'Enter' && !isGenerating) {
                 event.preventDefault();
                 handleGenerate();
               }
             }}
-            placeholder="e.g. offline-first, medical students, small teams..."
+            placeholder={isBrickAndMortar ? 'e.g. candy, used books, party rentals...' : 'e.g. offline-first, medical students, small teams...'}
           />
         </div>
 
@@ -213,15 +256,17 @@ export function IdeaGenerator({
             </>
           ) : (
             <>
-              <span>{hasApiKey ? 'Generate custom idea with Claude' : 'Generate fresh idea'}</span>
+              <span>{isBrickAndMortar ? 'Generate business idea' : hasApiKey ? 'Generate custom idea with Claude' : 'Generate fresh idea'}</span>
               <ArrowUpRight aria-hidden="true" />
             </>
           )}
         </button>
         <p className="privacy-note">
-          {hasApiKey
-            ? 'Using your Anthropic key · Clear key in Settings anytime for offline catalog mode.'
-            : `Offline mode · Pulling from ${CATALOG_COUNT} curated product concepts.`}
+          {isBrickAndMortar
+            ? 'Offline catalog · No API key needed.'
+            : hasApiKey
+              ? 'Using your Anthropic key · Clear key in Settings anytime for offline catalog mode.'
+              : `Offline mode · Pulling from ${CATALOG_COUNT} curated product concepts.`}
         </p>
       </div>
     </section>

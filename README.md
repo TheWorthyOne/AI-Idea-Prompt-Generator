@@ -158,6 +158,8 @@ The built application will be available in `src-tauri/target/release/bundle/`:
 3. Click **Generate fresh idea** to draw from the offline catalog. If you have configured an API key, the button generates a custom idea with Claude instead.
 4. Review the generated idea and use its prompt options to get a build prompt, product spec, or UI prompt.
 
+For an in-person small business, switch to **Brick & mortar** to explore 100 ideas across five business types. This catalog works offline even if an API key is configured. Each idea includes first steps, skills you can learn, and a revenue model. Open **Launch Plan** for an editable prompt focused on testing demand and planning startup costs. These ideas avoid specialized trades, but some businesses still need local permits or safety training.
+
 ### Managing History
 
 - All generated ideas are automatically saved
