@@ -43,6 +43,7 @@ function scoreFocusMatch(profile: CatalogIdeaProfile, focus: string): number {
 
 export function generateLocalIdeaInBrowser(options: GenerationRequestOptions): IdeaResponse {
   const { category, scope, platformFilter, focus, excludeNames } = options;
+  const mobileOs = platformFilter === 'Mobile' ? options.mobileOs : undefined;
 
   let candidates = IDEA_CATALOG.filter((profile) =>
     category === 'All Categories' ? true : profile.category === category,
@@ -52,7 +53,7 @@ export function generateLocalIdeaInBrowser(options: GenerationRequestOptions): I
     throw new Error(`No built-in idea profiles exist for ${category}.`);
   }
 
-  // Apply scope & platform filters, relaxing gracefully if a strict combo has 0 exact hits
+  // Keep an explicit mobile target in the selected scope and domain.
   const scopedAndPlatform = candidates.filter(
     (p) =>
       (scope === 'Any Scope' || p.scope === scope) &&
@@ -61,6 +62,8 @@ export function generateLocalIdeaInBrowser(options: GenerationRequestOptions): I
 
   if (scopedAndPlatform.length > 0) {
     candidates = scopedAndPlatform;
+  } else if (mobileOs) {
+    throw new Error(`No built-in ${mobileOs} ideas match this domain and build scope. Choose another domain or scope.`);
   } else {
     const scopeOnly = candidates.filter((p) => scope === 'Any Scope' || p.scope === scope);
     const platformOnly = candidates.filter((p) => matchesPlatform(p.platform, platformFilter));
@@ -115,7 +118,7 @@ export function generateLocalIdeaInBrowser(options: GenerationRequestOptions): I
     category: profile.category,
     scope: profile.scope,
     concept: `${profile.name} is a ${profile.platform.toLowerCase()} product (${profile.scope.toLowerCase()}) for ${profile.audience}, anchored by ${spotlight}. It helps them ${profile.challenge}—delivering ${profile.outcome}.${focusTail}`,
-    platform: profile.platform,
+    platform: mobileOs ? `Mobile (${mobileOs})` : profile.platform,
     target_audience: trimmedFocus && scoreFocusMatch(profile, trimmedFocus) === 0
       ? `${profile.audience} (with a focus on ${trimmedFocus})`
       : profile.audience,
@@ -150,6 +153,7 @@ export async function generateAiIdeaInBrowser(
   options: GenerationRequestOptions,
 ): Promise<IdeaResponse> {
   const { category, scope, platformFilter, focus, excludeNames, model } = options;
+  const mobileOs = platformFilter === 'Mobile' ? options.mobileOs : undefined;
 
   const domainClause =
     category === 'All Categories' ? 'any practical domain or industry' : `the ${category} space`;
@@ -158,7 +162,8 @@ export async function generateAiIdeaInBrowser(
   const platformClause =
     platformFilter === 'Any Platform'
       ? 'the best-fit platform (Web, Mobile, Desktop, or Browser Extension)'
-      : `the ${platformFilter} platform`;
+      : `the ${mobileOs ?? platformFilter} platform`;
+  const mobileClause = mobileOs ? `\nDesign for ${mobileOs} and recommend compatible features and tooling.` : '';
   const focusClause = focus.trim()
     ? `\nIncorporate this specific angle, audience, or constraint: "${focus.trim()}".`
     : '';
@@ -167,7 +172,7 @@ export async function generateAiIdeaInBrowser(
       ? `\nDo NOT repeat or closely imitate these existing ideas: ${excludeNames.slice(0, 25).join(', ')}.`
       : '';
 
-  const prompt = `Generate an original, grounded, genuinely buildable startup or software product idea in ${domainClause}, designed for ${scopeClause} on ${platformClause}.${focusClause}${avoidClause}
+  const prompt = `Generate an original, grounded, genuinely buildable startup or software product idea in ${domainClause}, designed for ${scopeClause} on ${platformClause}.${mobileClause}${focusClause}${avoidClause}
 
 Avoid generic "AI wrapper for everything" clichés—anchor the concept in a concrete workflow, sharp target user, and clear wedge feature.
 
@@ -223,6 +228,7 @@ Return ONLY valid JSON matching this exact structure:
   return {
     ...parsed,
     category: parsed.category || (category === 'All Categories' ? 'SaaS' : category),
+    platform: mobileOs ? `Mobile (${mobileOs})` : parsed.platform,
     source: 'ai',
   };
 }

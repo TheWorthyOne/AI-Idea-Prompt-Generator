@@ -94,6 +94,10 @@ export const PLATFORM_FILTERS = [
 
 export type PlatformFilter = typeof PLATFORM_FILTERS[number];
 
+export const MOBILE_OS_OPTIONS = ['iOS', 'Android'] as const;
+
+export type MobileOs = typeof MOBILE_OS_OPTIONS[number];
+
 export const AI_MODELS = [
   { id: 'claude-sonnet-4-20250514', label: 'Claude Sonnet 4 (Recommended)' },
   { id: 'claude-3-7-sonnet-latest', label: 'Claude 3.7 Sonnet' },
@@ -106,6 +110,7 @@ export interface GenerationRequestOptions {
   category: Category;
   scope: ScopeFilter;
   platformFilter: PlatformFilter;
+  mobileOs?: MobileOs;
   focus: string;
   excludeNames: string[];
   model?: string;
