@@ -6,8 +6,11 @@ import {
   BRICK_AND_MORTAR_CATEGORY,
   CATEGORIES,
   Category,
+  GenerationRequestOptions,
   Idea,
   IdeaResponse,
+  MOBILE_OS_OPTIONS,
+  MobileOs,
   PLATFORM_FILTERS,
   PlatformFilter,
   SCOPES,
@@ -47,6 +50,7 @@ export function IdeaGenerator({
   const [selectedCategory, setSelectedCategory] = useState<Category>('All Categories');
   const [selectedScope, setSelectedScope] = useState<ScopeFilter>('Any Scope');
   const [selectedPlatform, setSelectedPlatform] = useState<PlatformFilter>('Any Platform');
+  const [selectedMobileOs, setSelectedMobileOs] = useState<MobileOs | ''>('');
   const [focusTwist, setFocusTwist] = useState('');
   const [isGenerating, setIsGenerating] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -76,34 +80,26 @@ export function IdeaGenerator({
         return;
       }
 
+      const options: GenerationRequestOptions = {
+        category: selectedCategory,
+        scope: selectedScope,
+        platformFilter: selectedPlatform,
+        mobileOs: selectedPlatform === 'Mobile' ? selectedMobileOs || undefined : undefined,
+        focus: focusTwist,
+        excludeNames,
+        model: aiModel,
+      };
+
       let idea: IdeaResponse;
       if (isTauriRuntime()) {
         idea = await invoke<IdeaResponse>('generate_idea', {
-          category: selectedCategory,
+          ...options,
           apiKey: hasApiKey ? apiKey.trim() : null,
-          scope: selectedScope,
-          platformFilter: selectedPlatform,
-          focus: focusTwist.trim() || null,
-          excludeNames,
-          model: aiModel,
         });
       } else if (hasApiKey) {
-        idea = await generateAiIdeaInBrowser(apiKey, {
-          category: selectedCategory,
-          scope: selectedScope,
-          platformFilter: selectedPlatform,
-          focus: focusTwist,
-          excludeNames,
-          model: aiModel,
-        });
+        idea = await generateAiIdeaInBrowser(apiKey, options);
       } else {
-        idea = generateLocalIdeaInBrowser({
-          category: selectedCategory,
-          scope: selectedScope,
-          platformFilter: selectedPlatform,
-          focus: focusTwist,
-          excludeNames,
-        });
+        idea = generateLocalIdeaInBrowser(options);
       }
 
       onIdeaGenerated(idea, idea.category ?? selectedCategory);
@@ -201,6 +197,22 @@ export function IdeaGenerator({
                   ))}
                 </select>
               </div>
+              {selectedPlatform === 'Mobile' && (
+                <div className="mobile-os-field">
+                  <label className="field-label" htmlFor="idea-mobile-os">Mobile OS</label>
+                  <select
+                    id="idea-mobile-os"
+                    className="category-select compact-select"
+                    value={selectedMobileOs}
+                    onChange={(event) => setSelectedMobileOs(event.target.value as MobileOs | '')}
+                  >
+                    <option value="">Any mobile OS</option>
+                    {MOBILE_OS_OPTIONS.map((os) => (
+                      <option key={os} value={os}>{os}</option>
+                    ))}
+                  </select>
+                </div>
+              )}
             </div>
           </>
         )}

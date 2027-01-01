@@ -17393,5 +17393,1705 @@
       "Accessible directory"
     ],
     "suggested_stack": "React + TypeScript + PWA + Netlify Functions + Netlify Database"
+  },
+  {
+    "slug": "mobile-room-fit-card",
+    "category": "Productivity",
+    "name": "Room Fit Card",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "secondhand furniture shoppers measuring a room before visiting a seller",
+    "challenge": "check whether a piece fits their available floor space while standing in the shop",
+    "outcome": "an at-a-glance fit check from saved measurements",
+    "monetization": "Free with a $3 upgrade for unlimited room cards.",
+    "features": [
+      "Saved footprint measurements",
+      "Furniture footprint comparison"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-waiting-pocket",
+    "category": "Productivity",
+    "name": "Waiting Pocket",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "people who rely on a callback from a repair shop or service desk",
+    "challenge": "remember whom they called and when to try again",
+    "outcome": "a short list of calls that need a follow-up",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "One-tap callback note",
+      "Local follow-up reminder"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-notifications + expo-sqlite"
+  },
+  {
+    "slug": "mobile-laundry-dial",
+    "category": "Productivity",
+    "name": "Laundry Dial",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "people sharing coin-operated laundry rooms",
+    "challenge": "time washer and dryer loads from different machines",
+    "outcome": "a separate ready alert for each load",
+    "monetization": "Free for two timers, with a $2 unlock for named presets.",
+    "features": [
+      "Named washer and dryer timers",
+      "Finish-time notifications"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-notifications + expo-sqlite"
+  },
+  {
+    "slug": "mobile-spare-screw-map",
+    "category": "Productivity",
+    "name": "Spare Screw Map",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "people taking flat-pack furniture apart before moving",
+    "challenge": "remember which hardware bag goes with which panel",
+    "outcome": "a photo map they can consult during reassembly",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Panel photos with numbered labels",
+      "Matching hardware bag notes"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-thread-count-pocket",
+    "category": "Productivity",
+    "name": "Thread Count Pocket",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "cross-stitch hobbyists following paper patterns on the go",
+    "challenge": "keep their place when a section has many nearly identical rows",
+    "outcome": "a visible row number they can recover after a break",
+    "monetization": "Free for one pattern, with a $3 multi-pattern unlock.",
+    "features": [
+      "Large row stepper",
+      "Saved counters by pattern"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-alteration-pocket",
+    "category": "Productivity",
+    "name": "Alteration Pocket",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent tailors taking fitting notes at the counter",
+    "challenge": "connect fitting photos and agreed alterations to garments waiting on the rack",
+    "outcome": "a garment-by-garment record that supports a clean handoff",
+    "monetization": "$12/month per shop for backup and reusable work slips.",
+    "features": [
+      "At-counter fitting form",
+      "Garment photo attachments",
+      "Pickup queue",
+      "Shareable work slip"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-string-bench",
+    "category": "Productivity",
+    "name": "String Bench",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent racket stringers taking orders at clubs",
+    "challenge": "repeat a player's preferred string setup without digging through old text messages",
+    "outcome": "a reusable setup history and clear pickup list",
+    "monetization": "$9/month for a stringer workspace and customer-ready order summaries.",
+    "features": [
+      "Tension and gauge presets",
+      "Racket service history",
+      "Ready-for-pickup queue",
+      "Shareable service receipt"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-piano-visit-notes",
+    "category": "Productivity",
+    "name": "Piano Visit Notes",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent piano tuners traveling between jobs",
+    "challenge": "remember each instrument's condition and previous work before returning",
+    "outcome": "a service history available at the bench",
+    "monetization": "$12/month for backup and branded service summaries.",
+    "features": [
+      "Instrument profiles",
+      "Offline visit notes",
+      "Return-visit reminders",
+      "Branded service summaries"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-frame-counter",
+    "category": "Productivity",
+    "name": "Frame Counter",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent picture framers running consultations onsite",
+    "challenge": "capture a customer's mat and molding choices alongside the artwork dimensions",
+    "outcome": "a reference that stays attached to the job through pickup",
+    "monetization": "$11/month per framer for saved material presets and branded job sheets.",
+    "features": [
+      "Artwork photo intake",
+      "Mat and molding presets",
+      "Quote worksheet",
+      "Job sheet sharing"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-batch-rename-notes",
+    "category": "Productivity",
+    "name": "Batch Rename Notes",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "family photo digitizers sorting client collections by album",
+    "challenge": "keep original album labels linked to newly named batches before delivery",
+    "outcome": "a map between physical albums and delivered folders",
+    "monetization": "$10/month for recurring client projects and branded manifests.",
+    "features": [
+      "Album-label photo capture",
+      "Batch naming presets",
+      "Folder manifest export",
+      "Client handoff checklist"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite + Netlify Functions, Database and Blobs"
+  },
+  {
+    "slug": "mobile-fret-spot",
+    "category": "Education",
+    "name": "Fret Spot",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "beginner guitarists learning the fretboard away from their instrument",
+    "challenge": "practice locating notes on one string at a time",
+    "outcome": "quick drills they can repeat between practice sessions",
+    "monetization": "Free first set of strings with a $3 unlock for all drills.",
+    "features": [
+      "Tap-to-answer fretboard drills",
+      "Missed-note recap"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-pause-and-spell",
+    "category": "Education",
+    "name": "Pause And Spell",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "parents practicing weekly spelling words with elementary students",
+    "challenge": "turn a short list into a recorded quiz that children can replay",
+    "outcome": "repeatable dictation practice from a familiar voice",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Voice recording by word",
+      "Timed dictation playback"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-audio + expo-file-system + expo-sqlite"
+  },
+  {
+    "slug": "mobile-fold-fraction",
+    "category": "Education",
+    "name": "Fold Fraction",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "students practicing fractions with folded paper",
+    "challenge": "check how different fractions occupy the same portion of a strip",
+    "outcome": "an interactive way to see equivalent fractions",
+    "monetization": "Free starter drills with a $3 classroom exercise pack.",
+    "features": [
+      "Draggable fraction strips",
+      "Target-matching exercises"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript"
+  },
+  {
+    "slug": "mobile-contour-pocket",
+    "category": "Education",
+    "name": "Contour Pocket",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "students learning to read topographic maps",
+    "challenge": "connect closely spaced contour lines with changes in terrain shape",
+    "outcome": "a visual reference they can carry on a field trip",
+    "monetization": "$3 one-time purchase for the full exercise deck.",
+    "features": [
+      "Offline terrain cards",
+      "Tap-to-reveal slope answers"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-brush-order",
+    "category": "Education",
+    "name": "Brush Order",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "beginner learners practicing a curated set of handwritten characters",
+    "challenge": "remember the stroke sequence when reviewing unfamiliar characters",
+    "outcome": "a quick visual drill for every character in the starter set",
+    "monetization": "Free starter characters with $3 themed practice packs.",
+    "features": [
+      "Step-by-step stroke playback",
+      "On-screen tracing canvas"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + React Native Gesture Handler + expo-sqlite"
+  },
+  {
+    "slug": "mobile-swim-skill-slip",
+    "category": "Education",
+    "name": "Swim Skill Slip",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent swim instructors running small group lessons",
+    "challenge": "record which skills each swimmer practices and summarize progress for families",
+    "outcome": "a short lesson handoff parents can review between sessions",
+    "monetization": "$12/month per instructor for rosters and individualized summaries.",
+    "features": [
+      "Instructor skill checklist",
+      "Roster and session notes",
+      "Reusable lesson templates",
+      "Parent-facing progress exports"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-clay-class-queue",
+    "category": "Education",
+    "name": "Clay Class Queue",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "pottery teachers who oversee student pieces across several sessions",
+    "challenge": "match unlabeled-looking work on shared shelves with its maker and firing stage",
+    "outcome": "a photo-based progress record for each piece",
+    "monetization": "$15/month per studio for active class rosters and firing history.",
+    "features": [
+      "Piece photo intake",
+      "Student and shelf tags",
+      "Firing-stage board",
+      "Pickup-ready report"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-case-drill-coach",
+    "category": "Education",
+    "name": "Case Drill Coach",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "debate coaches organizing short speaking drills on tournament days",
+    "challenge": "log brief feedback while moving between practice rooms",
+    "outcome": "consistent drills and comments that students can revisit",
+    "monetization": "$10/month per coach for shared drill decks and session exports.",
+    "features": [
+      "Timed prompt cards",
+      "Rubric taps",
+      "Saved practice sessions",
+      "Shareable feedback summaries"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-birdsong-homework",
+    "category": "Education",
+    "name": "Birdsong Homework",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent birding instructors running beginner walks",
+    "challenge": "prepare local listening exercises and send students a recap of the calls they heard",
+    "outcome": "a short practice set tied to each outing",
+    "monetization": "$9/month per instructor for reusable playlists and class recaps.",
+    "features": [
+      "Instructor-recorded audio cards",
+      "Offline lesson playlists",
+      "Listening notes by outing",
+      "Shareable recap links"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-verse-rehearsal",
+    "category": "Education",
+    "name": "Verse Rehearsal",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "poetry workshop facilitators coaching readings",
+    "challenge": "mark timing, pacing, and line breaks during repeated read-throughs",
+    "outcome": "feedback that participants can review alongside their own recordings",
+    "monetization": "$10/month for private workshop archives and feedback exports.",
+    "features": [
+      "Voice memo capture",
+      "Timestamped delivery notes",
+      "Reading-session comparison",
+      "Shareable feedback sheets"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-audio + expo-file-system + expo-sqlite + Netlify Functions, Database and Blobs"
+  },
+  {
+    "slug": "mobile-gallery-pause",
+    "category": "Entertainment",
+    "name": "Gallery Pause",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "museum visitors who want to linger over a few pieces",
+    "challenge": "record exhibit labels and a brief reaction while walking through galleries",
+    "outcome": "a personal shortlist of work to remember after the visit",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Label photo capture",
+      "Shortlist with personal notes"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-chorus-jar",
+    "category": "Entertainment",
+    "name": "Chorus Jar",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "households hosting casual karaoke nights",
+    "challenge": "draw the next singer and song without arguing over the queue",
+    "outcome": "a fair rotation everyone can see on one phone",
+    "monetization": "Free for one party list with a $3 unlock for saved presets.",
+    "features": [
+      "Singer and song entry",
+      "Random draw without repeats"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-applause-clock",
+    "category": "Entertainment",
+    "name": "Applause Clock",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "open-mic hosts timing short sets",
+    "challenge": "signal when an act is nearing the end of its slot",
+    "outcome": "a simple stage-facing countdown",
+    "monetization": "$4 one-time purchase for saved timers and custom warning colors.",
+    "features": [
+      "Preset set lengths",
+      "Large countdown with color cues"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript"
+  },
+  {
+    "slug": "mobile-double-feature-dice",
+    "category": "Entertainment",
+    "name": "Double Feature Dice",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "friends choosing between pairs of movies they already own",
+    "challenge": "assemble a double feature from their own shortlist within an evening's runtime",
+    "outcome": "two compatible picks in seconds",
+    "monetization": "Free for one list, with a $3 library unlock.",
+    "features": [
+      "Title and runtime list",
+      "Random pairing within a time limit"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-listening-sides",
+    "category": "Entertainment",
+    "name": "Listening Sides",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "record collectors comparing pressings on the same stereo",
+    "challenge": "save a short listening note for each record side",
+    "outcome": "a quick reference before buying another pressing",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Side-by-side pressing notes",
+      "Saved sessions by album"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-cue-on-set",
+    "category": "Entertainment",
+    "name": "Cue On Set",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "solo videographers recording interviews on location",
+    "challenge": "capture alternate takes and notes while keeping their hands free between shots",
+    "outcome": "an exportable take log an editor can follow",
+    "monetization": "$12/month per operator for project history and production exports.",
+    "features": [
+      "Voice notes by take",
+      "Scene and take counters",
+      "Selects marking",
+      "Editor-ready CSV export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-audio + expo-file-system + expo-sqlite + Netlify Functions, Database and Blobs"
+  },
+  {
+    "slug": "mobile-greenroom-sheet",
+    "category": "Entertainment",
+    "name": "Greenroom Sheet",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent event hosts introducing several performers each night",
+    "challenge": "keep corrected names and pronunciations available at the mic",
+    "outcome": "a running order with the latest introductions ready to read",
+    "monetization": "$9/month for archived programs and reusable performer profiles.",
+    "features": [
+      "Pronunciation audio notes",
+      "Drag-to-reorder lineup",
+      "High-contrast stage view",
+      "Shareable running order"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-audio + expo-file-system + expo-sqlite + Netlify Functions, Database and Blobs"
+  },
+  {
+    "slug": "mobile-press-pit-pick",
+    "category": "Entertainment",
+    "name": "Press Pit Pick",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "freelance live-music photographers planning assignments",
+    "challenge": "keep access windows and requested shots visible while moving around crowded venues",
+    "outcome": "a brief they can consult through a whole assignment",
+    "monetization": "$10/month for recurring clients and assignment archives.",
+    "features": [
+      "Call-time cards",
+      "Offline shot lists",
+      "Photo delivery checklist",
+      "Client-ready shoot recap"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-cabaret-receipt-book",
+    "category": "Entertainment",
+    "name": "Cabaret Receipt Book",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "small cabaret producers running recurring ticketed shows",
+    "challenge": "record door counts and performer guest lists while working the entrance",
+    "outcome": "a clean nightly record for venue reconciliation",
+    "monetization": "$13/month per producer for saved show templates and exports.",
+    "features": [
+      "Door tally by ticket type",
+      "Performer guest list",
+      "Offline entry logging",
+      "End-of-night count report"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-puppet-repair-log",
+    "category": "Entertainment",
+    "name": "Puppet Repair Log",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "touring puppet performers maintaining a small set of fragile props",
+    "challenge": "catch recurring hardware and costume issues before the next stop",
+    "outcome": "a repair history by character that fits in a pocket",
+    "monetization": "$7/month for backup and tour-specific maintenance exports.",
+    "features": [
+      "Character photo cards",
+      "Show-by-show wear notes",
+      "Repair queue",
+      "Tour readiness report"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-draft-seat-draw",
+    "category": "Gaming",
+    "name": "Draft Seat Draw",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "friends setting up casual tabletop card drafts",
+    "challenge": "randomize seats and choose a starting direction from one phone",
+    "outcome": "a visible setup everyone can agree on",
+    "monetization": "Free with a $2 unlock for extra seating presets.",
+    "features": [
+      "Participant shuffle",
+      "Passing-direction display"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript"
+  },
+  {
+    "slug": "mobile-pocket-loot-dice",
+    "category": "Gaming",
+    "name": "Pocket Loot Dice",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "tabletop role-playing groups improvising treasure during a session",
+    "challenge": "pick from their own list of small rewards without opening a rulebook",
+    "outcome": "a fast way for the game runner to keep the session moving",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Editable reward table",
+      "Weighted random draw"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-second-hand-siege",
+    "category": "Gaming",
+    "name": "Second Hand Siege",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "families who make up timed building challenges with toy bricks",
+    "challenge": "draw a structure prompt and start the round in one tap",
+    "outcome": "quick rounds with an easy way to reset between players",
+    "monetization": "Free starter challenges with $2 themed prompt packs.",
+    "features": [
+      "Built-in prompt deck",
+      "Round countdown"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript"
+  },
+  {
+    "slug": "mobile-mini-base-palette",
+    "category": "Gaming",
+    "name": "Mini Base Palette",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "miniature painters matching a figure to an already painted base",
+    "challenge": "remember the colors and order used on earlier terrain bases",
+    "outcome": "a reference they can consult at the paint bench",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Reference photo cards",
+      "Ordered paint recipes"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-side-quest-toss",
+    "category": "Gaming",
+    "name": "Side Quest Toss",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "friends running casual party scavenger games indoors",
+    "challenge": "draw a light challenge from a host's own deck between rounds",
+    "outcome": "a game everyone can play around one phone",
+    "monetization": "$3 one-time purchase for unlimited custom decks.",
+    "features": [
+      "Editable challenge deck",
+      "One-tap draw without repeats"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-campaign-handout-press",
+    "category": "Gaming",
+    "name": "Campaign Handout Press",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent tabletop adventure writers selling short modules",
+    "challenge": "test whether session handouts read comfortably on a phone during play",
+    "outcome": "mobile handouts they can share with customers",
+    "monetization": "$11/month for hosted handout packs and revision history.",
+    "features": [
+      "Mobile handout editor",
+      "Player-view preview",
+      "Version snapshots",
+      "Published handout links"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-escape-reset-pocket",
+    "category": "Gaming",
+    "name": "Escape Reset Pocket",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "small escape room owners turning rooms over between bookings",
+    "challenge": "check a room's prop states and spot repairs before the next group",
+    "outcome": "a quick reset record tied to a room",
+    "monetization": "$19/month per venue for room templates and reset history.",
+    "features": [
+      "Photo-based reset checklist",
+      "Out-of-place prop flags",
+      "Reset timer",
+      "Maintenance export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-scorekeeper-lane",
+    "category": "Gaming",
+    "name": "Scorekeeper Lane",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent pinball league organizers running weekly meets",
+    "challenge": "record scores at the machines and flag ties before people leave",
+    "outcome": "readable standings from walk-up entry",
+    "monetization": "$12/month per league with printable standings history.",
+    "features": [
+      "One-handed score entry",
+      "Machine and round presets",
+      "Tie rules",
+      "Shareable standings"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-rule-table-notes",
+    "category": "Gaming",
+    "name": "Rule Table Notes",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent board game designers running convention demos",
+    "challenge": "record moments of confusion and compare what changes between rule revisions",
+    "outcome": "a session record they can turn into concrete revisions",
+    "monetization": "$10/month per designer for multi-project history and exports.",
+    "features": [
+      "One-tap observation markers",
+      "Rules revision tags",
+      "Debrief notes",
+      "Comparison export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-terrain-table-plan",
+    "category": "Gaming",
+    "name": "Terrain Table Plan",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "miniature gaming event organizers setting up multiple tables",
+    "challenge": "reuse layouts while checking that each table gets all the terrain it needs",
+    "outcome": "a visual packing and setup brief for game day",
+    "monetization": "$12/month per organizer for event templates and shareable layouts.",
+    "features": [
+      "Reference layout photos",
+      "Terrain counts by table",
+      "Pack and unpack views",
+      "Volunteer setup sheets"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-platform-pocket-card",
+    "category": "Travel",
+    "name": "Platform Pocket Card",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "rail travelers connecting at unfamiliar stations",
+    "challenge": "keep the platform and carriage details they already have available when a signal drops",
+    "outcome": "a single offline card for the next train",
+    "monetization": "$3 one-time purchase for multiple saved trips.",
+    "features": [
+      "Manual trip cards",
+      "Large offline departure view"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-hotel-drawer-sweep",
+    "category": "Travel",
+    "name": "Hotel Drawer Sweep",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "travelers who unpack across several parts of a hotel room",
+    "challenge": "check the places where they left their own things before checkout",
+    "outcome": "a room-specific packing sweep that takes a minute",
+    "monetization": "Free for one checklist with a $3 reusable template unlock.",
+    "features": [
+      "Room-zone checklist",
+      "Checkout reminder"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-notifications + expo-sqlite"
+  },
+  {
+    "slug": "mobile-postcard-pin",
+    "category": "Travel",
+    "name": "Postcard Pin",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "travelers sending postcards along a multi-stop trip",
+    "challenge": "remember which card went to whom and where it was mailed",
+    "outcome": "a simple visual trip journal built around postcards",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Postcard photo notes",
+      "Recipient and mailed-date tags"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-name-this-stop",
+    "category": "Travel",
+    "name": "Name This Stop",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "visitors practicing the pronunciation of place names before a trip",
+    "challenge": "keep their own local pronunciations and spellings together for quick playback",
+    "outcome": "a personal travel phrase list that fits one screen",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Place-name audio recording",
+      "Tap-to-play favorites"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-audio + expo-file-system + expo-sqlite"
+  },
+  {
+    "slug": "mobile-outlet-note",
+    "category": "Travel",
+    "name": "Outlet Note",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "travelers moving between lodgings with different plug and charging setups",
+    "challenge": "remember which adapter and charger they left in each bag",
+    "outcome": "a quick device-and-adapter checklist before departure",
+    "monetization": "$2 one-time purchase.",
+    "features": [
+      "Device-to-adapter cards",
+      "Packed status per trip"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-tour-count-pocket",
+    "category": "Travel",
+    "name": "Tour Count Pocket",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "self-employed guides leading small walking tours",
+    "challenge": "headcount booked and walk-up guests quickly before moving to the next stop",
+    "outcome": "an offline attendee count and repeatable tour notes",
+    "monetization": "$12/month per guide for saved routes and attendance exports.",
+    "features": [
+      "Offline guest tally",
+      "Reusable stop notes",
+      "Mid-tour headcount",
+      "Attendance export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-luggage-tag-desk",
+    "category": "Travel",
+    "name": "Luggage Tag Desk",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent inns offering bag holding between checkout and departure",
+    "challenge": "match bags to handwritten or printed tag numbers and record collection",
+    "outcome": "a traceable handoff log for the front desk",
+    "monetization": "$15/month per property for label presets and shift history.",
+    "features": [
+      "Tag-number scanning",
+      "Bag shelf locations",
+      "Collection confirmation",
+      "Daily handoff report"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database + expo-camera barcode scanning"
+  },
+  {
+    "slug": "mobile-mural-audio-walk",
+    "category": "Travel",
+    "name": "Mural Audio Walk",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent local guides selling self-guided street-art tours",
+    "challenge": "publish short stops customers can listen to when they reach a mural",
+    "outcome": "a compact audio guide customers can carry on a walk",
+    "monetization": "$12/month per publisher for hosted tours and downloadable audio.",
+    "features": [
+      "Stop editor with cover photos",
+      "Per-stop audio upload",
+      "Offline tour download",
+      "Published tour link"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-host-inspection-pocket",
+    "category": "Travel",
+    "name": "Host Inspection Pocket",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "vacation rental hosts walking through a property between stays",
+    "challenge": "spot missing everyday items using a room-by-room baseline",
+    "outcome": "a concise list of items to replace before check-in",
+    "monetization": "$10/month per host for up to five properties and inventory history.",
+    "features": [
+      "Room photo references",
+      "Restock and damage flags",
+      "Offline inspection checklists",
+      "Shareable replacement list"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-festival-window-cards",
+    "category": "Travel",
+    "name": "Festival Window Cards",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent festival newsletter publishers producing local city guides",
+    "challenge": "keep volunteer-collected vendor hours tied to specific listings",
+    "outcome": "an update queue that produces a reliable phone-ready guide",
+    "monetization": "$15/month per publisher for listing revisions and mobile guide links.",
+    "features": [
+      "Booth-hour entry",
+      "Update timestamps",
+      "Editor review queue",
+      "Public guide page"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-lunch-lid",
+    "category": "Food & Beverage",
+    "name": "Lunch Lid",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "people batch-packing a few lunches at home",
+    "challenge": "remember which containers were packed on which day",
+    "outcome": "a visual list that makes the oldest box easy to find",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Container photo labels",
+      "Packed-date sorting"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-level-scoop",
+    "category": "Food & Beverage",
+    "name": "Level Scoop",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "home brewers trying different pour-over ratios",
+    "challenge": "convert a chosen coffee dose into a water target at the counter",
+    "outcome": "a fast ratio reference that works with wet hands and large controls",
+    "monetization": "Free calculator with a $3 unlock for presets.",
+    "features": [
+      "Grams-to-water calculator",
+      "Saved recipe ratios"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-named-burner",
+    "category": "Food & Beverage",
+    "name": "Named Burner",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "home cooks managing several recipes on one stove",
+    "challenge": "label timers by dish so it is clear which pot needs attention",
+    "outcome": "distinct alerts tied to each dish",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Named countdowns",
+      "Dish-specific notifications"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-notifications + expo-sqlite"
+  },
+  {
+    "slug": "mobile-garden-to-jar",
+    "category": "Food & Beverage",
+    "name": "Garden To Jar",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "home cooks freezing seasonal produce",
+    "challenge": "label a bag with its packed date and contents before freezing it",
+    "outcome": "an itemized freezer list that travels to the grocery store",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Quick bag entry",
+      "Oldest-first freezer list"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-taste-next-time",
+    "category": "Food & Beverage",
+    "name": "Taste Next Time",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "home cooks adjusting a favorite family dish over several attempts",
+    "challenge": "remember the last small change they made and rate the result",
+    "outcome": "a short trial history beside the base recipe",
+    "monetization": "Free for three dishes with a $4 unlimited unlock.",
+    "features": [
+      "Recipe trial notes",
+      "Side-by-side trial history"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-market-pan-count",
+    "category": "Food & Beverage",
+    "name": "Market Pan Count",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "prepared-food vendors planning what to bring to a farmers market",
+    "challenge": "track sold and leftover portions by menu item from the stall",
+    "outcome": "a grounded production plan for the next market",
+    "monetization": "$12/month per vendor for date comparisons and sell-through exports.",
+    "features": [
+      "Item tally buttons",
+      "Market-day presets",
+      "Leftover capture",
+      "Sales history export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-cookie-proof-pad",
+    "category": "Food & Beverage",
+    "name": "Cookie Proof Pad",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "solo cookie decorators collecting approval for custom sets",
+    "challenge": "record the client's final choices for colors, names, and pickup details",
+    "outcome": "a single approved order brief they can reference at the bench",
+    "monetization": "$12/month for branded mockup links and order history.",
+    "features": [
+      "Order intake cards",
+      "Photo markup",
+      "Client approval links",
+      "Pickup schedule"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-cart-stop-notes",
+    "category": "Food & Beverage",
+    "name": "Cart Stop Notes",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent food cart operators testing different lunchtime locations",
+    "challenge": "compare sales and setup friction across permitted stops",
+    "outcome": "a route log that supports better location decisions",
+    "monetization": "$10/month for stop comparisons and monthly exports.",
+    "features": [
+      "Manual stop check-in",
+      "Setup duration entry",
+      "Sales bands by stop",
+      "Weekly comparison export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-cup-flight-cards",
+    "category": "Food & Beverage",
+    "name": "Cup Flight Cards",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent coffee roasters hosting tasting flights",
+    "challenge": "publish a short explanation of each batch that visitors can open at the table",
+    "outcome": "a mobile tasting menu that changes as batches sell through",
+    "monetization": "$11/month per roaster for published menus and batch history.",
+    "features": [
+      "Batch and brew notes",
+      "Flight builder",
+      "Printable table QR codes",
+      "Public tasting menu"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-market-tent-share",
+    "category": "Food & Beverage",
+    "name": "Market Tent Share",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "two or three makers sharing a weekly food market stall",
+    "challenge": "divide table frontage and label display spots before setup",
+    "outcome": "a layout everyone can follow while unpacking",
+    "monetization": "$9/month per stall for reusable layouts and partner share links.",
+    "features": [
+      "Drag-to-place table sketch",
+      "Maker and sign assignments",
+      "Last-week layout copy",
+      "Shareable setup sheet"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-hem-again",
+    "category": "Environment",
+    "name": "Hem Again",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "people learning to mend their own clothing",
+    "challenge": "remember which stitch or patch worked on a recurring tear",
+    "outcome": "a photo notebook for repeat repairs",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Before-and-after photos",
+      "Saved stitch and patch notes"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-bucket-measure",
+    "category": "Environment",
+    "name": "Bucket Measure",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "home gardeners collecting rainwater in a marked container",
+    "challenge": "note how much water they collect and when it gets used",
+    "outcome": "a simple season record of collected water",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Manual fill markings",
+      "Weekly collection totals"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-refill-stamp",
+    "category": "Environment",
+    "name": "Refill Stamp",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "people keeping one refillable bottle or container in frequent use",
+    "challenge": "count how often they reuse it away from home",
+    "outcome": "an easy visual record of repeat refills",
+    "monetization": "Free with a $2 unlock for tracking several containers.",
+    "features": [
+      "One-tap refill counter",
+      "Totals by container"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-flower-first",
+    "category": "Environment",
+    "name": "Flower First",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "community gardeners comparing first blooms from year to year",
+    "challenge": "record the date and a photo when a familiar plant first flowers",
+    "outcome": "a personal calendar of seasonal changes",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "First-bloom photo entry",
+      "Year-by-year bloom calendar"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-window-draft-note",
+    "category": "Environment",
+    "name": "Window Draft Note",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "renters checking for drafts around their apartment",
+    "challenge": "record where a draft is noticeable and revisit those spots after a simple fix",
+    "outcome": "a room-by-room follow-up list",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Draft notes by window",
+      "Before-and-after check marks"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-spare-part-matchbook",
+    "category": "Environment",
+    "name": "Spare Part Matchbook",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "technicians at small reuse shops pulling parts from donated furniture",
+    "challenge": "connect loose hardware bins to donor items and dimensions",
+    "outcome": "a searchable parts reference they can use beside the shelves",
+    "monetization": "$14/month per shop for shared stock and CSV exports.",
+    "features": [
+      "Part photo capture",
+      "Dimension and bin tags",
+      "Stock adjustment form",
+      "Searchable parts list"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-rain-bed-round",
+    "category": "Environment",
+    "name": "Rain Bed Round",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent landscapers maintaining small rain gardens",
+    "challenge": "record repeated observations at each site and send clients a plain-language recap",
+    "outcome": "a visit history with enough context for the next assessment",
+    "monetization": "$13/month per operator for property history and branded recaps.",
+    "features": [
+      "Photo notes by visit",
+      "Repeatable observation checklist",
+      "Maintenance follow-up reminders",
+      "Client recap exports"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-tree-guard-round",
+    "category": "Environment",
+    "name": "Tree Guard Round",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "small urban tree-care contractors checking protective guards",
+    "challenge": "record displaced or damaged guards and group fixes by block",
+    "outcome": "a quick work list for the next maintenance round",
+    "monetization": "$15/month per contractor for multiple routes and visit exports.",
+    "features": [
+      "Location-marked tree cards",
+      "Offline guard checks",
+      "Repair queue",
+      "Client visit report"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-thread-offcut-ledger",
+    "category": "Environment",
+    "name": "Thread Offcut Ledger",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "small upholstery shops keeping fabric remnants for repairs",
+    "challenge": "find offcuts by size and fabric type while standing at the rack",
+    "outcome": "a usable record of remnants already paid for",
+    "monetization": "$12/month per shop for labels, history, and inventory backup.",
+    "features": [
+      "Offcut photo and dimensions",
+      "Printable bin labels",
+      "Size and fabric search",
+      "Stock adjustment history"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-watts-on-loan",
+    "category": "Environment",
+    "name": "Watts On Loan",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "libraries lending plug-in electricity meters for home learning",
+    "challenge": "pair devices with their instruction kit and note which pieces came back",
+    "outcome": "a clear inventory of complete kits ready to lend",
+    "monetization": "$12/month per branch for scan-based checkout and kit history.",
+    "features": [
+      "Kit barcode scan",
+      "Accessory checklist",
+      "Return inspection",
+      "Missing-pieces report"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database + expo-camera barcode scanning"
+  },
+  {
+    "slug": "mobile-tip-jar-close",
+    "category": "Business",
+    "name": "Tip Jar Close",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "two or three workers pooling cash tips after a shift",
+    "challenge": "split the total proportionally using hours everyone can verify",
+    "outcome": "a visible payout breakdown before anyone goes home",
+    "monetization": "Free calculator with a $3 unlock for saved teams.",
+    "features": [
+      "Hours-weighted split calculator",
+      "Shareable payout breakdown"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + native share sheet"
+  },
+  {
+    "slug": "mobile-door-sign-flip",
+    "category": "Business",
+    "name": "Door Sign Flip",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "small shop owners who change hours for markets and holidays",
+    "challenge": "generate a clear temporary-hours sign while away from a computer",
+    "outcome": "a printable or shareable notice with the right dates and hours",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Temporary-hours sign editor",
+      "Image sharing and printing"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + native share sheet"
+  },
+  {
+    "slug": "mobile-label-proof-lens",
+    "category": "Business",
+    "name": "Label Proof Lens",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "small makers laying out labels on tiny bottles or jars",
+    "challenge": "see how a proof looks at its intended size before ordering a run",
+    "outcome": "a quick visual check from a phone and ruler",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Label image import",
+      "On-screen size calibration"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-callout-quote",
+    "category": "Business",
+    "name": "Callout Quote",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "self-employed handypeople estimating simple after-hours callout costs",
+    "challenge": "add travel and fixed fees while answering a call",
+    "outcome": "a consistent total they can read back immediately",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Offline trip and fee calculator",
+      "Saved callout presets"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-weekend-booth-break",
+    "category": "Business",
+    "name": "Weekend Booth Break",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "market sellers sharing shift coverage at one stall",
+    "challenge": "set break lengths so the next person knows when to return",
+    "outcome": "a predictable way to rotate short breaks",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Named break timer",
+      "Return-to-stall notification"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-notifications + expo-sqlite"
+  },
+  {
+    "slug": "mobile-venue-backdrop-book",
+    "category": "Business",
+    "name": "Venue Backdrop Book",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "self-employed backdrop installers quoting repeat work at event spaces",
+    "challenge": "check measurements and hanging restrictions while discussing a new booking",
+    "outcome": "a site record that prevents repeated surveys",
+    "monetization": "$13/month for venue history and customer-facing setup sheets.",
+    "features": [
+      "Venue photo cards",
+      "Mounting and dimension notes",
+      "Reusable setup diagrams",
+      "Shareable setup sheets"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-dog-walk-door-note",
+    "category": "Business",
+    "name": "Dog Walk Door Note",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent dog walkers visiting several homes each day",
+    "challenge": "record arrival, walk duration, and a short note for each owner",
+    "outcome": "a consistent visit recap owners can read after work",
+    "monetization": "$12/month per walker for schedules, backups, and branded summaries.",
+    "features": [
+      "Visit start and finish taps",
+      "Pet notes and photos",
+      "Recurring walk schedule",
+      "Shareable owner recap"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-window-clean-round",
+    "category": "Business",
+    "name": "Window Clean Round",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "solo storefront window cleaners working recurring routes",
+    "challenge": "keep service intervals and skip requests visible at each stop",
+    "outcome": "a current work list with reliable visit history",
+    "monetization": "$12/month per operator for recurring routes and monthly service exports.",
+    "features": [
+      "Recurring storefront schedule",
+      "Offline service checkoff",
+      "Skip and reschedule notes",
+      "Monthly visit summary"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-color-batch-ticket",
+    "category": "Business",
+    "name": "Color Batch Ticket",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent sign painters reproducing colors for returning clients",
+    "challenge": "retrieve paint codes and finish notes while onsite",
+    "outcome": "a job history that makes touch-ups easier to quote and match",
+    "monetization": "$11/month per painter for client history and branded job records.",
+    "features": [
+      "Surface photo reference",
+      "Paint and finish presets",
+      "History by client and location",
+      "Shareable job record"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-booth-outlet-book",
+    "category": "Business",
+    "name": "Booth Outlet Book",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent exhibition coordinators marking the services each exhibitor ordered",
+    "challenge": "match booth locations to purchased power and furniture during setup",
+    "outcome": "a floor reference with an exception list",
+    "monetization": "$16/month per coordinator for saved venue layouts and event exports.",
+    "features": [
+      "Booth-number cards",
+      "Service order checklist",
+      "Setup exception flags",
+      "Exhibitor-ready summary"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-photo-scale-tag",
+    "category": "E-commerce",
+    "name": "Photo Scale Tag",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "secondhand apparel sellers shooting listings with a phone",
+    "challenge": "pair a measurement caption with each garment photo",
+    "outcome": "clearer size photos without opening a desktop editor",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Measurement caption overlay",
+      "Image export to sharing apps"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-parcel-weight-bench",
+    "category": "E-commerce",
+    "name": "Parcel Weight Bench",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "occasional marketplace sellers preparing several small parcels",
+    "challenge": "add product, box, and filler weights before buying a label",
+    "outcome": "an at-a-glance comparison against a shipping weight band they enter",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Package weight calculator",
+      "Saved box and filler weights"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-listing-light-grid",
+    "category": "E-commerce",
+    "name": "Listing Light Grid",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "small makers photographing their products by a window",
+    "challenge": "reuse the angle and crop that matched their previous photos",
+    "outcome": "a consistent product image set from a phone",
+    "monetization": "$4 one-time purchase.",
+    "features": [
+      "Ghost overlay from a reference image",
+      "Camera crop guides"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-image-picker + expo-sqlite"
+  },
+  {
+    "slug": "mobile-market-margin-tap",
+    "category": "E-commerce",
+    "name": "Market Margin Tap",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "casual resale vendors setting prices while sourcing",
+    "challenge": "see what remains after known marketplace fees and packing costs",
+    "outcome": "a quick margin estimate before committing to a purchase",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Manual fee and cost inputs",
+      "Target-price comparison"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-bundle-slip",
+    "category": "E-commerce",
+    "name": "Bundle Slip",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "makers selling a product with interchangeable small inserts",
+    "challenge": "remember which parts belong in the current order before sealing a package",
+    "outcome": "a short checklist for each bundle variant",
+    "monetization": "Free for two bundles with a $4 template unlock.",
+    "features": [
+      "Bundle checklist templates",
+      "Resettable packing view"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-consign-rail",
+    "category": "E-commerce",
+    "name": "Consign Rail",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent clothing consignment sellers receiving stock in person",
+    "challenge": "track seller terms and item status as they handle garments",
+    "outcome": "a clear record for periodic payouts and returns",
+    "monetization": "$15/month per shop for tags, consignor histories, and payout exports.",
+    "features": [
+      "Photo intake by consignor",
+      "Item tag scanner",
+      "Sold and return status",
+      "Payout worksheet export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database + expo-camera barcode scanning"
+  },
+  {
+    "slug": "mobile-dispatch-proof-roll",
+    "category": "E-commerce",
+    "name": "Dispatch Proof Roll",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "small merchants shipping handmade items that are difficult to replace",
+    "challenge": "tie packing photos and box condition notes to the correct order",
+    "outcome": "a documented record they can retrieve if a parcel is reported damaged",
+    "monetization": "$12/month for searchable photo records and exports.",
+    "features": [
+      "Order-number lookup",
+      "Packing photo capture",
+      "Box condition tags",
+      "Order evidence download"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-dead-stock-datebook",
+    "category": "E-commerce",
+    "name": "Dead Stock Datebook",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent vintage vendors rotating a few niches across multiple markets",
+    "challenge": "notice which items have stayed unsold across several events",
+    "outcome": "a list of items to reprice or stop bringing",
+    "monetization": "$10/month per vendor for event history and planned markdowns.",
+    "features": [
+      "Photo stock cards",
+      "Market appearance logging",
+      "Age-based markdown notes",
+      "Next-event pull list"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-ceramic-seconds-tags",
+    "category": "E-commerce",
+    "name": "Ceramic Seconds Tags",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "pottery makers offering discounted imperfect pieces",
+    "challenge": "describe visible imperfections and apply consistent discounts while sorting stock",
+    "outcome": "clear expectations for buyers and fewer repeated descriptions",
+    "monetization": "$9/month per maker for reusable defect tags and stock exports.",
+    "features": [
+      "Photo with marked blemish",
+      "Condition presets",
+      "Discount worksheet",
+      "Shareable item card"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-skein-sidecard",
+    "category": "E-commerce",
+    "name": "Skein Sidecard",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent yarn dyers preparing batches for online listings",
+    "challenge": "keep colorway photos, lot numbers, and available skeins linked",
+    "outcome": "batch-accurate stock details for listings and repeat buyers",
+    "monetization": "$12/month per dyer for batch history and listing exports.",
+    "features": [
+      "Dye-lot photo cards",
+      "Skein counts by lot",
+      "Sold-out flags",
+      "Listing detail export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-bus-stop-stamp",
+    "category": "Transportation",
+    "name": "Bus Stop Stamp",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "commuters who want to compare their usual bus arrival windows",
+    "challenge": "log when the bus actually shows up with a single tap",
+    "outcome": "a personal view of how arrival times vary during the week",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Arrival timestamp button",
+      "Weekday arrival summary"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-park-height-card",
+    "category": "Transportation",
+    "name": "Park Height Card",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "drivers of tall vans comparing parking garages",
+    "challenge": "keep a vehicle's measured height and posted clearances in the same units",
+    "outcome": "a quick reference before deciding where to park",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Vehicle height with unit conversion",
+      "Saved posted clearance notes"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-bag-to-bike",
+    "category": "Transportation",
+    "name": "Bag To Bike",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "cyclists moving essentials between bags and bicycles",
+    "challenge": "remember where their lights, lock, and repair kit are before leaving",
+    "outcome": "a quick check of which kit is packed",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Gear lists by bag",
+      "One-tap ride checklist"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-wheel-count-pocket",
+    "category": "Transportation",
+    "name": "Wheel Count Pocket",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "families keeping separate trip logs for several bikes",
+    "challenge": "turn wheel revolutions from a manual counter into estimated distance",
+    "outcome": "a quick distance estimate using each bike's measured wheel size",
+    "monetization": "$2 one-time purchase.",
+    "features": [
+      "Wheel circumference presets",
+      "Revolutions-to-distance calculator"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite"
+  },
+  {
+    "slug": "mobile-toll-booth-note",
+    "category": "Transportation",
+    "name": "Toll Booth Note",
+    "scope": "Weekend MVP",
+    "platform": "Mobile",
+    "audience": "occasional drivers recording cash tolls on a trip",
+    "challenge": "capture toll amounts while parked or after arriving",
+    "outcome": "a trip subtotal they can share when splitting costs",
+    "monetization": "$3 one-time purchase.",
+    "features": [
+      "Manual toll entries by trip",
+      "Shareable trip total"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + native share sheet"
+  },
+  {
+    "slug": "mobile-trailer-turn-sheet",
+    "category": "Transportation",
+    "name": "Trailer Turn Sheet",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent utility trailer rental operators checking equipment in and out",
+    "challenge": "record visible condition and included accessories at each handoff",
+    "outcome": "a photo record attached to the booking",
+    "monetization": "$14/month per operator for trailer history and branded condition reports.",
+    "features": [
+      "Checkout and return photos",
+      "Accessory checklist",
+      "Bookings by trailer",
+      "Customer condition sheet"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-pedicab-shift-book",
+    "category": "Transportation",
+    "name": "Pedicab Shift Book",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "owner-operator pedicab drivers comparing evening shifts",
+    "challenge": "record trips, wait time, and gross fares during breaks",
+    "outcome": "a weekly view of which shifts bring in enough to repeat",
+    "monetization": "$8/month for shift history and bookkeeping exports.",
+    "features": [
+      "Quick trip tally",
+      "Wait-time notes",
+      "Shift earnings summary",
+      "Weekly CSV export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-bike-fit-return",
+    "category": "Transportation",
+    "name": "Bike Fit Return",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent bicycle fitters handling follow-up appointments",
+    "challenge": "retrieve recorded fit measurements before a rider arrives with a different setup",
+    "outcome": "a side-by-side fit history they can reference during an appointment",
+    "monetization": "$12/month per fitter for rider records and branded fit sheets.",
+    "features": [
+      "Fit measurement form",
+      "Setup reference photos",
+      "Previous-fit comparison",
+      "Rider summary export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-bike-delivery-door-notes",
+    "category": "Transportation",
+    "name": "Bike Delivery Door Notes",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "small bicycle courier operators serving repeat business addresses",
+    "challenge": "keep customer-approved entrance and drop-off instructions available on arrival",
+    "outcome": "a concise handoff card with the current access details",
+    "monetization": "$12/month per operator for shared address notes and offline routes.",
+    "features": [
+      "Address-specific delivery cards",
+      "Photo reference for approved entrances",
+      "Offline route list",
+      "Instruction revisions"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
+  },
+  {
+    "slug": "mobile-mobile-wash-stopbook",
+    "category": "Transportation",
+    "name": "Mobile Wash Stopbook",
+    "scope": "Solo SaaS",
+    "platform": "Mobile",
+    "audience": "independent vehicle detailers washing customer fleets at their premises",
+    "challenge": "match each finished vehicle to the correct company and service visit",
+    "outcome": "a clear service count they can use for monthly billing",
+    "monetization": "$13/month per operator for recurring sites and customer-ready reports.",
+    "features": [
+      "Vehicle roster by site",
+      "Per-vehicle service checkoff",
+      "Missed-vehicle notes",
+      "Monthly service export"
+    ],
+    "suggested_stack": "React Native (Expo) + TypeScript + expo-sqlite + Netlify Functions and Database"
   }
 ]

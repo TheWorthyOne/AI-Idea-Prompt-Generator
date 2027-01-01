@@ -1082,6 +1082,10 @@ select:focus-visible {
   margin-top: 14px;
 }
 
+.mobile-os-field {
+  grid-column: 1 / -1;
+}
+
 .compact-select {
   min-height: 42px;
   padding: 0 11px;

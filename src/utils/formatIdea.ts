@@ -138,9 +138,10 @@ ${customNotes}
   }
 
   // Default: 'mvp' — Executable Coding-Agent Scaffold Prompt
-  return `You are pair-programming with me to build the v1 MVP of **${title}**, a ${idea.platform.toLowerCase()} application in the ${idea.category} space.
+  return `You are pair-programming with me to build the v1 MVP of **${title}**, an application in the ${idea.category} space.
 
 ## 1. Product Brief
+- **Platform:** ${idea.platform}
 - **Concept:** ${idea.concept}
 - **Target User:** ${idea.target_audience}
 - **Value Proposition:** ${idea.value_proposition}

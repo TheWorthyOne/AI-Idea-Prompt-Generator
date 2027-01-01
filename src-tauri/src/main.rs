@@ -80,10 +80,11 @@ struct AnthropicContent {
 }
 
 #[derive(Debug, Default)]
-struct LocalGenFilter<'a> {
+struct IdeaFilters<'a> {
     category: &'a str,
     scope: Option<&'a str>,
     platform_filter: Option<&'a str>,
+    mobile_os: Option<&'a str>,
     focus: Option<&'a str>,
     exclude_names: &'a [String],
 }
@@ -94,31 +95,25 @@ async fn generate_idea(
     api_key: Option<String>,
     scope: Option<String>,
     platform_filter: Option<String>,
+    mobile_os: Option<String>,
     focus: Option<String>,
     exclude_names: Option<Vec<String>>,
     model: Option<String>,
 ) -> Result<IdeaResponse, String> {
     let excluded = exclude_names.unwrap_or_default();
-    match api_key.filter(|key| !key.trim().is_empty()) {
-        Some(api_key) => {
-            generate_idea_with_anthropic(
-                &category,
-                api_key,
-                scope.as_deref(),
-                platform_filter.as_deref(),
-                focus.as_deref(),
-                &excluded,
-                model.as_deref(),
-            )
-            .await
-        }
-        None => generate_local_idea_with_filters(LocalGenFilter {
-            category: &category,
-            scope: scope.as_deref(),
-            platform_filter: platform_filter.as_deref(),
-            focus: focus.as_deref(),
-            exclude_names: &excluded,
+    let filters = IdeaFilters {
+        category: &category,
+        scope: scope.as_deref(),
+        platform_filter: platform_filter.as_deref(),
+        mobile_os: mobile_os.as_deref().filter(|os| {
+            platform_filter.as_deref() == Some("Mobile") && matches!(*os, "iOS" | "Android")
         }),
+        focus: focus.as_deref(),
+        exclude_names: &excluded,
+    };
+    match api_key.filter(|key| !key.trim().is_empty()) {
+        Some(api_key) => generate_idea_with_anthropic(filters, api_key, model.as_deref()).await,
+        None => generate_local_idea_with_filters(filters),
     }
 }
 
@@ -172,7 +167,7 @@ fn score_focus_match(profile: &IdeaProfile, focus: &str) -> usize {
     tokens.iter().filter(|tok| haystack.contains(tok.as_str())).count()
 }
 
-fn generate_local_idea_with_filters(filter: LocalGenFilter<'_>) -> Result<IdeaResponse, String> {
+fn generate_local_idea_with_filters(filter: IdeaFilters<'_>) -> Result<IdeaResponse, String> {
     let category_candidates: Vec<&IdeaProfile> = IDEA_CATALOG
         .iter()
         .filter(|p| filter.category == "All Categories" || p.category == filter.category)
@@ -193,6 +188,11 @@ fn generate_local_idea_with_filters(filter: LocalGenFilter<'_>) -> Result<IdeaRe
 
     let narrowed = if !both_matched.is_empty() {
         both_matched
+    } else if let Some(os) = filter.mobile_os {
+        return Err(format!(
+            "No built-in {} ideas match this domain and build scope. Choose another domain or scope.",
+            os
+        ));
     } else {
         let scope_only: Vec<&IdeaProfile> = category_candidates
             .iter()
@@ -298,7 +298,10 @@ fn generate_local_idea_with_filters(filter: LocalGenFilter<'_>) -> Result<IdeaRe
             profile.outcome,
             focus_tail
         ),
-        platform: profile.platform.clone(),
+        platform: filter.mobile_os.map_or_else(
+            || profile.platform.clone(),
+            |os| format!("Mobile ({})", os),
+        ),
         target_audience,
         key_features,
         monetization: profile.monetization.clone(),
@@ -316,14 +319,18 @@ fn local_profile_index(seed: u128, profile_count: usize) -> usize {
 }
 
 async fn generate_idea_with_anthropic(
-    category: &str,
+    filters: IdeaFilters<'_>,
     api_key: String,
-    scope: Option<&str>,
-    platform_filter: Option<&str>,
-    focus: Option<&str>,
-    exclude_names: &[String],
     model: Option<&str>,
 ) -> Result<IdeaResponse, String> {
+    let IdeaFilters {
+        category,
+        scope,
+        platform_filter,
+        mobile_os,
+        focus,
+        exclude_names,
+    } = filters;
     let category_filter = if category == "All Categories" {
         "any practical domain or industry".to_string()
     } else {
@@ -335,12 +342,15 @@ async fn generate_idea_with_anthropic(
         Some(s) => format!("a \"{}\" build scope", s),
     };
 
-    let platform_clause = match platform_filter {
+    let platform_clause = match mobile_os.or(platform_filter) {
         None | Some("") | Some("Any Platform") => {
             "the best-fit platform (Web, Mobile, Desktop, or Browser Extension)".to_string()
         }
         Some(p) => format!("the {} platform", p),
     };
+    let mobile_clause = mobile_os.map_or_else(String::new, |os| {
+        format!("\nDesign for {} and recommend compatible features and tooling.", os)
+    });
 
     let focus_clause = match focus.map(str::trim).filter(|f| !f.is_empty()) {
         Some(f) => format!("\nIncorporate this specific angle, audience, or constraint: \"{}\".", f),
@@ -380,9 +390,9 @@ Return ONLY valid JSON matching this exact structure:
         category_filter,
         scope_clause,
         platform_clause,
+        mobile_clause,
         focus_clause,
         avoid_clause,
-        "",
         if category == "All Categories" {
             "Best matching category name"
         } else {
@@ -459,6 +469,9 @@ Return ONLY valid JSON matching this exact structure:
 
     let mut idea: IdeaResponse = serde_json::from_str(json_text)
         .map_err(|e| format!("Failed to parse idea JSON: {}. Response: {}", e, json_text))?;
+    if let Some(os) = mobile_os {
+        idea.platform = format!("Mobile ({})", os);
+    }
     idea.source = Some("ai".to_string());
 
     Ok(idea)
@@ -548,13 +561,13 @@ fn main() {
 #[cfg(test)]
 mod tests {
     use super::{
-        generate_local_idea_with_filters, local_profile_index, LocalGenFilter, IDEA_CATALOG,
+        generate_local_idea_with_filters, local_profile_index, IdeaFilters, IDEA_CATALOG,
     };
     use std::collections::HashSet;
 
     #[test]
     fn shared_catalog_contains_curated_ideas_across_eighteen_categories() {
-        assert_eq!(IDEA_CATALOG.len(), 300);
+        assert_eq!(IDEA_CATALOG.len(), 1_100);
         let categories: HashSet<&str> = IDEA_CATALOG.iter().map(|p| p.category.as_str()).collect();
         assert_eq!(categories.len(), 18);
 
@@ -581,7 +594,7 @@ mod tests {
                 .count();
             let mut seen: Vec<String> = Vec::new();
             for _ in 0..count {
-                let idea = generate_local_idea_with_filters(LocalGenFilter {
+                let idea = generate_local_idea_with_filters(IdeaFilters {
                     category,
                     exclude_names: &seen,
                     ..Default::default()
@@ -599,7 +612,7 @@ mod tests {
 
     #[test]
     fn filters_by_scope_and_platform() {
-        let idea = generate_local_idea_with_filters(LocalGenFilter {
+        let idea = generate_local_idea_with_filters(IdeaFilters {
             category: "All Categories",
             scope: Some("Tool / Extension"),
             platform_filter: Some("Browser Extension"),
@@ -612,6 +625,23 @@ mod tests {
     }
 
     #[test]
+    fn keeps_the_selected_mobile_os_and_scope() {
+        for os in ["iOS", "Android"] {
+            let idea = generate_local_idea_with_filters(IdeaFilters {
+                category: "Education",
+                scope: Some("Weekend MVP"),
+                platform_filter: Some("Mobile"),
+                mobile_os: Some(os),
+                ..Default::default()
+            })
+            .expect("Mobile weekend ideas exist for education");
+
+            assert_eq!(idea.platform, format!("Mobile ({})", os));
+            assert_eq!(idea.scope.as_deref(), Some("Weekend MVP"));
+        }
+    }
+
+    #[test]
     fn index_covers_every_slot() {
         let selected = (0..15_u128)
             .map(|tick| local_profile_index(tick, 15))
@@ -621,7 +651,7 @@ mod tests {
 
     #[test]
     fn unknown_category_returns_an_error() {
-        let result = generate_local_idea_with_filters(LocalGenFilter {
+        let result = generate_local_idea_with_filters(IdeaFilters {
             category: "Unknown",
             ..Default::default()
         });
